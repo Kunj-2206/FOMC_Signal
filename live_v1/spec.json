@@ -1,0 +1,24 @@
+{
+  "version": "v1.0-frozen",
+  "predictor": {
+    "source_file": "Dataset/TradingView_Scrapper/fomc_intraday_returns.csv",
+    "return_column": "avg_return_pct",
+    "required_window": "extended",
+    "description": "Equal-weighted JPM/BAC/WFC/GS/MS/C FOMC release-to-+2h return"
+  },
+  "target": {
+    "event_type": "CPI",
+    "return_column": "avg_return_pct",
+    "description": "Existing CPI bank-basket daily close-to-close return"
+  },
+  "eligibility": {
+    "active_start_year": 2021,
+    "min_days_since_fomc": 15,
+    "max_days_since_fomc": 35
+  },
+  "strategy": {
+    "direction_multiplier": -1,
+    "notional_usd": 100000.0,
+    "round_trip_cost_bps": 10.0
+  }
+}
