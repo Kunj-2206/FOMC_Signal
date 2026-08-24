@@ -51,7 +51,6 @@ import requests
 import pandas as pd
 from pathlib import Path
 
-os.environ["GROQ_API_KEY"] = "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"
 logging.basicConfig(level=logging.INFO, format="%(levelname)s  %(message)s")
 log = logging.getLogger(__name__)
 
