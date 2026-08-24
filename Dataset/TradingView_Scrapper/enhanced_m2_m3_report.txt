@@ -1,0 +1,23 @@
+======================================================================
+ENHANCED M2 & M3 REPORT
+======================================================================
+
+M2: NEW features that improve on original complexity metrics
+  CPI numeric_density: vs |ret| rho=+0.220 (p=0.002), vs ret rho=+0.181 (p=0.009)
+  NFP rise_ratio: vs |ret| rho=+0.100 (p=0.149), vs ret rho=+0.117 (p=0.092)
+  FOMC hedge_density: vs |ret| rho=-0.020 (p=0.884), vs ret rho=-0.300 (p=0.025)
+  FOMC numeric_density: vs |ret| rho=-0.348 (p=0.009), vs ret rho=-0.241 (p=0.073)
+
+M3: NEW features vs original for volatility prediction
+  CPI vix_at_event             : rho=+0.4672 (p=0.0000)  [NEW]
+  CPI rolling_vol_3            : rho=+0.2890 (p=0.0000)  [orig]
+  CPI abs_surprise             : rho=+0.2595 (p=0.0002)  [NEW]
+  CPI ewma_vol                 : rho=+0.2157 (p=0.0019)  [NEW]
+  CPI lag1_abs                 : rho=+0.2128 (p=0.0022)  [orig]
+  CPI prior_fomc_abs_ret       : rho=+0.2368 (p=0.0246)  [NEW]
+  CPI lag2_abs                 : rho=+0.1528 (p=0.0292)  [orig]
+  NFP vix_at_event             : rho=+0.3451 (p=0.0000)  [NEW]
+  NFP regime_streak            : rho=+0.1564 (p=0.0241)  [NEW]
+  NFP lag1_abs                 : rho=+0.1324 (p=0.0572)  [orig]
+
+======================================================================

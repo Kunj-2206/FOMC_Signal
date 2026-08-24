@@ -1,0 +1,66 @@
+=================================================================
+FINANCIAL EMBEDDING DATASET — MERGE REPORT
+=================================================================
+
+COMBINED DOCUMENT DATASET (combined_dataset.csv)
+  Total rows:          686
+  Date range:          2000-01-07 → 2026-03-06
+  Usable for training: 470
+  Confound flagged:    16
+  Emergency events:    2
+
+  Event type breakdown:
+    NFP       315 rows
+    CPI       314 rows
+    FOMC       57 rows
+
+  Direction breakdown (usable rows only):
+    positive    222  (47.2%)
+    negative    203  (43.2%)
+    neutral      45  (9.6%)
+
+SENTENCE TRAINING DATASET (training_dataset.csv)
+  Total sentences:     6290
+  Source documents:    470
+  Avg sentences/doc:   13.4
+
+  Split breakdown:
+    train   4615 sentences  (329 documents)
+    val      866 sentences  (70 documents)
+    test     809 sentences  (71 documents)
+
+  Direction distribution per split:
+  Split      positive   negative    neutral
+  ----------------------------------------
+  train          2179       1978        458
+  val             380        409         77
+  test            415        295         99
+
+FINBERT TRAINING READINESS
+  Training sentences:  4615  → GOOD — above recommended minimum for fine-tuning
+
+HOW TO USE THIS DATA FOR FINBERT
+
+  1. Primary task (direction classification, 3-class):
+     Input:  sentence (text)
+     Label:  direction (positive / negative / neutral)
+     Filter: training_dataset[training_dataset['split']=='train']
+
+  2. Regression task (return magnitude):
+     Input:  sentence (text)
+     Label:  avg_return_pct (float)
+     Note:   use doc-level return, all sentences get same value
+
+  3. Doc-level training (more conservative):
+     Use combined_dataset.csv directly, text column as input
+     Fewer examples but no sentence-correlation concern
+
+  IMPORTANT: always split by doc_id, not by sentence.
+  All sentences with the same doc_id must be in the same split.
+  The split column already handles this correctly.
+
+  For confound_flag=True rows: consider down-weighting during
+  training (loss_weight=0.5) since the return may reflect two
+  simultaneous events (e.g. FOMC day + CPI same day).
+
+=================================================================

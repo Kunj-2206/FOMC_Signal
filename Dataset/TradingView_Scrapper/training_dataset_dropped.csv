@@ -1,0 +1,720 @@
+doc_id,sentence_idx,split,sentence,sentence_len,date,event_type,report_period,direction,magnitude,avg_return_pct,headline_value,surprise,is_emergency,confound_flag,data_resolution,action
+195,7,train,"These data are available on the CPI
+ home page (http://www.bls.gov/cpi), using the following link
+ http://www.bls.gov/cpi/cpivar2006.pdf
+
+ Calculating Index Changes
+
+ Movements of the indexes from one month to another are usually
+ expressed as percent changes rather than changes in index points, because
+ index point changes are affected by the level of the index in relation to
+ its
+ base period while percent changes are not.",428,2008-02-20,CPI,Jan 2008,positive,large,1.9529,4.28,0.199,False,False,daily,drop_url
+196,9,train,"Major indicators of labor market activity, seasonally adjusted 
+(Numbers in thousands) 
+ | Quarterly | | 
+ | averages | Monthly data | Jan.- 
+ Category |_________________|__________________________| Feb. 
+ | | | | | | change 
+ | III | IV | Dec. | Jan. | Feb. | 
+ | 
+ | 
+ | Unemployment rates 
+ Black or African | | | | | | 
+ Hispanic or Latino | | | | | | 
+ | 
+ Professional and | | | | | | 
+ Education and health | | | | | | 
+ Leisure and | | | | | | 
+ | 
+ | Hours of work (3) 
+ | 
+ | Indexes of aggregate weekly hours (2002=100)(3) 
+ | 
+ | Earnings (3) 
+Average hourly earnings, | | | | | | 
+Average weekly earnings, | | | | | | 
+
+ 1 Includes other industries, not shown separately. 
+ 2 Quarterly averages and the over-the-month change are calculated using 
+unrounded data. 
+ 3 Data relate to private production and nonsupervisory workers. 
+ p = preliminary. 
+
+ - 2 -
+
+ The number of persons who worked part time for economic reasons, at 4.9 mil-
+lion in February, was little changed over the month but was up by 637,000 over
+the past 12 months.",1047,2008-03-07,NFP,Feb 2008,positive,medium,0.3772,-62.0,-58.0,False,False,daily,drop_table
+197,7,train,"These data are available on the CPI
+ home page (http://www.bls.gov/cpi), using the following link
+ http://www.bls.gov/cpi/cpivar2006.pdf
+
+ Calculating Index Changes
+
+ Movements of the indexes from one month to another are usually
+ expressed as percent changes rather than changes in index points, because
+ index point changes are affected by the level of the index in relation to
+ its base period while percent changes are not.",427,2008-03-14,CPI,Feb 2008,negative,large,-4.6257,4.027,-0.253,False,False,daily,drop_url
+198,10,train,Total employment held at 146.0 million.,39,2008-04-04,NFP,Mar 2008,negative,large,-1.311,-70.0,-8.0,False,False,daily,drop_too_short
+199,7,train,"These data are available on the CPI
+ home page (http://www.bls.gov/cpi), using the following link
+ http://www.bls.gov/cpi/cpivar2006.pdf
+
+ Calculating Index Changes
+
+ Movements of the indexes from one month to another are usually
+ expressed as percent changes rather than changes in index points, because
+ index point changes are affected by the level of the index in relation to
+ its
+ base period while percent changes are not.",428,2008-04-16,CPI,Mar 2008,positive,large,4.1865,3.981,-0.046,False,False,daily,drop_url
+201,7,train,"These data are available on the CPI
+ home page (http://www.bls.gov/cpi), using the following link
+ http://www.bls.gov/cpi/cpivar2006.pdf
+
+ Calculating Index Changes
+
+ Movements of the indexes from one month to another are usually
+ expressed as percent changes rather than changes in index points, because
+ index point changes are affected by the level of the index in relation to
+ its
+ base period while percent changes are not.",428,2008-05-14,CPI,Apr 2008,positive,medium,0.4764,3.937,-0.044,False,False,daily,drop_url
+203,7,train,"These data are available on the CPI
+ home page (http://www.bls.gov/cpi), using the following link
+ http://www.bls.gov/cpi/cpivar2006.pdf
+
+ Calculating Index Changes
+
+ Movements of the indexes from one month to another are usually
+ expressed as percent changes rather than changes in index points, because
+ index point changes are affected by the level of the index in relation to
+ its
+ base period while percent changes are not.",428,2008-06-13,CPI,May 2008,positive,large,3.7223,4.176,0.239,False,False,daily,drop_url
+204,10,train,"Major indicators of labor market activity, seasonally adjusted 
+(Numbers in thousands) 
+ | Quarterly | | 
+ | averages | Monthly data | May - 
+ Category |_________________|__________________________| June 
+ | | | | | | change 
+ | I | II | Apr. | May | June | 
+ | 
+ | 
+ | Unemployment rates 
+ Black or African | | | | | | 
+ Hispanic or Latino | | | | | | 
+ | 
+ Professional and | | | | | | 
+ Education and health | | | | | | 
+ Leisure and | | | | | | 
+ | 
+ | Hours of work (3) 
+ | 
+ | Indexes of aggregate weekly hours (2002=100)(3) 
+ | 
+ | Earnings (3) 
+Average hourly earnings, | | | | | | 
+Average weekly earnings, | | | | | | 
+
+ 1 Includes other industries, not shown separately. 
+ 2 Quarterly averages and the over-the-month change are calculated using 
+unrounded data. 
+ 3 Data relate to private production and nonsupervisory workers. 
+ p = preliminary. 
+ c = corrected. 
+
+ - 3 -
+
+Total Employment and the Labor Force (Household Survey Data)
+
+ The civilian labor force (154.4 million) and the labor force participation
+rate (66.1 percent) were little changed in June; in the prior month the civil-
+ian labor force had increased sharply.",1140,2008-07-03,NFP,Jun 2008,positive,medium,0.4798,-151.0,38.0,False,False,daily,drop_table
+205,7,train,"These data are available on the CPI home page
+(http://www.bls.gov/cpi), using the following link
+http://www.bls.gov/cpi/cpivar2006.pdf
+
+Calculating Index Changes
+
+ Movements of the indexes from one month to another are usually
+expressed as percent changes rather than changes in index points, because
+index point changes are affected by the level of the index in relation to
+its
+base period while percent changes are not.",421,2008-07-16,CPI,Jun 2008,positive,large,17.7933,5.022,0.846,False,False,daily,drop_url
+206,12,train,"Major indicators of labor market activity, seasonally adjusted 
+(Numbers in thousands) 
+ | Quarterly | | 
+ | averages | Monthly data | June- 
+ Category |_________________|__________________________| July 
+ | | | | | | change 
+ | I | II | May | June | July | 
+ | 
+ | 
+ | Unemployment rates 
+ Black or African | | | | | | 
+ Hispanic or Latino | | | | | | 
+ | 
+ Professional and | | | | | | 
+ Education and health | | | | | | 
+ Leisure and | | | | | | 
+ | 
+ | Hours of work (3) 
+ | 
+ | Indexes of aggregate weekly hours (2002=100)(3) 
+ | 
+ | Earnings (3) 
+Average hourly earnings, | | | | | | 
+Average weekly earnings, | | | | | | 
+
+ 1 Includes other industries, not shown separately. 
+ 2 Quarterly averages and the over-the-month change are calculated using 
+unrounded data. 
+ 3 Data relate to private production and nonsupervisory workers. 
+ p = preliminary. 
+
+ - 3 -
+
+Persons Not in the Labor Force (Household Survey Data)
+
+ About 1.6 million persons (not seasonally adjusted) were marginally at-
+tached to the labor force in July, an increase of 197,000 over the past 12 
+months.",1080,2008-08-01,NFP,Jul 2008,positive,large,1.0617,-203.0,-52.0,False,False,daily,drop_table
+208,11,train,"Major indicators of labor market activity, seasonally adjusted 
+(Numbers in thousands) 
+ | Quarterly | | 
+ | averages | Monthly data | July- 
+ Category |_________________|__________________________| Aug. 
+ | | | | | | change 
+ | I | II | June | July | Aug. | 
+ | 
+ | 
+ | Unemployment rates 
+ Black or African | | | | | | 
+ Hispanic or Latino | | | | | | 
+ | 
+ Professional and | | | | | | 
+ Education and health | | | | | | 
+ Leisure and | | | | | | 
+ | 
+ | Hours of work (3) 
+ | 
+ | Indexes of aggregate weekly hours (2002=100)(3) 
+ | 
+ | Earnings (3) 
+Average hourly earnings, | | | | | | 
+Average weekly earnings, | | | | | | 
+
+ 1 Includes other industries, not shown separately. 
+ 2 Quarterly averages and the over-the-month change are calculated using 
+unrounded data. 
+ 3 Data relate to private production and nonsupervisory workers. 
+ p = preliminary. 
+
+ - 3 -
+
+Persons Not in the Labor Force (Household Survey Data)
+
+ About 1.6 million persons (not seasonally adjusted) were marginally attached 
+to the labor force in August, an increase of 275,000 over the past 12 months.",1081,2008-09-05,NFP,Aug 2008,positive,large,3.8553,-286.0,-83.0,False,False,daily,drop_table
+209,7,train,"These data are available on the CPI
+ home page (http://www.bls.gov/cpi), using the following link
+ http://www.bls.gov/cpi/cpivar2006.pdf
+
+ Calculating Index Changes
+
+ Movements of the indexes from one month to another are usually
+ expressed as percent changes rather than changes in index points, because
+ index point changes are affected by the level of the index in relation to
+ its
+ base period while percent changes are not.",428,2008-09-16,CPI,Aug 2008,positive,large,4.1254,5.372,-0.228,False,False,daily,drop_url
+210,12,train,"Major indicators of labor market activity, seasonally adjusted 
+(Numbers in thousands) 
+ | Quarterly | | 
+ | averages | Monthly data | Aug.- 
+ Category |_________________|__________________________| Sept. 
+ | | | | | | change 
+ | II | III | July | Aug. | Sept. | 
+ | 
+ | 
+ | Unemployment rates 
+ Black or African | | | | | | 
+ Hispanic or Latino | | | | | | 
+ | 
+ Professional and | | | | | | 
+ Education and health | | | | | | 
+ Leisure and | | | | | | 
+ | 
+ | Hours of work (3) 
+ | 
+ | Indexes of aggregate weekly hours (2002=100)(3) 
+ | 
+ | Earnings (3) 
+Average hourly earnings, | | | | | | 
+Average weekly earnings, | | | | | | 
+
+ 1 Includes other industries, not shown separately. 
+ 2 Quarterly averages and the over-the-month change are calculated using 
+unrounded data. 
+ 3 Data relate to private production and nonsupervisory workers. 
+ p = preliminary. 
+
+ - 3 -
+
+ The number of multiple jobholders fell by 398,000 in September to
+7.7 million; multiple jobholders made up 5.3 percent of all employed
+persons. (See table A-6.)
+
+Persons Not in the Labor Force (Household Survey Data)
+
+ About 1.6 million persons (not seasonally adjusted) were marginally
+attached to the labor force in September, 336,000 more than 12 months
+earlier.",1239,2008-10-03,NFP,Sep 2008,negative,large,-5.4839,-451.0,-165.0,False,False,daily,drop_table
+211,7,train,"These data are available on the CPI
+ home page (http://www.bls.gov/cpi), using the following link
+ http://www.bls.gov/cpi/cpivar2006.pdf
+
+ Calculating Index Changes
+
+ Movements of the indexes from one month to another are usually
+ expressed as percent changes rather than changes in index points, because
+ index point changes are affected by the level of the index in relation to
+ its
+ base period while percent changes are not.",428,2008-10-16,CPI,Sep 2008,positive,large,1.5072,4.937,-0.435,False,False,daily,drop_url
+212,13,train,"Major indicators of labor market activity, seasonally adjusted 
+(Numbers in thousands) 
+ | Quarterly | | 
+ | averages | Monthly data | Sept.- 
+ Category |_________________|__________________________| Oct. 
+ | | | | | | change 
+ | II | III | Aug. | Sept. | Oct. | 
+ | 
+ | 
+ | Unemployment rates 
+ Black or African | | | | | | 
+ Hispanic or Latino | | | | | | 
+ | 
+ Professional and | | | | | | 
+ Education and health | | | | | | 
+ Leisure and | | | | | | 
+ | 
+ | Hours of work (3) 
+ | 
+ | Indexes of aggregate weekly hours (2002=100)(3) 
+ | 
+ | Earnings (3) 
+Average hourly earnings, | | | | | | 
+Average weekly earnings, | | | | | | 
+
+ 1 Includes other industries, not shown separately. 
+ 2 Quarterly averages and the over-the-month change are calculated using 
+unrounded data. 
+ 3 Data relate to private production and nonsupervisory workers. 
+ p = preliminary. 
+
+ - 3 -
+
+ In October, the number of persons who worked part time for economic reasons 
+(sometimes referred to as involuntary part-time workers) rose by 645,000 to 6.7 
+million.",1040,2008-11-07,NFP,Oct 2008,positive,large,0.9731,-469.0,-18.0,False,False,daily,drop_table
+213,7,train,"These data are available on the CPI
+ home page (http://www.bls.gov/cpi), using the following link
+ http://www.bls.gov/cpi/cpivar2006.pdf
+
+ Calculating Index Changes
+
+ Movements of the indexes from one month to another are usually
+ expressed as percent changes rather than changes in index points, because
+ index point changes are affected by the level of the index in relation to
+ its
+ base period while percent changes are not.",428,2008-11-19,CPI,Oct 2008,negative,large,-14.1699,3.655,-1.282,False,False,daily,drop_url
+214,11,train,"Major indicators of labor market activity, seasonally adjusted 
+(Numbers in thousands) 
+ | Quarterly | | 
+ | averages | Monthly data | Oct.- 
+ Category |_________________|__________________________| Nov. 
+ | | | | | | change 
+ | II | III | Sept. | Oct. | Nov. | 
+ | 
+ | 
+ | Unemployment rates 
+ Black or African | | | | | | 
+ Hispanic or Latino | | | | | | 
+ | 
+ Professional and | | | | | | 
+ Education and health | | | | | | 
+ Leisure and | | | | | | 
+ | 
+ | Hours of work (3) 
+ | 
+ | Indexes of aggregate weekly hours (2002=100)(3) 
+ | 
+ | Earnings (3) 
+Average hourly earnings, | | | | | | 
+Average weekly earnings, | | | | | | 
+
+ 1 Includes other industries, not shown separately. 
+ 2 Quarterly averages and the over-the-month change are calculated using 
+unrounded data. 
+ 3 Data relate to private production and nonsupervisory workers. 
+ p = preliminary. 
+
+ - 3 -
+
+Persons Not in the Labor Force (Household Survey Data)
+
+ About 1.9 million persons (not seasonally adjusted) were marginally
+attached to the labor force in November, 584,000 more than 12 months
+earlier.",1074,2008-12-05,NFP,Nov 2008,positive,large,6.0648,-750.0,-281.0,False,False,daily,drop_table
+215,7,train,"These data are available on the CPI
+ home page (http://www.bls.gov/cpi), using the following link
+ http://www.bls.gov/cpi/cpivar2006.pdf
+
+ Calculating Index Changes
+
+ Movements of the indexes from one month to another are usually
+ expressed as percent changes rather than changes in index points, because
+ index point changes are affected by the level of the index in relation to
+ its
+ base period while percent changes are not.",428,2008-12-16,CPI,Nov 2008,positive,large,13.0111,1.07,-2.585,False,True,daily,drop_url
+216,10,train,"Major indicators of labor market activity, seasonally adjusted 
+(Numbers in thousands) 
+ | Quarterly | | 
+ | averages | Monthly data | Nov.- 
+ Category |_________________|__________________________| Dec. 
+ | | | | | | change 
+ | III | IV | Oct. | Nov. | Dec. | 
+ | 
+ | 
+ | Unemployment rates 
+ Black or African | | | | | | 
+ Hispanic or Latino | | | | | | 
+ | 
+ Professional and | | | | | | 
+ Education and health | | | | | | 
+ Leisure and | | | | | | 
+ | 
+ | Hours of work (3) 
+ | 
+ | Indexes of aggregate weekly hours (2002=100)(3) 
+ | 
+ | Earnings (3) 
+Average hourly earnings, | | | | | | 
+Average weekly earnings, | | | | | | 
+
+ 1 Includes other industries, not shown separately. 
+ 2 Quarterly averages and the over-the-month change are calculated using 
+unrounded data. 
+ 3 Data relate to private production and nonsupervisory workers. 
+ p = preliminary.",860,2009-01-09,NFP,Dec 2008,negative,large,-2.8508,-694.0,56.0,False,False,daily,drop_table
+217,7,train,"These data are available on the CPI
+ home page (http://www.bls.gov/cpi), using the following link
+ http://www.bls.gov/cpi/cpivar2006.pdf
+
+ Calculating Index Changes
+
+ Movements of the indexes from one month to another are usually
+ expressed as percent changes rather than changes in index points, because
+ index point changes are affected by the level of the index in relation to
+ its base period while percent changes are not.",427,2009-01-16,CPI,Dec 2008,negative,large,-6.8469,0.091,-0.979,False,False,daily,drop_url
+219,7,train,"These data are available on the CPI
+ home page (http://www.bls.gov/cpi), using the following link
+ http://www.bls.gov/cpi/cpivar2006.pdf
+
+ Calculating Index Changes
+
+ Movements of the indexes from one month to another are usually
+ expressed as percent changes rather than changes in index points, because
+ index point changes are affected by the level of the index in relation to
+ its base period while percent changes are not.",427,2009-02-20,CPI,Jan 2009,negative,large,-7.0088,0.03,-0.061,False,False,daily,drop_url
+220,9,train,"Major indicators of labor market activity, seasonally adjusted 
+(Numbers in thousands) 
+ | Quarterly | | 
+ | averages | Monthly data | Jan.- 
+ Category |_________________|__________________________| Feb. 
+ | | | | | | change 
+ | III | IV | Dec. | Jan. | Feb. | 
+ | 
+ | 
+ | Unemployment rates 
+ Black or African | | | | | | 
+ Hispanic or Latino | | | | | | 
+ | 
+ Professional and | | | | | | 
+ Education and health | | | | | | 
+ Leisure and | | | | | | 
+ | 
+ | Hours of work (3) 
+ | 
+ | Indexes of aggregate weekly hours (2002=100)(3) 
+ | 
+ | Earnings (3) 
+Average hourly earnings, | | | | | | 
+Average weekly earnings, | | | | | | 
+
+ 1 Includes other industries, not shown separately. 
+ 2 Quarterly averages and the over-the-month change are calculated using 
+unrounded data. 
+ 3 Data relate to private production and nonsupervisory workers. 
+ p = preliminary. 
+
+ - 3 -
+
+Total Employment and the Labor Force (Household Survey Data)
+
+ The civilian labor force participation rate was about unchanged at 65.6 per-
+cent.",1016,2009-03-06,NFP,Feb 2009,negative,large,-1.6408,-761.0,7.0,False,False,daily,drop_table
+221,7,train,"These data are available on the CPI
+ home page (http://www.bls.gov/cpi), using the following link
+ http://www.bls.gov/cpi/cpivar2006.pdf
+
+ Calculating Index Changes
+
+ Movements of the indexes from one month to another are usually
+ expressed as percent changes rather than changes in index points, because
+ index point changes are affected by the level of the index in relation to
+ its
+ base period while percent changes are not.",428,2009-03-18,CPI,Feb 2009,positive,large,13.0427,0.236,0.206,False,True,daily,drop_url
+222,9,train,"Major indicators of labor market activity, seasonally adjusted 
+(Numbers in thousands) 
+ | Quarterly | | 
+ | averages | Monthly data | Feb.- 
+ Category |_________________|__________________________| Mar. 
+ | | | | | | change 
+ | IV | I | Jan. | Feb. | Mar. | 
+ | 
+ | 
+ | Unemployment rates 
+ Black or African | | | | | | 
+ Hispanic or Latino | | | | | | 
+ | 
+ Professional and | | | | | | 
+ Education and health | | | | | | 
+ Leisure and | | | | | | 
+ | 
+ | Hours of work (3) 
+ | 
+ | Indexes of aggregate weekly hours (2002=100)(3) 
+ | 
+ | Earnings (3) 
+Average hourly earnings, | | | | | | 
+Average weekly earnings, | | | | | | 
+
+ 1 Includes other industries, not shown separately. 
+ 2 Quarterly averages and the over-the-month change are calculated using 
+unrounded data. 
+ 3 Data relate to private production and nonsupervisory workers. 
+ p = preliminary. 
+
+ - 3 -
+
+Total Employment and the Labor Force (Household Survey Data)
+
+ The civilian labor force participation rate (65.5 percent) was little changed 
+in March.",1020,2009-04-03,NFP,Mar 2009,positive,large,4.6998,-824.0,-63.0,False,False,daily,drop_table
+223,7,train,"These data are available on the CPI
+ home page (http://www.bls.gov/cpi), using the following link
+ http://www.bls.gov/cpi/cpivar2006.pdf
+
+ Calculating Index Changes
+
+ Movements of the indexes from one month to another are usually
+ expressed as percent changes rather than changes in index points, because
+ index point changes are affected by the level of the index in relation to
+ its
+ base period while percent changes are not.",428,2009-04-15,CPI,Mar 2009,positive,large,3.3147,-0.384,-0.62,False,False,daily,drop_url
+224,11,train,"Major indicators of labor market activity, seasonally adjusted 
+(Numbers in thousands) 
+ | Quarterly | | 
+ | averages | Monthly data | Mar.- 
+ Category |_________________|__________________________| Apr. 
+ | | | | | | change 
+ | IV | I | Feb. | Mar. | Apr. | 
+ | 
+ | 
+ | Unemployment rates 
+ Black or African | | | | | | 
+ Hispanic or Latino | | | | | | 
+ | 
+ Professional and | | | | | | 
+ Education and health | | | | | | 
+ Leisure and | | | | | | 
+ | 
+ | Hours of work (3) 
+ | 
+ | Indexes of aggregate weekly hours (2002=100)(3) 
+ | 
+ | Earnings (3) 
+Average hourly earnings, | | | | | | 
+Average weekly earnings, | | | | | | 
+
+ 1 Includes other industries, not shown separately. 
+ 2 Quarterly averages and the over-the-month change are calculated using 
+unrounded data. 
+ 3 Data relate to private production and nonsupervisory workers. 
+ p = preliminary. 
+
+ - 3 -
+
+Persons Not in the Labor Force (Household Survey Data)
+
+ About 2.1 million persons (not seasonally adjusted) were marginally attached
+to the labor force in April, 675,000 more than a year earlier.",1065,2009-05-08,NFP,Apr 2009,positive,large,7.1661,-672.0,152.0,False,False,daily,drop_table
+225,7,train,"These data are available on the CPI home page
+ (http://www.bls.gov/cpi), or by using the following link
+ http://www.bls.gov/cpi/cpivar2008.pdf
+
+ Calculating Index Changes
+
+ Movements of the indexes from one month to another are usually
+ expressed as percent changes rather than changes in index points, because
+ index point changes are affected by the level of the index in relation to
+ its
+ base period while percent changes are not.",434,2009-05-15,CPI,Apr 2009,negative,large,-2.2754,-0.737,-0.353,False,False,daily,drop_url
+226,8,train,"Major indicators of labor market activity, seasonally adjusted 
+(Numbers in thousands) 
+ | Quarterly | | 
+ | averages | Monthly data | Apr.- 
+ Category |_________________|__________________________| May 
+ | | | | | | change 
+ | IV | I | Mar. | Apr. | May | 
+ | 
+ | 
+ | Unemployment rates 
+ Black or African | | | | | | 
+ Hispanic or Latino | | | | | | 
+ | 
+ Professional and | | | | | | 
+ Education and health | | | | | | 
+ Leisure and | | | | | | 
+ | 
+ | Hours of work (3) 
+ | 
+ | Indexes of aggregate weekly hours (2002=100)(3) 
+ | 
+ | Earnings (3) 
+Average hourly earnings, | | | | | | 
+Average weekly earnings, | | | | | | 
+
+ 1 Includes other industries, not shown separately. 
+ 2 Quarterly averages and the over-the-month change are calculated using 
+unrounded data. 
+ 3 Data relate to private production and nonsupervisory workers. 
+ p = preliminary. 
+
+ - 3 -
+
+Total Employment and the Labor Force (Household Survey Data)
+
+ In May, the civilian labor force participation rate was about unchanged 
+at 65.9 percent.",1019,2009-06-05,NFP,May 2009,negative,large,-1.3312,-356.0,316.0,False,False,daily,drop_table
+227,7,train,"These data are available on the CPI home page
+ (http://www.bls.gov/cpi), or by using the following link
+ http://www.bls.gov/cpi/cpivar2008.pdf
+
+ Calculating Index Changes
+
+ Movements of the indexes from one month to another are usually
+ expressed as percent changes rather than changes in index points, because
+ index point changes are affected by the level of the index in relation to
+ its
+ base period while percent changes are not.",434,2009-06-17,CPI,May 2009,negative,large,-3.5926,-1.281,-0.544,False,False,daily,drop_url
+228,6,train,"Major indicators of labor market activity, seasonally adjusted 
+ (Numbers in thousands) 
+ | Quarterly | | 
+ | averages | Monthly data | May - 
+ Category |_________________|__________________________| June 
+ | | | | | | change 
+ | I | II | Apr. | May | June | 
+ | 
+ | 
+ | Unemployment rates 
+ Black or African | | | | | | 
+ Hispanic or Latino | | | | | | 
+ | 
+ Professional and | | | | | | 
+ Education and health | | | | | | 
+ Leisure and | | | | | | 
+ | 
+ | Hours of work (3) 
+ | 
+ | Indexes of aggregate weekly hours (2002=100)(3) 
+ | 
+ | Earnings (3) 
+ Average hourly earnings, | | | | | | 
+ Average weekly earnings, | | | | | | 
+
+ 1 Includes other industries, not shown separately. 
+ 2 Quarterly averages and the over-the-month change are calculated using 
+ unrounded data. 
+ 3 Data relate to private production and nonsupervisory workers. 
+ p = preliminary. 
+
+ - 3 -
+
+Total Employment and the Labor Force (Household Survey Data)
+
+ The civilian labor force participation rate was little changed in
+June at 65.7 percent.",1022,2009-07-02,NFP,Jun 2009,negative,large,-3.7392,-458.0,-102.0,False,False,daily,drop_table
+229,7,train,"These data are available on the CPI home page
+ (http://www.bls.gov/cpi), or by using the following link
+ http://www.bls.gov/cpi/cpivar2008.pdf
+
+ Calculating Index Changes
+
+ Movements of the indexes from one month to another are usually
+ expressed as percent changes rather than changes in index points, because
+ index point changes are affected by the level of the index in relation to
+ its
+ base period while percent changes are not.",434,2009-07-15,CPI,Jun 2009,positive,large,4.623,-1.427,-0.146,False,False,daily,drop_url
+231,3,train,"For further information,
+ please see http://www.bls.gov/bls/changes_to_text_sections_of_nrs.htm.",96,2009-08-14,CPI,Jul 2009,neutral,neutral,-0.1918,-2.097,-0.67,False,False,daily,drop_url
+341,7,train,"These data are available on the CPI home
+ page (http://www.bls.gov/cpi), or by using the following link:
+ http://www.bls.gov/cpi/cpivar2012.pdf 
+
+ Calculating Index Changes
+
+ Movements of the indexes from one month to another are usually expressed as
+ percent changes rather than changes in index points, because index point changes
+ are affected by the level of the index in relation to its base period while 
+ percent changes are not.",436,2014-03-18,CPI,Feb 2014,positive,large,0.7271,1.126,-0.453,False,False,daily,drop_url
+345,7,train,"These data are available on the CPI home page (http://www.bls.gov/cpi), or by
+ using the following link: http://www.bls.gov/cpi/cpivar2013.pdf
+
+ Calculating Index Changes
+
+ Movements of the indexes from one month to another are usually expressed as 
+ percent changes rather than changes in index points, because index point
+ changes are affected by the level of the index in relation to its base period
+ while percent changes are not.",434,2014-05-15,CPI,Apr 2014,negative,large,-1.4446,1.953,0.441,False,False,daily,drop_url
+349,7,train,"These data are available on the CPI home page (http://www.bls.gov/cpi), or 
+ by using the following link: http://www.bls.gov/cpi/cpivar2013.pdf 
+
+ Calculating Index Changes
+
+ Movements of the indexes from one month to another are usually expressed as 
+ percent changes rather than changes in index points, because index point 
+ changes are affected by the level of the index in relation to its base period 
+ while percent changes are not.",438,2014-07-22,CPI,Jun 2014,positive,large,0.8101,2.072,-0.055,False,False,daily,drop_url
+351,7,train,"These data are available on the CPI home page (http://www.bls.gov/cpi), or 
+ by using the following link: http://www.bls.gov/cpi/cpivar2013.pdf 
+
+ Calculating Index Changes
+
+ Movements of the indexes from one month to another are usually expressed as 
+ percent changes rather than changes in index points, because index point 
+ changes are affected by the level of the index in relation to its base period 
+ while percent changes are not.",438,2014-08-19,CPI,Jul 2014,neutral,neutral,0.1187,1.992,-0.08,False,False,daily,drop_url
+353,7,train,"These data are available on the CPI home page (http://www.bls.gov/cpi), or 
+by using the following link: http://www.bls.gov/cpi/cpivar2013.pdf 
+
+Calculating Index Changes
+
+Movements of the indexes from one month to another are usually expressed as 
+percent changes rather than changes in index points, because index point 
+changes are affected by the level of the index in relation to its base period 
+while percent changes are not.",432,2014-09-17,CPI,Aug 2014,positive,large,0.5063,1.7,-0.292,False,False,daily,drop_url
+665,5,test,"For more information on the impact of this error and corrected estimates, see 
+https://www.bls.gov/bls/errata/cps-corrections-april-2025.htm.)
+
+Total nonfarm payroll employment increased by 177,000 in April, and the unemployment rate was
+unchanged at 4.2 percent, the U.S. Bureau of Labor Statistics reported today.",315,2025-05-02,NFP,Apr 2025,positive,large,2.677,108.0,41.0,False,False,daily,drop_url

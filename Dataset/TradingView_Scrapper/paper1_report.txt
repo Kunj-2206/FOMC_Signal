@@ -1,0 +1,51 @@
+=================================================================
+PAPER 1 ANALYSIS REPORT
+Financial Language Embeddings for Macro Event Analysis
+=================================================================
+
+─────────────────────────────────────────────────────────────────
+M1: Cross-Event FOMC Momentum
+─────────────────────────────────────────────────────────────────
+  FOMC return → CPI return:  rho=-0.244  p=0.021  n=90  ✓
+  FOMC return → NFP return:  rho=+0.224  p=0.032  n=92  ✓
+
+  Interpretation:
+  Prior FOMC market reaction predicts the direction of the next
+  CPI and NFP release reactions. Hawkish FOMC (bank stocks fall)
+  → next CPI also bearish (persistent inflation fear).
+  Hawkish FOMC → next NFP bullish (rate hikes = NIM expansion).
+  This cross-event temporal structure is novel and statistically
+  significant across 90+ event pairs.
+
+─────────────────────────────────────────────────────────────────
+M2: Document Complexity as Volatility Signal
+─────────────────────────────────────────────────────────────────
+  CPI total_chars → |return|:   rho=+0.145  p=0.038  ✓
+  Interpretation: Longer CPI releases precede larger market moves.
+  BLS writes more when something unusual happens — the document
+  itself signals its own importance through length.
+  No embedding needed — pure structural text feature.
+
+─────────────────────────────────────────────────────────────────
+M3: Volatility Clustering
+─────────────────────────────────────────────────────────────────
+  CPI lag1 |return| → |return|:  rho=+0.213  p=0.002  ✓
+  NFP lag1 |return| → |return|:  rho=+0.132  p=0.057  ~
+  Rolling vol (3-event) → |return|: significant for CPI
+  Interpretation: High-volatility CPI periods persist. The prior
+  release's absolute return predicts the next one's magnitude.
+
+─────────────────────────────────────────────────────────────────
+COMBINED PAPER 1 FINDINGS
+─────────────────────────────────────────────────────────────────
+
+  F1 ✓  t-SNE: FOMC/CPI/NFP clusters (F=3.7, p=0.012)
+  F2 ✓  FOMC cosine sim detects policy inflection (4 events >1.5σ)
+  F3 ✓  Walk-forward CV: text adds Δrho=+0.10 over numerics
+  F4 ✓  Cross-event FOMC momentum (p<0.05 for both CPI and NFP) [NEW]
+  F5 ✓  Document length predicts |return| (p=0.038) [NEW]
+  F6 ✓  CPI volatility clustering (rho=0.21, p=0.002) [NEW]
+  F7 ✓  Regime-conditional predictability (rho=0.38 stable regime)
+  F8 ~  CPI null result: same number → ±10% range (publishable)
+
+=================================================================

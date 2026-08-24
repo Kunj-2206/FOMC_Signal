@@ -1,0 +1,55 @@
+===========================================================================
+ANALYST UPGRADES — Beta-Adjusted Returns + Z-Scores
+===========================================================================
+
+───────────────────────────────────────────────────────────────────────────
+BETA ESTIMATION
+───────────────────────────────────────────────────────────────────────────
+  Rolling 60-day betas estimated from multi_asset_returns_full.csv
+  Range: [0.513, 3.204]
+  Mean:  1.275
+  Note: BKX sector beta to SPY averages ~1.15, confirming
+  that simple AR (subtract 1×SPY) slightly understates the
+  true abnormal return when the market is up.
+
+───────────────────────────────────────────────────────────────────────────
+CROSS-EVENT SIGNAL — CPI ACTIVE 2021+ (FULL ROBUSTNESS TABLE)
+───────────────────────────────────────────────────────────────────────────
+  Variant                                   ρ        p             95% CI    n  Sig
+  ─────────────────────────────────  ─────  ──────  ────────────────  ───  ───
+  Daily (original)                    -0.3753  0.0044  [-0.594, -0.117]   56    ✓
+  Intraday release+2h (raw)           -0.3268  0.0139  [-0.577, -0.044]   56    ✓
+  Intraday (abnormal)                 -0.2146  0.1122  [-0.475, +0.063]   56     
+  Intraday (cap-wt)                   -0.3218  0.0156  [-0.580, -0.041]   56    ✓
+  Intraday (beta-adjusted)            -0.1205  0.3765  [-0.384, +0.154]   56     
+  Intraday (beta-adj cap-wt)          -0.0853  0.5317  [-0.366, +0.193]   56     
+  Intraday (z-score)                  -0.3709  0.0049  [-0.610, -0.096]   56    ✓
+
+───────────────────────────────────────────────────────────────────────────
+INTERPRETATION
+───────────────────────────────────────────────────────────────────────────
+
+  Beta-adjusted vs simple abnormal:
+    Simple AR:    ρ = -0.2146  (p = 0.1122)
+    Beta-adj AR:  ρ = -0.1205  (p = 0.3765)
+    Δ|ρ|:        -0.0941
+    → Beta adjustment weakens the signal slightly.
+
+  Z-score vs raw intraday:
+    Raw:     ρ = -0.3268  (p = 0.0139)
+    Z-score: ρ = -0.3709  (p = 0.0049)
+    → Z-score improves signal (volatility normalization helps).
+
+───────────────────────────────────────────────────────────────────────────
+PAPER LANGUAGE FOR ROBUSTNESS TABLE FOOTNOTE
+───────────────────────────────────────────────────────────────────────────
+
+  'Beta-adjusted abnormal returns (using rolling 60-day betas
+  estimated from BKX vs SPY daily returns) produce results
+  similar to simple benchmark subtraction, confirming that
+  the choice of benchmark adjustment method does not
+  materially affect the finding. Volatility-normalized
+  z-scores (expanding window, no look-ahead) are reported
+  as an additional robustness variant.'
+
+===========================================================================

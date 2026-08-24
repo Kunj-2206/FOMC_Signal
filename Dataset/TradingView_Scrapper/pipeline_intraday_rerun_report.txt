@@ -1,0 +1,105 @@
+===========================================================================
+PIPELINE INTRADAY RE-RUN — FULL COMPARISON REPORT
+===========================================================================
+  Data source: documents_with_intraday.csv
+
+───────────────────────────────────────────────────────────────────────────
+1. DECAY ANALYSIS (Active 2021+)
+───────────────────────────────────────────────────────────────────────────
+
+  CPI_Daily (close-to-close):
+    Immediate (1-14d)        : ρ=+0.1165  p=0.6917  n=14  
+    Inter-meeting (15-35d)   : ρ=-0.7113  p=0.0004  n=20  ✓
+    Pre-meeting (36-50d)     : ρ=-0.5464  p=0.0351  n=15  ✓
+
+  CPI_Intraday release+2h (raw):
+    Immediate (1-14d)        : ρ=+0.0989  p=0.7366  n=14  
+    Inter-meeting (15-35d)   : ρ=-0.8090  p=0.0000  n=20  ✓
+    Pre-meeting (36-50d)     : ρ=-0.4607  p=0.0839  n=15  ~
+
+  CPI_Intraday release+2h (abnormal):
+    Immediate (1-14d)        : ρ=+0.2220  p=0.4456  n=14  
+    Inter-meeting (15-35d)   : ρ=-0.5895  p=0.0062  n=20  ✓
+    Pre-meeting (36-50d)     : ρ=-0.1786  p=0.5243  n=15  
+
+  CPI_Intraday release+2h (cap-wt):
+    Immediate (1-14d)        : ρ=+0.0505  p=0.8637  n=14  
+    Inter-meeting (15-35d)   : ρ=-0.7985  p=0.0000  n=20  ✓
+    Pre-meeting (36-50d)     : ρ=-0.4214  p=0.1177  n=15  
+
+  NFP_Daily (close-to-close):
+    Immediate (1-14d)        : ρ=+0.0143  p=0.9597  n=15  
+    Inter-meeting (15-35d)   : ρ=+0.0556  p=0.8158  n=20  
+    Pre-meeting (36-50d)     : ρ=+0.0210  p=0.9484  n=12  
+
+  NFP_Intraday release+2h (raw):
+    Immediate (1-14d)        : ρ=-0.2393  p=0.3904  n=15  
+    Inter-meeting (15-35d)   : ρ=-0.0165  p=0.9448  n=20  
+    Pre-meeting (36-50d)     : ρ=+0.2238  p=0.4845  n=12  
+
+  NFP_Intraday release+2h (abnormal):
+    Immediate (1-14d)        : ρ=+0.0964  p=0.7325  n=15  
+    Inter-meeting (15-35d)   : ρ=-0.2451  p=0.2976  n=20  
+    Pre-meeting (36-50d)     : ρ=+0.2308  p=0.4705  n=12  
+
+  NFP_Intraday release+2h (cap-wt):
+    Immediate (1-14d)        : ρ=-0.2464  p=0.3760  n=15  
+    Inter-meeting (15-35d)   : ρ=-0.0271  p=0.9098  n=20  
+    Pre-meeting (36-50d)     : ρ=+0.2727  p=0.3911  n=12  
+
+───────────────────────────────────────────────────────────────────────────
+2. STRUCTURAL BREAK (Bai-Perron)
+───────────────────────────────────────────────────────────────────────────
+  CPI_Daily (close-to-close): break=2021  F=3.758  p=0.0273  ✓
+  CPI_Intraday release+2h (raw): break=2023  F=2.848  p=0.0634  ~
+  CPI_Intraday release+2h (abnormal): break=2023  F=3.012  p=0.0544  ~
+  CPI_Intraday release+2h (cap-wt): break=2023  F=2.617  p=0.0788  ~
+
+───────────────────────────────────────────────────────────────────────────
+3. UNIFIED SIGNAL — Decay × Consistency
+───────────────────────────────────────────────────────────────────────────
+
+  Daily (close-to-close) (λ=0.0088, half-life=78d):
+    plain               : ρ=-0.3724  p=0.0047  CI=[-0.592,-0.112]  n=56  ✓
+    decay               : ρ=-0.3774  p=0.0041  CI=[-0.605,-0.113]  n=56  ✓
+    consistency         : ρ=-0.3740  p=0.0045  CI=[-0.600,-0.118]  n=56  ✓
+    unified             : ρ=-0.3767  p=0.0042  CI=[-0.602,-0.115]  n=56  ✓
+
+  Intraday release+2h (raw) (λ=0.0349, half-life=20d):
+    plain               : ρ=-0.3268  p=0.0139  CI=[-0.579,-0.050]  n=56  ✓
+    decay               : ρ=-0.3377  p=0.0109  CI=[-0.590,-0.066]  n=56  ✓
+    consistency         : ρ=-0.3264  p=0.0141  CI=[-0.577,-0.048]  n=56  ✓
+    unified             : ρ=-0.3364  p=0.0112  CI=[-0.575,-0.067]  n=56  ✓
+
+  Intraday release+2h (abnormal) (λ=0.0024, half-life=292d):
+    plain               : ρ=-0.2146  p=0.1122  CI=[-0.460,+0.040]  n=56  
+    decay               : ρ=-0.2316  p=0.0859  CI=[-0.478,+0.030]  n=56  ~
+    consistency         : ρ=-0.2136  p=0.1140  CI=[-0.471,+0.060]  n=56  
+    unified             : ρ=-0.2316  p=0.0859  CI=[-0.479,+0.038]  n=56  ~
+
+  Intraday release+2h (cap-wt) (λ=0.0272, half-life=26d):
+    plain               : ρ=-0.3218  p=0.0156  CI=[-0.556,-0.019]  n=56  ✓
+    decay               : ρ=-0.3396  p=0.0105  CI=[-0.568,-0.067]  n=56  ✓
+    consistency         : ρ=-0.3266  p=0.0140  CI=[-0.580,-0.018]  n=56  ✓
+    unified             : ρ=-0.3406  p=0.0102  CI=[-0.578,-0.058]  n=56  ✓
+
+───────────────────────────────────────────────────────────────────────────
+4. BACKTEST — Strategy Sharpe Ratios
+───────────────────────────────────────────────────────────────────────────
+  Daily (close-to-close):
+    Sharpe=+0.85  Hit=62.5%  Mean=+0.479%  Cum=+29.3%  n=56
+  Intraday release+2h (raw):
+    Sharpe=+0.86  Hit=62.5%  Mean=+0.486%  Cum=+29.9%  n=56
+  Intraday release+2h (abnormal):
+    Sharpe=+0.43  Hit=53.6%  Mean=+0.249%  Cum=+13.7%  n=56
+  Intraday release+2h (cap-wt):
+    Sharpe=+0.87  Hit=62.5%  Mean=+0.489%  Cum=+30.0%  n=56
+
+───────────────────────────────────────────────────────────────────────────
+SUMMARY: Daily vs Intraday
+───────────────────────────────────────────────────────────────────────────
+  Intraday FOMC returns (release+2h window) available.
+  Compare 'Daily' rows vs 'Intraday' rows above to assess
+  whether each finding holds with cleaner event-window data.
+
+===========================================================================

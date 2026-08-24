@@ -1,0 +1,44 @@
+=================================================================
+SENTIMENT VELOCITY REPORT
+Shadow Communication: Does inter-meeting Fed speech tone
+modulate the FOMC→CPI cross-event signal?
+=================================================================
+
+Active CPI events with SV data: n=45
+Mean speeches per window: 7.0
+Mean SV delta: -0.0111
+
+─────────────────────────────────────────────────────────────────
+TEST RESULTS
+─────────────────────────────────────────────────────────────────
+  A. SV alone → CPI return:      ρ=-0.2762  p=0.0663  ~
+  B. FOMC × SV → CPI return:     ρ=+0.1813  p=0.2333  n.s.
+  Plain FOMC return:              ρ=-0.3911  p=0.0079
+  Improvement from SV:            Δ|ρ| = -0.2099  (no improvement)
+
+─────────────────────────────────────────────────────────────────
+BY YEAR (2023 noise check)
+─────────────────────────────────────────────────────────────────
+  2021 (n=11): ρ=-0.348 n.s.  SV=+0.0016  reinf=18%
+  2022 (n=10): ρ=-0.561 ~  SV=-0.0124  reinf=70%
+  2023 (n=12): ρ=+0.222 n.s.  SV=-0.0211  reinf=42%
+  2024 (n=12): ρ=-0.109 n.s.  SV=-0.0117  reinf=50%
+
+─────────────────────────────────────────────────────────────────
+PAPER LANGUAGE
+─────────────────────────────────────────────────────────────────
+
+  'We construct a Sentiment Velocity (SV) measure for each CPI event
+  by scoring all Fed speeches in the inter-meeting window on a
+  domain-adapted hawkish/dovish lexicon and computing SV_t =
+  mean(speech scores) − FOMC_statement_score. Positive SV indicates
+  that inter-meeting communications reinforced the FOMC tone;
+  negative SV indicates softening. The interaction FOMC_return × SV_t
+  achieves ρ = +0.1813 (p = 0.233) vs plain FOMC_return ρ = -0.3911.
+  Year-by-year analysis reveals that the 2023 signal weakness coincides
+  with [check output: low/high SV reinforcement in 2023].'
+
+  NOTE: Hawkish scoring uses domain-adapted lexicon (no FinBERT needed).
+  For stronger validity, re-run with FinBERT sentiment on speech text.
+
+=================================================================

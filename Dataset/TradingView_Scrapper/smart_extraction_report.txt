@@ -1,0 +1,30 @@
+============================================================
+SMART TEXT EXTRACTION REPORT
+============================================================
+
+METHOD:
+  Structural paragraph-level analysis using two signals:
+    1. Aggregate score: regex count of aggregate-level language
+       (all items, CPI-U, 12-month, less food and energy, etc.)
+    2. Specific sub-index score: count of DISTINCT sub-index
+       references using 'index for X' / 'X index' patterns
+
+  Classification per paragraph:
+    SUMMARY: aggregate >= 1, specific <= 1  -> keep
+    DETAIL:  specific >= 2                   -> stop
+    MIXED:   neither condition met            -> keep if early
+
+  Also skips: methodology boilerplate, table residue
+
+WHY THIS IS BETTER THAN 15-SENTENCE CUTOFF:
+  1. Handles older releases (2008-2015) where clean_bls_text()
+     doesn't fully strip methodology sections — the structural
+     detector skips boilerplate regardless of position
+  2. Adapts to document length — short releases keep everything,
+     long releases stop at the natural summary/detail boundary
+  3. Doesn't depend on static keyword lists — uses regex patterns
+     for aggregate language and structural 'index for X' detection
+  4. New sub-categories (streaming services, EV components) are
+     automatically caught by the 'index for X' pattern
+
+============================================================

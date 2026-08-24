@@ -1,0 +1,74 @@
+================================================================================
+CROSS-EVENT SIGNAL ROBUSTNESS: Daily vs Intraday Event Windows
+================================================================================
+
+────────────────────────────────────────────────────────────────────────────────
+FOMC → CPI
+────────────────────────────────────────────────────────────────────────────────
+  Variant                      Period                     ρ        p    n             95% CI  Sig
+  ──────────────────────────  ──────────────────  ─────  ──────  ───  ────────────────  ───
+  Daily (original)             Full (2018-2026)     -0.2466  0.0191   90  [-0.455, -0.030]    ✓
+  Tight 1h (raw)               Full (2018-2026)     -0.2327  0.0273   90  [-0.439, -0.013]    ✓
+  Tight 1h (abnormal)          Full (2018-2026)     -0.1199  0.2604   90  [-0.326, +0.080]     
+  Tight 1h (cap-wt)            Full (2018-2026)     -0.2221  0.0353   90  [-0.425, -0.001]    ✓
+  Tight 1h (abn+capwt)         Full (2018-2026)     -0.0589  0.5811   90  [-0.263, +0.140]     
+  Daily (original)             Active (2021+)       -0.3753  0.0044   56  [-0.594, -0.117]    ✓
+  Tight 1h (raw)               Active (2021+)       -0.3268  0.0139   56  [-0.571, -0.057]    ✓
+  Tight 1h (abnormal)          Active (2021+)       -0.2146  0.1122   56  [-0.445, +0.060]     
+  Tight 1h (cap-wt)            Active (2021+)       -0.3218  0.0156   56  [-0.566, -0.047]    ✓
+  Tight 1h (abn+capwt)         Active (2021+)       -0.1882  0.1648   56  [-0.427, +0.076]     
+  Daily (original)             Peak (2022-2023)     -0.5392  0.0065   24  [-0.787, -0.130]    ✓
+  Tight 1h (raw)               Peak (2022-2023)     -0.4120  0.0454   24  [-0.750, +0.021]    ✓
+  Tight 1h (abnormal)          Peak (2022-2023)     -0.1977  0.3544   24  [-0.613, +0.270]     
+  Tight 1h (cap-wt)            Peak (2022-2023)     -0.3798  0.0672   24  [-0.715, +0.062]    ~
+  Tight 1h (abn+capwt)         Peak (2022-2023)     -0.1916  0.3697   24  [-0.600, +0.262]     
+
+────────────────────────────────────────────────────────────────────────────────
+FOMC → NFP
+────────────────────────────────────────────────────────────────────────────────
+  Variant                      Period                     ρ        p    n             95% CI  Sig
+  ──────────────────────────  ──────────────────  ─────  ──────  ───  ────────────────  ───
+  Daily (original)             Full (2018-2026)     +0.2241  0.0317   92  [+0.003, +0.419]    ✓
+  Tight 1h (raw)               Full (2018-2026)     +0.1560  0.1375   92  [-0.072, +0.357]     
+  Tight 1h (abnormal)          Full (2018-2026)     +0.0737  0.4848   92  [-0.138, +0.278]     
+  Tight 1h (cap-wt)            Full (2018-2026)     +0.1431  0.1736   92  [-0.084, +0.356]     
+  Tight 1h (abn+capwt)         Full (2018-2026)     +0.0051  0.9618   92  [-0.201, +0.194]     
+  Daily (original)             Active (2021+)       +0.1490  0.2687   57  [-0.112, +0.393]     
+  Tight 1h (raw)               Active (2021+)       +0.0839  0.5349   57  [-0.211, +0.349]     
+  Tight 1h (abnormal)          Active (2021+)       +0.0508  0.7075   57  [-0.219, +0.323]     
+  Tight 1h (cap-wt)            Active (2021+)       +0.0910  0.5008   57  [-0.212, +0.359]     
+  Tight 1h (abn+capwt)         Active (2021+)       -0.0069  0.9596   57  [-0.262, +0.254]     
+  Daily (original)             Peak (2022-2023)     -0.3490  0.1026   23  [-0.722, +0.143]     
+  Tight 1h (raw)               Peak (2022-2023)     -0.3064  0.1550   23  [-0.730, +0.170]     
+  Tight 1h (abnormal)          Peak (2022-2023)     -0.3124  0.1467   23  [-0.677, +0.143]     
+  Tight 1h (cap-wt)            Peak (2022-2023)     -0.3134  0.1454   23  [-0.749, +0.173]     
+  Tight 1h (abn+capwt)         Peak (2022-2023)     -0.2579  0.2348   23  [-0.627, +0.185]     
+
+────────────────────────────────────────────────────────────────────────────────
+KEY FINDINGS
+────────────────────────────────────────────────────────────────────────────────
+
+  CPI Active (2021+):
+    Daily:      ρ = -0.3753  (p = 0.0044)
+    Tight 1h:   ρ = -0.3268  (p = 0.0139)
+    Change:     Δ|ρ| = -0.0485 → signal is WEAKER
+
+    INTERPRETATION: Intraday window produces a WEAKER signal.
+    This suggests the daily close-to-close captures additional
+    information beyond the 1h statement reaction (e.g., press
+    conference, after-market repricing, late-day flow).
+
+────────────────────────────────────────────────────────────────────────────────
+RECOMMENDED PAPER LANGUAGE
+────────────────────────────────────────────────────────────────────────────────
+
+  'To verify that cross-event momentum reflects FOMC statement
+  reactions rather than confounding intraday factors, we re-estimate
+  the signal using 1-hour event windows (13:00-14:00 ET) from
+  Alpaca historical bars, following Gürkaynak et al. (2005).
+  Table X reports results across daily close-to-close, tight
+  (1-hour), and extended (2-hour) windows, with raw, abnormal
+  (benchmark-adjusted), and cap-weighted variants. [INSERT
+  FINDINGS FROM TABLE ABOVE].'
+
+================================================================================

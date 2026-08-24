@@ -1,0 +1,105 @@
+=================================================================
+PAPER IMPROVEMENTS — IMPLEMENTATION REPORT
+=================================================================
+
+─────────────────────────────────────────────────────────────────
+ITEM 1: Classifier Validation (replaces t-SNE overclaim)
+─────────────────────────────────────────────────────────────────
+  TF-IDF + LogReg       : Acc=1.0000  Macro-F1=1.0000
+  TF-IDF + SVM          : Acc=1.0000  Macro-F1=1.0000
+  FinBERT + LogReg      : Acc=0.9979  Macro-F1=0.9962
+  FinBERT + SVM         : Acc=0.9979  Macro-F1=0.9962
+  Silhouette score: 0.2411
+  Davies-Bouldin:   1.8229
+
+  LANGUAGE UPDATE: Replace 'perfect separation' with:
+  'clear and statistically significant separation (Accuracy=XX%, F1=XX%)'
+
+─────────────────────────────────────────────────────────────────
+ITEM 3: Baseline Comparison by Regime
+─────────────────────────────────────────────────────────────────
+
+  Pre-2020 (inactive):
+    FOMC signal → CPI     : rho=+0.0881  p=0.6893  n=23  
+    TF-IDF (5-CV) → CPI   : rho=-0.4988  p=0.0154  n=23  ✓
+    FOMC signal → NFP     : rho=-0.1282  p=0.5599  n=23  
+    TF-IDF (5-CV) → NFP   : rho=-0.1364  p=0.5350  n=23  
+
+  Active signal (2021-2023):
+    FOMC signal → CPI     : rho=-0.4786  p=0.0031  n=36  ✓
+    TF-IDF (5-CV) → CPI   : rho=+0.3208  p=0.0564  n=36  ~
+    FOMC signal → NFP     : rho=-0.2055  p=0.2436  n=34  
+    TF-IDF (5-CV) → NFP   : rho=+0.0616  p=0.7294  n=34  
+
+  Post-signal (2024+):
+    FOMC signal → CPI     : rho=-0.1813  p=0.4443  n=20  
+    TF-IDF (5-CV) → CPI   : rho=-0.0902  p=0.7052  n=20  
+    FOMC signal → NFP     : rho=+0.3170  p=0.1406  n=23  
+    TF-IDF (5-CV) → NFP   : rho=-0.3597  p=0.0918  n=23  ~
+
+  Full period (2018-2026):
+    FOMC signal → CPI     : rho=-0.2440  p=0.0205  n=90  ✓
+    TF-IDF (5-CV) → CPI   : rho=-0.0670  p=0.5302  n=90  
+    FOMC signal → NFP     : rho=+0.2244  p=0.0315  n=92  ✓
+    TF-IDF (5-CV) → NFP   : rho=-0.1261  p=0.2309  n=92  
+
+─────────────────────────────────────────────────────────────────
+ITEM 8: Crisis Exclusion Robustness (CPI & NFP Separated)
+─────────────────────────────────────────────────────────────────
+
+  CPI:
+    All data (2018+)              : rho=-0.2440  p=0.0205  n=90  ✓
+    Post-2020                     : rho=-0.3250  p=0.0073  n=67  ✓
+    Post-2021 (active)            : rho=-0.3724  p=0.0047  n=56  ✓
+    Excl. COVID (2020-21)         : rho=-0.1871  p=0.1295  n=67  
+    Excl. rate shock (2022)       : rho=-0.1399  p=0.2217  n=78  
+    Post-2020 excl. COVID         : rho=-0.3159  p=0.0367  n=44  ✓
+    Peak signal (2022-23)         : rho=-0.5392  p=0.0065  n=24  ✓
+
+  NFP:
+    All data (2018+)              : rho=+0.2244  p=0.0315  n=92  ✓
+    Post-2020                     : rho=+0.2870  p=0.0168  n=69  ✓
+    Post-2021 (active)            : rho=+0.1481  p=0.2715  n=57  
+    Excl. COVID (2020-21)         : rho=+0.1005  p=0.4115  n=69  
+    Excl. rate shock (2022)       : rho=+0.3021  p=0.0065  n=80  ✓
+    Post-2020 excl. COVID         : rho=+0.1446  p=0.3376  n=46  
+    Peak signal (2022-23)         : rho=-0.3490  p=0.1026  n=23  
+
+─────────────────────────────────────────────────────────────────
+ITEM 9: Model-Type Conflict Test
+─────────────────────────────────────────────────────────────────
+  Ridge               : txt=-0.0908  num=+0.2186  comb=-0.1053  → no conflict
+  Random Forest       : txt=+0.0023  num=+0.1429  comb=+0.0437  → no conflict
+  Grad. Boosting      : txt=-0.0616  num=+0.1385  comb=+0.0014  → CONFLICT ✓
+
+─────────────────────────────────────────────────────────────────
+ITEM 10: Trading Backtest (2021+)
+─────────────────────────────────────────────────────────────────
+  Hit rate:    62.5%
+  Mean return: +0.479%
+  Sharpe:      +0.851 (annualised)
+
+─────────────────────────────────────────────────────────────────
+ITEM 13: Language Fixes for Paper
+─────────────────────────────────────────────────────────────────
+  Replace: 'perfect separation'  → 'clear and statistically significant separation'
+  Replace: 'correctly identifies' → 'coincides with'
+  Replace: 'direct evidence'      → 'consistent with'
+  Replace: 'proves'               → 'is consistent with'
+  Add:     'we cannot rule out that...' for alternative explanations
+
+─────────────────────────────────────────────────────────────────
+CENTRAL HYPOTHESIS (Item 15 — adopt this)
+─────────────────────────────────────────────────────────────────
+  'Financial text embeddings encode macro regimes that condition
+   return predictability — a relationship that is episodic,
+   emerging during periods of monetary policy uncertainty and
+   dissipating as policy normalises.'
+
+=================================================================
+ITEMS REQUIRING NEW DATA (separate scripts)
+=================================================================
+  Item 2: FOMC dataset expansion → fetch_fomc_historical.py
+  Item 4: VIX controls           → fetch_vix_data.py + partial_correlation.py
+  Item 11: Multiple assets        → fetch_xlf_kre_spy.py
+=================================================================

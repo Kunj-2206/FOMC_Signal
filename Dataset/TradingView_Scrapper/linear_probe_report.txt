@@ -1,0 +1,67 @@
+=================================================================
+FINBERT LINEAR PROBE — FINANCIAL EMBEDDING VALIDATION REPORT
+=================================================================
+
+METHOD
+  Embeddings: frozen ProsusAI/finbert, CLS + mean pool → 1536-dim
+  Classifier: LogisticRegression (C=10.0, balanced weights)
+  Train/val/test split: temporal (no future leakage)
+  Train: 329 docs  Val: 70 docs  Test: 71 docs
+
+LABEL SOURCE
+  Column used: tone_unified
+  Classes: ['easing', 'neutral', 'tightening']
+
+─────────────────────────────────────────────────────────────────
+CLASSIFICATION RESULTS (test set)
+─────────────────────────────────────────────────────────────────
+  Accuracy:     0.3662
+  Macro F1:     0.3517
+  Weighted F1:  0.3089
+  Val F1 (best):0.3764
+
+              precision    recall  f1-score   support
+
+      easing       0.60      0.32      0.41        19
+     neutral       0.67      0.11      0.19        36
+  tightening       0.29      1.00      0.45        16
+
+    accuracy                           0.37        71
+   macro avg       0.52      0.48      0.35        71
+weighted avg       0.56      0.37      0.31        71
+
+
+─────────────────────────────────────────────────────────────────
+CORRELATION ANALYSIS (tone labels vs bank sector returns)
+─────────────────────────────────────────────────────────────────
+  Spearman rho: +0.0499
+  p-value:      0.2799  ← not significant
+  ANOVA F:      0.501
+  ANOVA p:      0.6062  ← groups similar
+
+  Mean return by label:
+    easing        : mean=+0.070%  std=3.095%  n=122
+    neutral       : mean=-0.000%  std=1.805%  n=175
+    tightening    : mean=+0.258%  std=2.563%  n=173
+
+─────────────────────────────────────────────────────────────────
+INTERPRETATION
+─────────────────────────────────────────────────────────────────
+  Macro F1 = 0.3517 → MINIMAL — check label quality and class balance
+
+  Compared to baselines:
+    Random (3-class balanced):  F1 = 0.333
+    This linear probe:          F1 = 0.3517
+    Full fine-tuning (v1-v3):   F1 = 0.28-0.31 (overfitting)
+
+  Linear probing is the standard methodology for validating
+  that pre-trained representations encode a target concept.
+  (Tenney et al. 2019; Hewitt & Liang 2019)
+
+─────────────────────────────────────────────────────────────────
+FILES SAVED
+─────────────────────────────────────────────────────────────────
+  finbert_embeddings.npz    768-dim vectors for all 470 documents
+  linear_probe_report.txt   this report
+  embeddings_2d.csv         t-SNE coords (if sklearn available)
+=================================================================

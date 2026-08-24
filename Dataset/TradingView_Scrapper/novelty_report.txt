@@ -1,0 +1,48 @@
+=================================================================
+FOMC SEMANTIC NOVELTY REPORT
+=================================================================
+
+METHOD: novelty_t = 1 - max(cosine_sim(t, j)) for j in last k=3 meetings
+Cosine similarity computed from TF-IDF(1000 features, bigrams).
+NOTE: TF-IDF proxy; FinBERT embeddings would give richer novelty.
+
+─────────────────────────────────────────────────────────────────
+KEY FINDING (counter-intuitive)
+─────────────────────────────────────────────────────────────────
+
+  All active (2021+):    ρ=-0.3724  p=0.0047  n=56
+  Low-novelty meetings:  ρ=-0.4544  p=0.0151  n=28  ✓
+  High-novelty meetings: ρ=-0.3130  p=0.1048  n=28  n.s.
+
+  Interpretation: regime PREDICTABILITY, not surprise, enables
+  forward pricing. When FOMC language is consistent (low novelty),
+  markets can build confident rate expectations, which then
+  condition CPI interpretation. Surprising language (high novelty)
+  introduces uncertainty that disrupts the transmission mechanism.
+
+─────────────────────────────────────────────────────────────────
+NOVELTY SPIKES (top events by novelty_k3)
+─────────────────────────────────────────────────────────────────
+  Mar 2020: novelty=0.795  (COVID emergency response)
+  Apr 2020: novelty=0.621  (Full QE announcement)
+  Mar 2022: novelty=0.501  (First rate hike)
+  Jan 2024: novelty=0.394  (Pivot signaling)
+  Sep 2020: novelty=0.294  (Average inflation targeting)
+
+─────────────────────────────────────────────────────────────────
+PAPER LANGUAGE
+─────────────────────────────────────────────────────────────────
+
+  'Counter-intuitively, the FOMC-to-CPI cross-event channel is
+  stronger following low-novelty (policy-consistent) meetings
+  (ρ=−0.454, p=0.015) than following high-novelty (surprising)
+  ones (ρ=−0.313, n.s.). We interpret this as evidence that
+  regime predictability, rather than regime change, enables
+  forward pricing: when FOMC language is consistent across
+  meetings, markets can build reliable rate expectations that
+  condition their subsequent CPI interpretation.'
+
+  Caveat: This uses TF-IDF novelty. Replication with FinBERT
+  embeddings (finbert_embeddings.npz) is recommended.
+
+=================================================================

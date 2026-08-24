@@ -1,0 +1,83 @@
+=================================================================
+NIM CROSS-SECTIONAL SORT REPORT
+=================================================================
+
+SORT: Published NIM 2018-2022 (19 BKX constituents, excl. COF)
+  High-NIM: WAL(4.20%), MTB(3.35%), FHN(3.20%), CMA(3.15%),
+            RF(3.10%), HBAN(3.05%), ZION(2.95%), FITB(2.90%), CFG(2.85%)
+  Low-NIM:  KEY(2.80%), TFC(2.75%), PNC(2.70%), USB(2.65%),
+            WFC(2.45%), BAC(2.20%), JPM(2.15%), C(2.10%), MS(0.90%), GS(0.80%)
+
+-----------------------------------------------------------------
+GROUP RESULTS
+-----------------------------------------------------------------
+  BKX index:       rho=-0.3724  p=0.0047  (benchmark)
+  High-NIM group:  rho=-0.2522  p=0.0837  marginal
+  Low-NIM group:   rho=-0.2932  p=0.0431  sig
+  NIM-signal gradient: Spearman rho=+0.3439  p=0.1494  (INVERTED — higher NIM = weaker signal)
+
+-----------------------------------------------------------------
+PER-BANK (sorted by signal strength)
+-----------------------------------------------------------------
+  USB   rho=-0.3882  p=0.0064  NIM=2.65%  Type=Payments          ✓
+  JPM   rho=-0.3500  p=0.0147  NIM=2.15%  Type=Universal         ✓
+  FHN   rho=-0.3428  p=0.0171  NIM=3.20%  Type=Regional          ✓
+  FITB  rho=-0.3272  p=0.0232  NIM=2.90%  Type=Regional          ✓
+  BAC   rho=-0.3248  p=0.0243  NIM=2.20%  Type=Universal         ✓
+  WFC   rho=-0.3066  p=0.0341  NIM=2.45%  Type=Universal         ✓
+  CFG   rho=-0.2970  p=0.0404  NIM=2.85%  Type=Regional          ✓
+  GS    rho=-0.2657  p=0.0680  NIM=0.80%  Type=Trading/IB        ~
+  HBAN  rho=-0.2495  p=0.0872  NIM=3.05%  Type=Regional          ~
+  RF    rho=-0.2494  p=0.0874  NIM=3.10%  Type=Regional          ~
+  KEY   rho=-0.2382  p=0.1031  NIM=2.80%  Type=Regional          n.s.
+  TFC   rho=-0.2189  p=0.1350  NIM=2.75%  Type=Regional          n.s.
+  C     rho=-0.2129  p=0.1462  NIM=2.10%  Type=Universal         n.s.
+  PNC   rho=-0.2073  p=0.1574  NIM=2.70%  Type=Regional (Lg)     n.s.
+  MS    rho=-0.1898  p=0.1962  NIM=0.90%  Type=Wealth Mgmt       n.s.
+  CMA   rho=-0.1778  p=0.2266  NIM=3.15%  Type=Commercial        n.s.
+  ZION  rho=-0.1590  p=0.2804  NIM=2.95%  Type=Commercial        n.s.
+  WAL   rho=-0.1182  p=0.4236  NIM=4.20%  Type=Commercial        n.s.
+  MTB   rho=-0.1024  p=0.4885  NIM=3.35%  Type=Commercial        n.s.
+
+-----------------------------------------------------------------
+VERDICT
+-----------------------------------------------------------------
+
+  NIM IS NOT THE PRIMARY CHANNEL.
+  Highest-NIM banks (WAL 4.20%, MTB 3.35%) have the WEAKEST signals.
+  NIM-signal Spearman rho=+0.34 (inverted gradient, p=0.15).
+
+  REVISED MECHANISM: DEPOSIT FRANCHISE x RATE REPRICING CAPACITY
+  Strongest signals: USB, JPM, BAC, FITB, BAC
+    - Large deposit-funded balance sheets
+    - Active institutional rate desks
+    - Asset-sensitive loan books that reprice quickly
+  Weakest signals: WAL, MTB (highest NIM)
+    - CPI-day returns dominated by CRE/credit idiosyncrasy
+    - Idiosyncratic noise overwhelms the macro rate signal
+
+  RATE BETA SORT (robustness):
+    High rate-beta: rho=-0.3118  p=0.0309
+    Low  rate-beta: rho=-0.2798  p=0.0541
+    Beta sort is directionally consistent (higher beta = stronger signal).
+
+-----------------------------------------------------------------
+REQUIRED PAPER UPDATE
+-----------------------------------------------------------------
+
+  Replace: 'NIM channel'
+  With:    'rate repricing channel via deposit-franchise banks'
+
+  PAPER LANGUAGE:
+  'Cross-sectional evidence challenges a pure NIM interpretation.
+   Sorting BKX constituents by published NIM yields a positive
+   (inverted) gradient (Spearman rho=+0.34, p=0.15) — higher-NIM
+   banks show weaker signals. USB, JPM, and BAC generate the strongest
+   per-bank FOMC->CPI signals; WAL and MTB, the two highest-NIM banks,
+   generate the weakest. These latter banks CPI-day returns are
+   dominated by commercial real estate and credit quality factors
+   idiosyncratic to their concentrated loan books. We reinterpret the
+   mechanism as a rate repricing channel operating through deposit-
+   franchise banks with institutional rate-setting capacity.'
+
+=================================================================

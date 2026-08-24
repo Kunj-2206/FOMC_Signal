@@ -1,0 +1,5457 @@
+[
+  {
+    "id": "tag:reuters.com,2026:newsml_L6N3YZ0Z0:0",
+    "title": "Waymo’s big payday, plus Ford’s enduring aluminum headache",
+    "provider": "reuters",
+    "sourceLogoId": "reuters",
+    "published": 1770134401,
+    "source": "Reuters",
+    "urgency": 2,
+    "permission": "headline",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      },
+      {
+        "symbol": "NYSE:F",
+        "logoid": "ford"
+      },
+      {
+        "symbol": "TSE:7203",
+        "logoid": "toyota"
+      }
+    ],
+    "storyPath": "/news/reuters.com,2026:newsml_L6N3YZ0Z0:0-waymo-s-big-payday-plus-ford-s-enduring-aluminum-headache/"
+  },
+  {
+    "id": "DJN_SN20260203010439:0",
+    "title": "Now that SpaceX and xAI have merged, is Tesla next?",
+    "provider": "market-watch",
+    "sourceLogoId": "marketwatch",
+    "published": 1770133860,
+    "source": "MarketWatch",
+    "urgency": 2,
+    "permission": "provider",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      }
+    ],
+    "storyPath": "/news/DJN_SN20260203010439:0/"
+  },
+  {
+    "id": "DJN_DN20260203004662:0",
+    "title": "Tesla Now Owns a Piece of SpaceX. Elon Musk's Companies Are Linking Up. — Barrons.com",
+    "provider": "dow-jones",
+    "sourceLogoId": "dow-jones-newswires",
+    "published": 1770133260,
+    "source": "Dow Jones Newswires",
+    "urgency": 2,
+    "permission": "provider",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:SPACEX"
+      },
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      }
+    ],
+    "storyPath": "/news/DJN_DN20260203004662:0/"
+  },
+  {
+    "id": "DJN_DN20260203004184:0",
+    "title": "Will Elon Musk Merge Tesla With SpaceX After xAI Deal? — WSJ",
+    "provider": "dow-jones",
+    "sourceLogoId": "dow-jones-newswires",
+    "published": 1770129180,
+    "source": "Dow Jones Newswires",
+    "urgency": 2,
+    "permission": "provider",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:SPACEX"
+      },
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      }
+    ],
+    "storyPath": "/news/DJN_DN20260203004184:0/"
+  },
+  {
+    "id": "DJN_DN20260203006039:0",
+    "title": "SpaceX-xAI Deal Seen Decreasing Odds of Tesla Merger — Market Talk",
+    "provider": "dow-jones",
+    "sourceLogoId": "dow-jones-newswires",
+    "published": 1770127680,
+    "source": "Dow Jones Newswires",
+    "urgency": 2,
+    "permission": "provider",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      }
+    ],
+    "storyPath": "/news/DJN_DN20260203006039:0/"
+  },
+  {
+    "id": "zacks:8cde1af74094b:0",
+    "title": "Tesla's Robotaxi Plans for 2026: Is Musk's Timeline Finally Realistic?",
+    "provider": "zacks",
+    "sourceLogoId": "zacks",
+    "published": 1770123720,
+    "source": "Zacks",
+    "urgency": 2,
+    "link": "https://www.zacks.com/stock/news/2827609/tesla-s-robotaxi-plans-for-2026-is-musk-s-timeline-finally-realistic?cid=CS-TRADINGVIEW-FT-analyst_blog|quick_take-2827609",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      }
+    ],
+    "storyPath": "/news/zacks:8cde1af74094b:0-tesla-s-robotaxi-plans-for-2026-is-musk-s-timeline-finally-realistic/"
+  },
+  {
+    "id": "zacks:5aca1784b094b:0",
+    "title": "Tesla's Growing Energy Business: How Strong Is the 2026 Setup?",
+    "provider": "zacks",
+    "sourceLogoId": "zacks",
+    "published": 1770122820,
+    "source": "Zacks",
+    "urgency": 2,
+    "link": "https://www.zacks.com/stock/news/2827591/tesla-s-growing-energy-business-how-strong-is-the-2026-setup?cid=CS-TRADINGVIEW-FT-analyst_blog|quick_take-2827591",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      }
+    ],
+    "storyPath": "/news/zacks:5aca1784b094b:0-tesla-s-growing-energy-business-how-strong-is-the-2026-setup/"
+  },
+  {
+    "id": "stocktwits:203dfa7fc094b:0",
+    "title": "Dan Ives Sees Possibility Of Tesla Eventually Getting Merged With SpaceX And xAI",
+    "provider": "stocktwits",
+    "sourceLogoId": "stocktwits",
+    "published": 1770120727,
+    "source": "Stocktwits",
+    "urgency": 2,
+    "link": "https://stocktwits.com/news-articles/markets/equity/dan-ives-sees-tesla-merged-with-space-x-and-x-ai/cZbisONR4ls",
+    "permission": "provider",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      }
+    ],
+    "storyPath": "/news/stocktwits:203dfa7fc094b:0/"
+  },
+  {
+    "id": "gurufocus:f6db600b9094b:0",
+    "title": "Tesla Adds $41,990 Model Y AWD",
+    "provider": "gurufocus",
+    "sourceLogoId": "gurufocus",
+    "published": 1770118097,
+    "source": "GuruFocus",
+    "urgency": 2,
+    "link": "https://www.gurufocus.com/news/8575862/tesla-adds-41990-model-y-awd",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      }
+    ],
+    "storyPath": "/news/gurufocus:f6db600b9094b:0-tesla-adds-41-990-model-y-awd/"
+  },
+  {
+    "id": "tag:reuters.com,2026:newsml_L4N3YZ0T5:0",
+    "title": "China to ban 'hidden' car door handles to address safety fears",
+    "provider": "reuters",
+    "sourceLogoId": "reuters",
+    "published": 1770116772,
+    "source": "Reuters",
+    "urgency": 2,
+    "permission": "headline",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      },
+      {
+        "symbol": "HKEX:1810",
+        "logoid": "xiaomi"
+      }
+    ],
+    "storyPath": "/news/reuters.com,2026:newsml_L4N3YZ0T5:0-china-to-ban-hidden-car-door-handles-to-address-safety-fears/"
+  },
+  {
+    "id": "DJN_DN20260203002479:0",
+    "title": "Tesla Gains After Musk Announces SpaceX, xAI Merger — Market Talk",
+    "provider": "dow-jones",
+    "sourceLogoId": "dow-jones-newswires",
+    "published": 1770115380,
+    "source": "Dow Jones Newswires",
+    "urgency": 2,
+    "permission": "provider",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      }
+    ],
+    "storyPath": "/news/DJN_DN20260203002479:0/"
+  },
+  {
+    "id": "stocktwits:c3bc839ab094b:0",
+    "title": "Elon Musk Revives Dogecoin ‘Moon’ Talk, Reigniting Questions About Past Tesla, SpaceX Forgotten Promises",
+    "provider": "stocktwits",
+    "sourceLogoId": "stocktwits",
+    "published": 1770112645,
+    "source": "Stocktwits",
+    "urgency": 2,
+    "link": "https://stocktwits.com/news-articles/markets/cryptocurrency/elon-musk-revives-dogecoin-moon-talk-questions-about-tesla-spacex-promises/cZbi8oNR4lm",
+    "permission": "provider",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      },
+      {
+        "symbol": "COINBASE:DOGEUSD",
+        "currency-logoid": "country/US",
+        "base-currency-logoid": "crypto/XTVCDOGE"
+      }
+    ],
+    "storyPath": "/news/stocktwits:c3bc839ab094b:0/"
+  },
+  {
+    "id": "stocktwits:edf0e0f32094b:0",
+    "title": "Tesla Stock Rises Premarket After EV Maker Launches Cheaper Model Y Variant In US",
+    "provider": "stocktwits",
+    "sourceLogoId": "stocktwits",
+    "published": 1770110566,
+    "source": "Stocktwits",
+    "urgency": 2,
+    "link": "https://stocktwits.com/news-articles/markets/equity/tesla-stock-rises-premarket-after-ev-maker-launches-cheaper-model-y-variant-in-us/cZbiFs1R4lS",
+    "permission": "provider",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      }
+    ],
+    "storyPath": "/news/stocktwits:edf0e0f32094b:0/"
+  },
+  {
+    "id": "stocktwits:31807dc23094b:0",
+    "title": "Nasdaq, S&P 500 Futures Edge Higher Ahead Of Earnings Rush: Why PLTR, AMZN, TSLA, WULF Are On Traders' Radar Today",
+    "provider": "stocktwits",
+    "sourceLogoId": "stocktwits",
+    "published": 1770108262,
+    "source": "Stocktwits",
+    "urgency": 2,
+    "link": "https://stocktwits.com/news-articles/markets/equity/nasdaq-sp500-futures-higher-pltr-tsla-amzn-wulf-stocks-to-watch/cZbiVAaR4li",
+    "permission": "provider",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      },
+      {
+        "symbol": "NASDAQ:WULF",
+        "logoid": "terawulf"
+      },
+      {
+        "symbol": "NASDAQ:PLTR",
+        "logoid": "palantir"
+      },
+      {
+        "symbol": "NASDAQ:AMZN",
+        "logoid": "amazon"
+      }
+    ],
+    "storyPath": "/news/stocktwits:31807dc23094b:0/"
+  },
+  {
+    "id": "DJN_DN20260203000706:0",
+    "title": "China Bans Retractable Door Handles on Cars as Safety Concerns Grow — WSJ",
+    "provider": "dow-jones",
+    "sourceLogoId": "dow-jones-newswires",
+    "published": 1770100740,
+    "source": "Dow Jones Newswires",
+    "urgency": 2,
+    "permission": "provider",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      },
+      {
+        "symbol": "HKEX:1810",
+        "logoid": "xiaomi"
+      }
+    ],
+    "storyPath": "/news/DJN_DN20260203000706:0/"
+  },
+  {
+    "id": "stocktwits:3aafe0b18094b:0",
+    "title": "Tesla Stock Faces Retail Whiplash As Musk Shifts Focus To $1.25T SpaceX-xAI Merger",
+    "provider": "stocktwits",
+    "sourceLogoId": "stocktwits",
+    "published": 1770091707,
+    "source": "Stocktwits",
+    "urgency": 2,
+    "link": "https://stocktwits.com/news-articles/markets/equity/tesla-stock-faces-retail-whiplash-as-musk-shifts-focus-to-spacex-xai-merger/cZbiih3R4lP",
+    "permission": "provider",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      },
+      {
+        "symbol": "NASDAQ:SPACEX"
+      }
+    ],
+    "storyPath": "/news/stocktwits:3aafe0b18094b:0/"
+  },
+  {
+    "id": "tag:reuters.com,2026:newsml_P8N3T7063:0",
+    "title": "XAI Has Told Investors It Burned About $9.5 Billion Of Cash Through The First Nine Months Of Last Year - The Information",
+    "provider": "reuters",
+    "sourceLogoId": "reuters",
+    "published": 1770085091,
+    "source": "Reuters",
+    "urgency": 2,
+    "permission": "headline",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      }
+    ],
+    "storyPath": "/news/reuters.com,2026:newsml_P8N3T7063:0-xai-has-told-investors-it-burned-about-9-5-billion-of-cash-through-the-first-nine-months-of-last-year-the-information/"
+  },
+  {
+    "id": "tag:reuters.com,2026:newsml_L4N3YZ04B:0",
+    "title": "Tesla introduces new Model Y variant in US priced at $41,990",
+    "provider": "reuters",
+    "sourceLogoId": "reuters",
+    "published": 1770084836,
+    "source": "Reuters",
+    "urgency": 2,
+    "permission": "headline",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      }
+    ],
+    "storyPath": "/news/reuters.com,2026:newsml_L4N3YZ04B:0-tesla-introduces-new-model-y-variant-in-us-priced-at-41-990/"
+  },
+  {
+    "id": "dpa_afx:1125988a742bc:0",
+    "title": "Elon Musk's SpaceX Acquires XAI",
+    "provider": "dpa_afx",
+    "sourceLogoId": "dpa_afx",
+    "published": 1770083174,
+    "source": "dpa-AFX",
+    "urgency": 2,
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      }
+    ],
+    "storyPath": "/news/dpa_afx:1125988a742bc:0-elon-musk-s-spacex-acquires-xai/"
+  },
+  {
+    "id": "tag:reuters.com,2026:newsml_FWN3YZ000:0",
+    "title": "Tesla Prices Model Y All-Wheel Drive For $41,990 In US - Website",
+    "provider": "reuters",
+    "sourceLogoId": "reuters",
+    "published": 1770082937,
+    "source": "Reuters",
+    "urgency": 2,
+    "permission": "headline",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      }
+    ],
+    "storyPath": "/news/reuters.com,2026:newsml_FWN3YZ000:0-tesla-prices-model-y-all-wheel-drive-for-41-990-in-us-website/"
+  },
+  {
+    "id": "DJN_SN20260202009630:0",
+    "title": "Tesla's stock falls as bleak new sales figures signal more pain for beleaguered EV business",
+    "provider": "market-watch",
+    "sourceLogoId": "marketwatch",
+    "published": 1770078840,
+    "source": "MarketWatch",
+    "urgency": 2,
+    "permission": "provider",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      }
+    ],
+    "storyPath": "/news/DJN_SN20260202009630:0/"
+  },
+  {
+    "id": "DJN_DN20260202007713:0",
+    "title": "What the Blockbuster SpaceX—xAI Merger Can Mean for Tesla Stock — Barrons.com",
+    "provider": "dow-jones",
+    "sourceLogoId": "dow-jones-newswires",
+    "published": 1770070920,
+    "source": "Dow Jones Newswires",
+    "urgency": 2,
+    "permission": "provider",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      },
+      {
+        "symbol": "NASDAQ:SPACEX"
+      }
+    ],
+    "storyPath": "/news/DJN_DN20260202007713:0/"
+  },
+  {
+    "id": "tag:reuters.com,2026:newsml_L6N3YY17D:0",
+    "title": "California's $200 million EV incentive program will require matching funds from automakers",
+    "provider": "reuters",
+    "sourceLogoId": "reuters",
+    "published": 1770070042,
+    "source": "Reuters",
+    "urgency": 2,
+    "permission": "headline",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      },
+      {
+        "symbol": "NYSE:GM",
+        "logoid": "general-motors"
+      }
+    ],
+    "storyPath": "/news/reuters.com,2026:newsml_L6N3YY17D:0-california-s-200-million-ev-incentive-program-will-require-matching-funds-from-automakers/"
+  },
+  {
+    "id": "DJN_DN20260201000428:0",
+    "title": "BYD, Chinese EV Stock Plunge On Weak Data. What That Means for Tesla Stock. — Barrons.com",
+    "provider": "dow-jones",
+    "sourceLogoId": "dow-jones-newswires",
+    "published": 1770067380,
+    "source": "Dow Jones Newswires",
+    "urgency": 2,
+    "permission": "provider",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      }
+    ],
+    "storyPath": "/news/DJN_DN20260201000428:0/"
+  },
+  {
+    "id": "tradingview:165bd20d3c45c:0",
+    "title": "Key facts: Tesla halts Model S and X production; Q4 U.S. sales down 15%",
+    "provider": "tradingview",
+    "sourceLogoId": "tradingview-snaps",
+    "published": 1770062616,
+    "source": "TradingView",
+    "urgency": 2,
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      }
+    ],
+    "storyPath": "/news/tradingview:165bd20d3c45c:0-key-facts-tesla-halts-model-s-and-x-production-q4-u-s-sales-down-15/"
+  },
+  {
+    "id": "gurufocus:fd8f0cfa8094b:0",
+    "title": "AI Data Center Boom Confronts $3 Trillion Bill as Debt Markets Step In",
+    "provider": "gurufocus",
+    "sourceLogoId": "gurufocus",
+    "published": 1770062102,
+    "source": "GuruFocus",
+    "urgency": 2,
+    "link": "https://www.gurufocus.com/news/8573941/ai-data-center-boom-confronts-3-trillion-bill-as-debt-markets-step-in",
+    "relatedSymbols": [
+      {
+        "symbol": "NYSE:JPM",
+        "logoid": "jpmorgan-chase"
+      },
+      {
+        "symbol": "NASDAQ:GOOG",
+        "logoid": "alphabet"
+      },
+      {
+        "symbol": "NASDAQ:AAPL",
+        "logoid": "apple"
+      },
+      {
+        "symbol": "NASDAQ:NVDA",
+        "logoid": "nvidia"
+      },
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      },
+      {
+        "symbol": "NASDAQ:AMZN",
+        "logoid": "amazon"
+      },
+      {
+        "symbol": "NASDAQ:CRWV",
+        "logoid": "coreweave"
+      },
+      {
+        "symbol": "NASDAQ:META",
+        "logoid": "meta-platforms"
+      },
+      {
+        "symbol": "NASDAQ:MSFT",
+        "logoid": "microsoft"
+      }
+    ],
+    "storyPath": "/news/gurufocus:fd8f0cfa8094b:0-ai-data-center-boom-confronts-3-trillion-bill-as-debt-markets-step-in/"
+  },
+  {
+    "id": "gurufocus:a82ae46e5094b:0",
+    "title": "Tesla Europe Sales Slide as France Drops 42%, Norway 88%",
+    "provider": "gurufocus",
+    "sourceLogoId": "gurufocus",
+    "published": 1770062059,
+    "source": "GuruFocus",
+    "urgency": 2,
+    "link": "https://www.gurufocus.com/news/8573935/tesla-europe-sales-slide-as-france-drops-42-norway-88",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      }
+    ],
+    "storyPath": "/news/gurufocus:a82ae46e5094b:0-tesla-europe-sales-slide-as-france-drops-42-norway-88/"
+  },
+  {
+    "id": "DJN_DN20260202007379:0",
+    "title": "Why the S&P 500 at 7000 Is Raising Red Flags — Barrons.com",
+    "provider": "dow-jones",
+    "sourceLogoId": "dow-jones-newswires",
+    "published": 1770056700,
+    "source": "Dow Jones Newswires",
+    "urgency": 2,
+    "permission": "provider",
+    "relatedSymbols": [
+      {
+        "symbol": "CBOE:SPX",
+        "logoid": "indices/s-and-p-500"
+      },
+      {
+        "symbol": "NASDAQ:AAPL",
+        "logoid": "apple"
+      },
+      {
+        "symbol": "NASDAQ:MSFT",
+        "logoid": "microsoft"
+      },
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      }
+    ],
+    "storyPath": "/news/DJN_DN20260202007379:0/"
+  },
+  {
+    "id": "invezz:63a8a1321094b:0",
+    "title": "Europe bulletin: UK job cuts, France breaks gridlock, Tesla’s steep fall",
+    "provider": "invezz",
+    "sourceLogoId": "invezz",
+    "published": 1770056665,
+    "source": "Invezz",
+    "urgency": 2,
+    "link": "https://invezz.com/news/2026/02/02/europe-bulletin-uk-job-cuts-france-breaks-gridlock-teslas-steep-fall/",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      }
+    ],
+    "storyPath": "/news/invezz:63a8a1321094b:0-europe-bulletin-uk-job-cuts-france-breaks-gridlock-tesla-s-steep-fall/"
+  },
+  {
+    "id": "gurufocus:fabecf356094b:0",
+    "title": "Tesla Sees Modest Sales Uptick in Denmark to Start 2026",
+    "provider": "gurufocus",
+    "sourceLogoId": "gurufocus",
+    "published": 1770055235,
+    "source": "GuruFocus",
+    "urgency": 2,
+    "link": "https://www.gurufocus.com/news/8574365/tesla-sees-modest-sales-uptick-in-denmark-to-start-2026",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      }
+    ],
+    "storyPath": "/news/gurufocus:fabecf356094b:0-tesla-sees-modest-sales-uptick-in-denmark-to-start-2026/"
+  },
+  {
+    "id": "gurufocus:fdd85dfd9094b:0",
+    "title": "Tesla Stock Falls on China EV Slump, Analyst Cuts Price Target",
+    "provider": "gurufocus",
+    "sourceLogoId": "gurufocus",
+    "published": 1770053482,
+    "source": "GuruFocus",
+    "urgency": 2,
+    "link": "https://www.gurufocus.com/news/8574375/tesla-stock-falls-on-china-ev-slump-analyst-cuts-price-target",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      },
+      {
+        "symbol": "NYSE:XPEV",
+        "logoid": "xpeng"
+      },
+      {
+        "symbol": "NASDAQ:LI",
+        "logoid": "li"
+      },
+      {
+        "symbol": "NYSE:NIO",
+        "logoid": "nio"
+      }
+    ],
+    "storyPath": "/news/gurufocus:fdd85dfd9094b:0-tesla-stock-falls-on-china-ev-slump-analyst-cuts-price-target/"
+  },
+  {
+    "id": "tag:reuters.com,2026:newsml_S8N3XS00B:0",
+    "title": "Tesla sales in Portugal fall 3.1% in January",
+    "provider": "reuters",
+    "sourceLogoId": "reuters",
+    "published": 1770051916,
+    "source": "Reuters",
+    "urgency": 2,
+    "permission": "headline",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      }
+    ],
+    "storyPath": "/news/reuters.com,2026:newsml_S8N3XS00B:0-tesla-sales-in-portugal-fall-3-1-in-january/"
+  },
+  {
+    "id": "tag:reuters.com,2026:newsml_L8N3YY1TM:0",
+    "title": "Tesla new car sales in Italy jump year-on-year in January, after 2025 drop",
+    "provider": "reuters",
+    "sourceLogoId": "reuters",
+    "published": 1770051892,
+    "source": "Reuters",
+    "urgency": 2,
+    "permission": "headline",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      }
+    ],
+    "storyPath": "/news/reuters.com,2026:newsml_L8N3YY1TM:0-tesla-new-car-sales-in-italy-jump-year-on-year-in-january-after-2025-drop/"
+  },
+  {
+    "id": "invezz:083a8c17e094b:0",
+    "title": "Why is Tesla stock crashing in early trading on Monday?",
+    "provider": "invezz",
+    "sourceLogoId": "invezz",
+    "published": 1770044392,
+    "source": "Invezz",
+    "urgency": 2,
+    "link": "https://invezz.com/news/2026/02/02/why-is-tesla-stock-crashing-in-early-trading-on-monday/",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      }
+    ],
+    "storyPath": "/news/invezz:083a8c17e094b:0-why-is-tesla-stock-crashing-in-early-trading-on-monday/"
+  },
+  {
+    "id": "zacks:2bb54b41d094b:0",
+    "title": "ETFs in Spotlight as Tesla Tops Q4 Earnings, Dips on Revenue Miss",
+    "provider": "zacks",
+    "sourceLogoId": "zacks",
+    "published": 1770043560,
+    "source": "Zacks",
+    "urgency": 2,
+    "link": "https://www.zacks.com/stock/news/2827081/etfs-in-spotlight-as-tesla-tops-q4-earnings-dips-on-revenue-miss?cid=CS-TRADINGVIEW-FT-etf_news_and_commentary-2827081",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      }
+    ],
+    "storyPath": "/news/zacks:2bb54b41d094b:0-etfs-in-spotlight-as-tesla-tops-q4-earnings-dips-on-revenue-miss/"
+  },
+  {
+    "id": "stocktwits:190f0ec4c094b:0",
+    "title": "Tesla’s New Registrations For January Plummet In France and Norway – TSLA Stock Declines Over 2%",
+    "provider": "stocktwits",
+    "sourceLogoId": "stocktwits",
+    "published": 1770035352,
+    "source": "Stocktwits",
+    "urgency": 2,
+    "link": "https://stocktwits.com/news-articles/markets/equity/tesla-norway-france-registrations-decline-january-stock-falls/cZbgZVcR4kE",
+    "permission": "provider",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      }
+    ],
+    "storyPath": "/news/stocktwits:190f0ec4c094b:0/"
+  },
+  {
+    "id": "zacks:35c30da9d094b:0",
+    "title": "Inside Tesla's $20B Capex Plan: How TSLA Is Shaping Its Future",
+    "provider": "zacks",
+    "sourceLogoId": "zacks",
+    "published": 1770034920,
+    "source": "Zacks",
+    "urgency": 2,
+    "link": "https://www.zacks.com/stock/news/2826770/inside-tesla-s-20b-capex-plan-how-tsla-is-shaping-its-future?cid=CS-TRADINGVIEW-FT-analyst_blog|quick_take-2826770",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      }
+    ],
+    "storyPath": "/news/zacks:35c30da9d094b:0-inside-tesla-s-20b-capex-plan-how-tsla-is-shaping-its-future/"
+  },
+  {
+    "id": "DJN_DN20260202003244:0",
+    "title": "Tesla Stock Falls. Ford Could Help Bring Chinese EVs to America. — Barrons.com",
+    "provider": "dow-jones",
+    "sourceLogoId": "dow-jones-newswires",
+    "published": 1770034860,
+    "source": "Dow Jones Newswires",
+    "urgency": 2,
+    "permission": "provider",
+    "relatedSymbols": [
+      {
+        "symbol": "SZSE:002594",
+        "logoid": "byd-electronic"
+      },
+      {
+        "symbol": "NYSE:F",
+        "logoid": "ford"
+      },
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      }
+    ],
+    "storyPath": "/news/DJN_DN20260202003244:0/"
+  },
+  {
+    "id": "zacks:73f97ea03094b:0",
+    "title": "Why Musk's Decision to End Model S/X Production Makes Sense for Tesla",
+    "provider": "zacks",
+    "sourceLogoId": "zacks",
+    "published": 1770034620,
+    "source": "Zacks",
+    "urgency": 2,
+    "link": "https://www.zacks.com/stock/news/2826763/why-musk-s-decision-to-end-model-s-x-production-makes-sense-for-tesla?cid=CS-TRADINGVIEW-FT-analyst_blog|quick_take-2826763",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      }
+    ],
+    "storyPath": "/news/zacks:73f97ea03094b:0-why-musk-s-decision-to-end-model-s-x-production-makes-sense-for-tesla/"
+  },
+  {
+    "id": "tag:reuters.com,2026:newsml_S8N3XY01Y:0",
+    "title": "New Tesla sales in Spain rise 70.1% in January",
+    "provider": "reuters",
+    "sourceLogoId": "reuters",
+    "published": 1770033761,
+    "source": "Reuters",
+    "urgency": 2,
+    "permission": "headline",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      }
+    ],
+    "storyPath": "/news/reuters.com,2026:newsml_S8N3XY01Y:0-new-tesla-sales-in-spain-rise-70-1-in-january/"
+  },
+  {
+    "id": "gurufocus:9b0c0a14c094b:0",
+    "title": "Indonesia Lifts Ban On Musk's Grok",
+    "provider": "gurufocus",
+    "sourceLogoId": "gurufocus",
+    "published": 1770033638,
+    "source": "GuruFocus",
+    "urgency": 2,
+    "link": "https://www.gurufocus.com/news/8571885/indonesia-lifts-ban-on-musks-grok",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      }
+    ],
+    "storyPath": "/news/gurufocus:9b0c0a14c094b:0-indonesia-lifts-ban-on-musk-s-grok/"
+  },
+  {
+    "id": "tag:reuters.com,2026:newsml_L8N3YY0L2:0",
+    "title": "Tesla registrations in Europe show some signs of recovery in January",
+    "provider": "reuters",
+    "sourceLogoId": "reuters",
+    "published": 1770032418,
+    "source": "Reuters",
+    "urgency": 2,
+    "permission": "headline",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      },
+      {
+        "symbol": "SZSE:002594",
+        "logoid": "byd-electronic"
+      }
+    ],
+    "storyPath": "/news/reuters.com,2026:newsml_L8N3YY0L2:0-tesla-registrations-in-europe-show-some-signs-of-recovery-in-january/"
+  },
+  {
+    "id": "tag:reuters.com,2026:newsml_L4N3YY0MA:0",
+    "title": "US stock futures slide as commodity rout rattles markets",
+    "provider": "reuters",
+    "sourceLogoId": "reuters",
+    "published": 1770030172,
+    "source": "Reuters",
+    "urgency": 2,
+    "permission": "headline",
+    "relatedSymbols": [
+      {
+        "symbol": "NYSE:NEM",
+        "logoid": "newmont"
+      },
+      {
+        "symbol": "TSX:ABX",
+        "logoid": "barrick-gold"
+      },
+      {
+        "symbol": "TSX:K",
+        "logoid": "kinross-gold"
+      },
+      {
+        "symbol": "NYSE:HL",
+        "logoid": "hecla-mining"
+      },
+      {
+        "symbol": "NYSE:CDE",
+        "logoid": "coeur-mining"
+      },
+      {
+        "symbol": "NYSE:XOM",
+        "logoid": "exxon"
+      },
+      {
+        "symbol": "NYSE:CVX",
+        "logoid": "chevron"
+      },
+      {
+        "symbol": "CME_MINI:ES1!",
+        "logoid": "indices/s-and-p-500"
+      },
+      {
+        "symbol": "CME_MINI:NQ1!",
+        "logoid": "indices/nasdaq-100"
+      },
+      {
+        "symbol": "TVC:VIX",
+        "logoid": "country/US"
+      },
+      {
+        "symbol": "NASDAQ:NVDA",
+        "logoid": "nvidia"
+      },
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      },
+      {
+        "symbol": "NASDAQ:META",
+        "logoid": "meta-platforms"
+      },
+      {
+        "symbol": "NASDAQ:GOOG",
+        "logoid": "alphabet"
+      },
+      {
+        "symbol": "NASDAQ:MSFT",
+        "logoid": "microsoft"
+      },
+      {
+        "symbol": "NASDAQ:AMZN",
+        "logoid": "amazon"
+      },
+      {
+        "symbol": "NASDAQ:AMD",
+        "logoid": "advanced-micro-devices"
+      },
+      {
+        "symbol": "NYSE:ORCL",
+        "logoid": "oracle"
+      },
+      {
+        "symbol": "NASDAQ:CME",
+        "logoid": "cme"
+      }
+    ],
+    "storyPath": "/news/reuters.com,2026:newsml_L4N3YY0MA:0-us-stock-futures-slide-as-commodity-rout-rattles-markets/"
+  },
+  {
+    "id": "zacks:2e50924b8094b:0",
+    "title": "Meta Platforms, Microsoft, Tesla, Amazon and Alphabet are part of Zacks Earnings Preview",
+    "provider": "zacks",
+    "sourceLogoId": "zacks",
+    "published": 1770028200,
+    "source": "Zacks",
+    "urgency": 2,
+    "link": "https://www.zacks.com/stock/news/2826703/meta-platforms-microsoft-tesla-amazon-and-alphabet-are-part-of-zacks-earnings-preview?cid=CS-TRADINGVIEW-FT-press_releases-2826703",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:AMZN",
+        "logoid": "amazon"
+      },
+      {
+        "symbol": "NASDAQ:GOOG",
+        "logoid": "alphabet"
+      },
+      {
+        "symbol": "NASDAQ:META",
+        "logoid": "meta-platforms"
+      },
+      {
+        "symbol": "NASDAQ:MSFT",
+        "logoid": "microsoft"
+      },
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      }
+    ],
+    "storyPath": "/news/zacks:2e50924b8094b:0-meta-platforms-microsoft-tesla-amazon-and-alphabet-are-part-of-zacks-earnings-preview/"
+  },
+  {
+    "id": "stocktwits:0ac2141f1094b:0",
+    "title": "Nasdaq, S&P 500 Futures Open Week In The Red As Gold, Silver Extend Sharp Selloff: Why ORCL, PLTR, DIS, PHAR, ELPW Are On Traders' Radar Today",
+    "provider": "stocktwits",
+    "sourceLogoId": "stocktwits",
+    "published": 1770026560,
+    "source": "Stocktwits",
+    "urgency": 2,
+    "link": "https://stocktwits.com/news-articles/markets/equity/nasdaq-sp500-futures-lower-orcl-pltr-phar-elpw-stocks-to-watch/cZbg1pWR4kG",
+    "permission": "provider",
+    "relatedSymbols": [
+      {
+        "symbol": "NYSE:ORCL",
+        "logoid": "oracle"
+      },
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      },
+      {
+        "symbol": "NYSE:DIS",
+        "logoid": "walt-disney"
+      }
+    ],
+    "storyPath": "/news/stocktwits:0ac2141f1094b:0/"
+  },
+  {
+    "id": "tag:reuters.com,2026:newsml_S8N3WF03I:0",
+    "title": "Tesla registrations in Denmark increase 3% in January ",
+    "provider": "reuters",
+    "sourceLogoId": "reuters",
+    "published": 1770024058,
+    "source": "Reuters",
+    "urgency": 2,
+    "permission": "headline",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      }
+    ],
+    "storyPath": "/news/reuters.com,2026:newsml_S8N3WF03I:0-tesla-registrations-in-denmark-increase-3-in-january/"
+  },
+  {
+    "id": "stocktwits:c9ca57e11094b:0",
+    "title": "Tesla Slips Premarket: Gary Black Flags 35% Dilution Risk In Possible SpaceX Merger",
+    "provider": "stocktwits",
+    "sourceLogoId": "stocktwits",
+    "published": 1770023279,
+    "source": "Stocktwits",
+    "urgency": 2,
+    "link": "https://stocktwits.com/news-articles/markets/equity/tesla-slips-premarket-gary-black-flags-dilution-risk-in-possible-spacex-merger/cZbg0JKR4jw",
+    "permission": "provider",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      },
+      {
+        "symbol": "NASDAQ:SPACEX"
+      }
+    ],
+    "storyPath": "/news/stocktwits:c9ca57e11094b:0/"
+  },
+  {
+    "id": "tag:reuters.com,2026:newsml_S8N3YM0E2:0",
+    "title": "Tesla registrations in Norway down 88% year-on-year in January",
+    "provider": "reuters",
+    "sourceLogoId": "reuters",
+    "published": 1770023120,
+    "source": "Reuters",
+    "urgency": 2,
+    "permission": "headline",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      }
+    ],
+    "storyPath": "/news/reuters.com,2026:newsml_S8N3YM0E2:0-tesla-registrations-in-norway-down-88-year-on-year-in-january/"
+  },
+  {
+    "id": "tag:reuters.com,2026:newsml_S8N3P80L0:0",
+    "title": "Tesla registrations in Sweden rise 26.4% year-on-year in January",
+    "provider": "reuters",
+    "sourceLogoId": "reuters",
+    "published": 1770019404,
+    "source": "Reuters",
+    "urgency": 2,
+    "permission": "headline",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      }
+    ],
+    "storyPath": "/news/reuters.com,2026:newsml_S8N3P80L0:0-tesla-registrations-in-sweden-rise-26-4-year-on-year-in-january/"
+  },
+  {
+    "id": "cnbctv:b0b6181e8094b:0",
+    "title": "Elon Musk is stressing robots over cars. Here are three humanoid parts suppliers that Morgan Stanley recommends",
+    "provider": "cnbctv",
+    "sourceLogoId": "cnbctv",
+    "published": 1770017313,
+    "source": "CNBC TV18",
+    "urgency": 2,
+    "link": "https://www.cnbctv18.com/access/elon-musk-is-stressing-robots-over-cars-here-are-three-humanoid-parts-suppliers-that-morgan-stanley-recommends-ws-l-19839703.htm",
+    "permission": "provider",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      }
+    ],
+    "storyPath": "/news/cnbctv:b0b6181e8094b:0/"
+  },
+  {
+    "id": "stocktwits:3b0723a6a094b:0",
+    "title": "Tesla Retail Sentiment Hits 6-Month Low As Epstein Files Release Puts Elon Musk Back In The Spotlight",
+    "provider": "stocktwits",
+    "sourceLogoId": "stocktwits",
+    "published": 1770003479,
+    "source": "Stocktwits",
+    "urgency": 2,
+    "link": "https://stocktwits.com/news-articles/markets/equity/tesla-retail-sentiment-6-month-low-epstein-files-put-elon-musk-back-spotlight/cZbgeL5R4jk",
+    "permission": "provider",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      }
+    ],
+    "storyPath": "/news/stocktwits:3b0723a6a094b:0/"
+  },
+  {
+    "id": "tag:reuters.com,2026:newsml_L4N3YX0D7:0",
+    "title": "REUTERS NEWS SCHEDULE AT 10:00 p.m. GMT/6:00 a.m. SGT",
+    "provider": "reuters",
+    "sourceLogoId": "reuters",
+    "published": 1769983240,
+    "source": "Reuters",
+    "urgency": 2,
+    "permission": "headline",
+    "relatedSymbols": [
+      {
+        "symbol": "OMXCOP:NOVO_B",
+        "logoid": "novo-nordisk"
+      },
+      {
+        "symbol": "NYSE:LLY",
+        "logoid": "eli-lilly"
+      },
+      {
+        "symbol": "NASDAQ:AMZN",
+        "logoid": "amazon"
+      },
+      {
+        "symbol": "NASDAQ:GOOG",
+        "logoid": "alphabet"
+      },
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      }
+    ],
+    "storyPath": "/news/reuters.com,2026:newsml_L4N3YX0D7:0-reuters-news-schedule-at-10-00-p-m-gmt-6-00-a-m-sgt/"
+  },
+  {
+    "id": "tradingview:1d97a786dce21:0",
+    "title": "Key facts: Tesla Q4 U.S. sales down 15%; overtakes Bitcoin in rankings; France sales drop 42%",
+    "provider": "tradingview",
+    "sourceLogoId": "tradingview-snaps",
+    "published": 1769976178,
+    "source": "TradingView",
+    "urgency": 2,
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      }
+    ],
+    "storyPath": "/news/tradingview:1d97a786dce21:0-key-facts-tesla-q4-u-s-sales-down-15-overtakes-bitcoin-in-rankings-france-sales-drop-42/"
+  },
+  {
+    "id": "DJN_DN20260201000438:0",
+    "title": "Waymo's Valuation Is More Than Doubling. What That Means for Tesla. — Barrons.com",
+    "provider": "dow-jones",
+    "sourceLogoId": "dow-jones-newswires",
+    "published": 1769970360,
+    "source": "Dow Jones Newswires",
+    "urgency": 2,
+    "permission": "provider",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:GOOG",
+        "logoid": "alphabet"
+      },
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      }
+    ],
+    "storyPath": "/news/DJN_DN20260201000438:0/"
+  },
+  {
+    "id": "tag:reuters.com,2026:newsml_S0N3TQ03U:0",
+    "title": "France new car registrations down 6.55% in January, industry body says",
+    "provider": "reuters",
+    "sourceLogoId": "reuters",
+    "published": 1769906700,
+    "source": "Reuters",
+    "urgency": 2,
+    "permission": "headline",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      },
+      {
+        "symbol": "EURONEXT:RNO",
+        "logoid": "renault"
+      },
+      {
+        "symbol": "MIL:STLAM",
+        "logoid": "stellantis"
+      }
+    ],
+    "storyPath": "/news/reuters.com,2026:newsml_S0N3TQ03U:0-france-new-car-registrations-down-6-55-in-january-industry-body-says/"
+  },
+  {
+    "id": "cryptobriefing:850d07e24094b:0",
+    "title": "Tesla overtakes Bitcoin on global asset leaderboard",
+    "provider": "cryptobriefing",
+    "sourceLogoId": "crypto-briefing",
+    "published": 1769891028,
+    "source": "Crypto Briefing",
+    "urgency": 2,
+    "link": "https://cryptobriefing.com/bitcoin-market-position-falls-tesla/",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      }
+    ],
+    "storyPath": "/news/cryptobriefing:850d07e24094b:0-tesla-overtakes-bitcoin-on-global-asset-leaderboard/"
+  },
+  {
+    "id": "tradingview:2517e667b547c:0",
+    "title": "Key facts: Tesla halts Model S and X production; invests $2B in xAI; SpaceX considers merger",
+    "provider": "tradingview",
+    "sourceLogoId": "tradingview-snaps",
+    "published": 1769889782,
+    "source": "TradingView",
+    "urgency": 2,
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      }
+    ],
+    "storyPath": "/news/tradingview:2517e667b547c:0-key-facts-tesla-halts-model-s-and-x-production-invests-2b-in-xai-spacex-considers-merger/"
+  },
+  {
+    "id": "DJN_DN20260130006921:0",
+    "title": "Dan Ives, Inc. — Barron's",
+    "provider": "dow-jones",
+    "sourceLogoId": "dow-jones-newswires",
+    "published": 1769826600,
+    "source": "Dow Jones Newswires",
+    "urgency": 2,
+    "permission": "provider",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:AAPL",
+        "logoid": "apple"
+      },
+      {
+        "symbol": "NASDAQ:ORBS",
+        "logoid": "eightco"
+      },
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      },
+      {
+        "symbol": "NYSE:ZETA",
+        "logoid": "zeta"
+      }
+    ],
+    "storyPath": "/news/DJN_DN20260130006921:0/"
+  },
+  {
+    "id": "tag:reuters.com,2026:newsml_L6N3YM1CL:0",
+    "title": "Tesla persuades Delaware's top court to slash legal fees in director pay lawsuit",
+    "provider": "reuters",
+    "sourceLogoId": "reuters",
+    "published": 1769816431,
+    "source": "Reuters",
+    "urgency": 2,
+    "permission": "headline",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      },
+      {
+        "symbol": "NYSE:DELL",
+        "logoid": "dell"
+      }
+    ],
+    "storyPath": "/news/reuters.com,2026:newsml_L6N3YM1CL:0-tesla-persuades-delaware-s-top-court-to-slash-legal-fees-in-director-pay-lawsuit/"
+  },
+  {
+    "id": "tag:reuters.com,2026:newsml_L6N3YV168:0",
+    "title": "Combining SpaceX with xAI may be simple for Musk Inc, but Tesla isn't so easy",
+    "provider": "reuters",
+    "sourceLogoId": "reuters",
+    "published": 1769815609,
+    "source": "Reuters",
+    "urgency": 2,
+    "permission": "headline",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      },
+      {
+        "symbol": "NASDAQ:WBD",
+        "logoid": "warner-bros-discovery"
+      },
+      {
+        "symbol": "NASDAQ:META",
+        "logoid": "meta-platforms"
+      },
+      {
+        "symbol": "NASDAQ:MSFT",
+        "logoid": "microsoft"
+      },
+      {
+        "symbol": "NASDAQ:GOOG",
+        "logoid": "alphabet"
+      },
+      {
+        "symbol": "NASDAQ:SPACEX"
+      }
+    ],
+    "storyPath": "/news/reuters.com,2026:newsml_L6N3YV168:0-combining-spacex-with-xai-may-be-simple-for-musk-inc-but-tesla-isn-t-so-easy/"
+  },
+  {
+    "id": "marketbeat:c1bd97731094b:0",
+    "title": "Tesla Kills Legacy Models: Analyst Response Is Meh",
+    "provider": "marketbeat",
+    "sourceLogoId": "marketbeat",
+    "published": 1769808780,
+    "source": "MarketBeat",
+    "urgency": 2,
+    "link": "https://www.marketbeat.com/originals/tesla-kills-legacy-models-analysts-response-is-meh/",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      }
+    ],
+    "storyPath": "/news/marketbeat:c1bd97731094b:0-tesla-kills-legacy-models-analyst-response-is-meh/"
+  },
+  {
+    "id": "DJN_DN20260130004647:0",
+    "title": "Tesla Stock Rebounds From Earnings Dip. SpaceX Is Helping. — Barrons.com",
+    "provider": "dow-jones",
+    "sourceLogoId": "dow-jones-newswires",
+    "published": 1769808780,
+    "source": "Dow Jones Newswires",
+    "urgency": 2,
+    "permission": "provider",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      }
+    ],
+    "storyPath": "/news/DJN_DN20260130004647:0/"
+  },
+  {
+    "id": "tag:reuters.com,2026:newsml_L4N3YV266:0",
+    "title": "Mergers and acquisitions",
+    "provider": "reuters",
+    "sourceLogoId": "reuters",
+    "published": 1769805551,
+    "source": "Reuters",
+    "urgency": 2,
+    "permission": "headline",
+    "relatedSymbols": [
+      {
+        "symbol": "LSE:PINE",
+        "logoid": "pendragon-plc"
+      },
+      {
+        "symbol": "BMFBOVESPA:CBAV3",
+        "logoid": "cba-on-nm"
+      },
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      },
+      {
+        "symbol": "NSE:CONCORDBIO",
+        "logoid": "concord-biotech-ltd"
+      },
+      {
+        "symbol": "ASX:NEC",
+        "logoid": "nine-entertainment-co-holdings-limited"
+      },
+      {
+        "symbol": "NSE:IDBI",
+        "logoid": "idbi-bank"
+      },
+      {
+        "symbol": "NASDAQ:AAPL",
+        "logoid": "apple"
+      },
+      {
+        "symbol": "NASDAQ:CG",
+        "logoid": "the-carlyle-group"
+      },
+      {
+        "symbol": "RUS:LKOH",
+        "logoid": "lukoil"
+      },
+      {
+        "symbol": "NASDAQ:SPACEX"
+      }
+    ],
+    "storyPath": "/news/reuters.com,2026:newsml_L4N3YV266:0-mergers-and-acquisitions/"
+  },
+  {
+    "id": "invezz:106df16ae094b:0",
+    "title": "Tesla stock in focus as Model S and X retire, merger talks draw attention",
+    "provider": "invezz",
+    "sourceLogoId": "invezz",
+    "published": 1769805351,
+    "source": "Invezz",
+    "urgency": 2,
+    "link": "https://invezz.com/news/2026/01/30/tesla-stock-in-focus-as-model-s-and-x-retire-merger-talks-draw-attention/",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      }
+    ],
+    "storyPath": "/news/invezz:106df16ae094b:0-tesla-stock-in-focus-as-model-s-and-x-retire-merger-talks-draw-attention/"
+  },
+  {
+    "id": "tradingview:166596eb118d0:0",
+    "title": "Key facts: Tesla shares drop 3.5%; revenue falls for first time",
+    "provider": "tradingview",
+    "sourceLogoId": "tradingview-snaps",
+    "published": 1769803441,
+    "source": "TradingView",
+    "urgency": 2,
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      }
+    ],
+    "storyPath": "/news/tradingview:166596eb118d0:0-key-facts-tesla-shares-drop-3-5-revenue-falls-for-first-time/"
+  },
+  {
+    "id": "gurufocus:a653a6951094b:0",
+    "title": "Tesla Recasts Strategy as $1.56 Trillion Valuation Outpaces Auto Peers",
+    "provider": "gurufocus",
+    "sourceLogoId": "gurufocus",
+    "published": 1769800882,
+    "source": "GuruFocus",
+    "urgency": 2,
+    "link": "https://www.gurufocus.com/news/8566290/tesla-recasts-strategy-as-156-trillion-valuation-outpaces-auto-peers",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      }
+    ],
+    "storyPath": "/news/gurufocus:a653a6951094b:0-tesla-recasts-strategy-as-1-56-trillion-valuation-outpaces-auto-peers/"
+  },
+  {
+    "id": "invezz:659d2b71a094b:0",
+    "title": "Dan Ives names ‘best in the world’ stocks to bet on ‘Physical AI’",
+    "provider": "invezz",
+    "sourceLogoId": "invezz",
+    "published": 1769799406,
+    "source": "Invezz",
+    "urgency": 2,
+    "link": "https://invezz.com/news/2026/01/30/dan-ives-names-best-in-the-world-stocks-to-bet-on-physical-ai/",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      },
+      {
+        "symbol": "NASDAQ:NVDA",
+        "logoid": "nvidia"
+      },
+      {
+        "symbol": "NASDAQ:AAPL",
+        "logoid": "apple"
+      }
+    ],
+    "storyPath": "/news/invezz:659d2b71a094b:0-dan-ives-names-best-in-the-world-stocks-to-bet-on-physical-ai/"
+  },
+  {
+    "id": "tag:reuters.com,2026:newsml_L6N3YV11N:0",
+    "title": "Tesla climbs as SpaceX merger talks fuel Musk empire consolidation hopes",
+    "provider": "reuters",
+    "sourceLogoId": "reuters",
+    "published": 1769797062,
+    "source": "Reuters",
+    "urgency": 2,
+    "permission": "headline",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      },
+      {
+        "symbol": "NASDAQ:SPACEX"
+      }
+    ],
+    "storyPath": "/news/reuters.com,2026:newsml_L6N3YV11N:0-tesla-climbs-as-spacex-merger-talks-fuel-musk-empire-consolidation-hopes/"
+  },
+  {
+    "id": "tag:reuters.com,2026:newsml_L4N3YV1U9:0",
+    "title": "Tesla jumps as SpaceX merger talks fuel Musk empire consolidation hopes",
+    "provider": "reuters",
+    "sourceLogoId": "reuters",
+    "published": 1769794324,
+    "source": "Reuters",
+    "urgency": 2,
+    "permission": "headline",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      }
+    ],
+    "storyPath": "/news/reuters.com,2026:newsml_L4N3YV1U9:0-tesla-jumps-as-spacex-merger-talks-fuel-musk-empire-consolidation-hopes/"
+  },
+  {
+    "id": "tag:reuters.com,2026:newsml_L6N3YV0YV:0",
+    "title": "Tesla rises; SpaceX eyes merger with EV maker",
+    "provider": "reuters",
+    "sourceLogoId": "reuters",
+    "published": 1769790274,
+    "source": "Reuters",
+    "urgency": 2,
+    "permission": "headline",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      },
+      {
+        "symbol": "TVC:IXIC",
+        "logoid": "indices/nasdaq-composite"
+      },
+      {
+        "symbol": "NASDAQ:SPACEX"
+      }
+    ],
+    "storyPath": "/news/reuters.com,2026:newsml_L6N3YV0YV:0-tesla-rises-spacex-eyes-merger-with-ev-maker/"
+  },
+  {
+    "id": "zacks:99f34805b094b:0",
+    "title": "Meta, Microsoft Earnings Signal AI Payoff Matters: ETFs in Focus",
+    "provider": "zacks",
+    "sourceLogoId": "zacks",
+    "published": 1769785200,
+    "source": "Zacks",
+    "urgency": 2,
+    "link": "https://www.zacks.com/stock/news/2826228/meta-microsoft-earnings-signal-ai-payoff-matters-etfs-in-focus?cid=CS-TRADINGVIEW-FT-etf_news_and_commentary-2826228",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      }
+    ],
+    "storyPath": "/news/zacks:99f34805b094b:0-meta-microsoft-earnings-signal-ai-payoff-matters-etfs-in-focus/"
+  },
+  {
+    "id": "gurufocus:6a73455e8094b:0",
+    "title": "Tesla Ends Model S and X Production to Focus on Robotics Push",
+    "provider": "gurufocus",
+    "sourceLogoId": "gurufocus",
+    "published": 1769775481,
+    "source": "GuruFocus",
+    "urgency": 2,
+    "link": "https://www.gurufocus.com/news/8565587/tesla-ends-model-s-and-x-production-to-focus-on-robotics-push",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      }
+    ],
+    "storyPath": "/news/gurufocus:6a73455e8094b:0-tesla-ends-model-s-and-x-production-to-focus-on-robotics-push/"
+  },
+  {
+    "id": "gurufocus:6998d725d094b:0",
+    "title": "Tesla Shares Spike on Reported SpaceX-xAI Merger Talks",
+    "provider": "gurufocus",
+    "sourceLogoId": "gurufocus",
+    "published": 1769775127,
+    "source": "GuruFocus",
+    "urgency": 2,
+    "link": "https://www.gurufocus.com/news/8565562/tesla-shares-spike-on-reported-spacexxai-merger-talks",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      },
+      {
+        "symbol": "NASDAQ:SPACEX"
+      }
+    ],
+    "storyPath": "/news/gurufocus:6998d725d094b:0-tesla-shares-spike-on-reported-spacex-xai-merger-talks/"
+  },
+  {
+    "id": "zacks:31e794b69094b:0",
+    "title": "Auto Sector Q4 Earnings: 4 Stocks With Surprise Potential",
+    "provider": "zacks",
+    "sourceLogoId": "zacks",
+    "published": 1769775120,
+    "source": "Zacks",
+    "urgency": 2,
+    "link": "https://www.zacks.com/stock/news/2825872/auto-sector-q4-earnings-4-stocks-with-surprise-potential?cid=CS-TRADINGVIEW-FT-earnings_esp-2825872",
+    "relatedSymbols": [
+      {
+        "symbol": "NYSE:GM",
+        "logoid": "general-motors"
+      },
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      },
+      {
+        "symbol": "NYSE:F",
+        "logoid": "ford"
+      }
+    ],
+    "storyPath": "/news/zacks:31e794b69094b:0-auto-sector-q4-earnings-4-stocks-with-surprise-potential/"
+  },
+  {
+    "id": "DJN_DN20260130003928:0",
+    "title": "The End of the Model S Is the Start of a New Tesla — Tim Higgins — WSJ",
+    "provider": "dow-jones",
+    "sourceLogoId": "dow-jones-newswires",
+    "published": 1769774400,
+    "source": "Dow Jones Newswires",
+    "urgency": 2,
+    "permission": "provider",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      }
+    ],
+    "isExclusive": true,
+    "storyPath": "/news/DJN_DN20260130003928:0/"
+  },
+  {
+    "id": "gurufocus:3d0ccf797094b:0",
+    "title": "SpaceX Weighs Tesla, xAI Tie-Ups as $50 Billion IPO Looms",
+    "provider": "gurufocus",
+    "sourceLogoId": "gurufocus",
+    "published": 1769774091,
+    "source": "GuruFocus",
+    "urgency": 2,
+    "link": "https://www.gurufocus.com/news/8565508/spacex-weighs-tesla-xai-tieups-as-50-billion-ipo-looms",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      },
+      {
+        "symbol": "NASDAQ:SPACEX"
+      }
+    ],
+    "storyPath": "/news/gurufocus:3d0ccf797094b:0-spacex-weighs-tesla-xai-tie-ups-as-50-billion-ipo-looms/"
+  },
+  {
+    "id": "DJN_DN20260130003608:0",
+    "title": "Tesla Bucks U.S. Tech Trend Premarket on SpaceX Merger Reports — Market Talk",
+    "provider": "dow-jones",
+    "sourceLogoId": "dow-jones-newswires",
+    "published": 1769772780,
+    "source": "Dow Jones Newswires",
+    "urgency": 2,
+    "permission": "provider",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      }
+    ],
+    "storyPath": "/news/DJN_DN20260130003608:0/"
+  },
+  {
+    "id": "stocktwits:b6fcff188094b:0",
+    "title": "Nasdaq, S&P 500 Futures Slide As Warsh Fed Chair Buzz, Canada Trade Tensions Weigh: Why AAPL, SOFI, SNDK, GME, XOM Are On Traders' Radar Today",
+    "provider": "stocktwits",
+    "sourceLogoId": "stocktwits",
+    "published": 1769765523,
+    "source": "Stocktwits",
+    "urgency": 2,
+    "link": "https://stocktwits.com/news-articles/markets/equity/nasdaq-sp500-futures-slide-aapl-sofi-sndk-gme-xom-stocks-to-watch/cmySXWmR41M",
+    "permission": "provider",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      },
+      {
+        "symbol": "NYSE:GME",
+        "logoid": "gamestop"
+      },
+      {
+        "symbol": "NASDAQ:AAPL",
+        "logoid": "apple"
+      },
+      {
+        "symbol": "NYSE:XOM",
+        "logoid": "exxon"
+      }
+    ],
+    "storyPath": "/news/stocktwits:b6fcff188094b:0/"
+  },
+  {
+    "id": "stocktwits:a861e390a094b:0",
+    "title": "SpaceX-Tesla Merger Would Create ‘Berkshire Hathaway Of The Modern Century,’ Says VC Who Called It Earlier This Month",
+    "provider": "stocktwits",
+    "sourceLogoId": "stocktwits",
+    "published": 1769761289,
+    "source": "Stocktwits",
+    "urgency": 2,
+    "link": "https://stocktwits.com/news-articles/markets/equity/spacex-tesla-merger-would-create-berkshire-hathaway-of-the-modern-century-says-vc-who-called-it-earlier-this-month/cmySOSzR41q",
+    "permission": "provider",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      }
+    ],
+    "storyPath": "/news/stocktwits:a861e390a094b:0/"
+  },
+  {
+    "id": "leverage_shares:0ceb5c84e094b:0",
+    "title": "Tesla Records First Annual Revenue Drop",
+    "provider": "leverage_shares",
+    "sourceLogoId": "leverage-shares",
+    "published": 1769758200,
+    "source": "Leverage Shares",
+    "urgency": 2,
+    "link": "https://leverageshares.com/en-eu/insights/tesla-records-first-annual-revenue-drop/",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      }
+    ],
+    "storyPath": "/news/leverage_shares:0ceb5c84e094b:0-tesla-records-first-annual-revenue-drop/"
+  },
+  {
+    "id": "stocktwits:f2a067e3f094b:0",
+    "title": "Starlink Phone 'Not Out Of The Question,’ Says Elon Musk — But Whatever Happened To The Tesla Phone?",
+    "provider": "stocktwits",
+    "sourceLogoId": "stocktwits",
+    "published": 1769755933,
+    "source": "Stocktwits",
+    "urgency": 2,
+    "link": "https://stocktwits.com/news-articles/markets/equity/starlink-phone-not-out-of-the-question-says-elon-musk-but-what-happened-to-the-tesla-phone/cmySJ55R41o",
+    "permission": "provider",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      }
+    ],
+    "storyPath": "/news/stocktwits:f2a067e3f094b:0/"
+  },
+  {
+    "id": "financemagnates:a8cdae7d6094b:0",
+    "title": "Aussies on CMC Invest Traded Local Stocks Six Times More Than US-Listed Ones",
+    "provider": "financemagnates",
+    "sourceLogoId": "financemagnates",
+    "published": 1769749035,
+    "source": "Finance Magnates",
+    "urgency": 2,
+    "link": "https://www.financemagnates.com/forex/aussies-on-cmc-invest-traded-local-stocks-six-times-more-than-us-listed-ones/",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:NVDA",
+        "logoid": "nvidia"
+      },
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      }
+    ],
+    "storyPath": "/news/financemagnates:a8cdae7d6094b:0-aussies-on-cmc-invest-traded-local-stocks-six-times-more-than-us-listed-ones/"
+  },
+  {
+    "id": "tag:reuters.com,2026:newsml_L6N3YV009:0",
+    "title": "SpaceX in merger talks with other Musk companies ahead of IPO",
+    "provider": "reuters",
+    "sourceLogoId": "reuters",
+    "published": 1769740734,
+    "source": "Reuters",
+    "urgency": 2,
+    "permission": "headline",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      },
+      {
+        "symbol": "NASDAQ:META",
+        "logoid": "meta-platforms"
+      },
+      {
+        "symbol": "NASDAQ:GOOG",
+        "logoid": "alphabet"
+      }
+    ],
+    "isExclusive": true,
+    "storyPath": "/news/reuters.com,2026:newsml_L6N3YV009:0-spacex-in-merger-talks-with-other-musk-companies-ahead-of-ipo/"
+  },
+  {
+    "id": "DJN_SN20260129015247:0",
+    "title": "As SpaceX prepares for its IPO, Elon Musk's empire could get even more intertwined",
+    "provider": "market-watch",
+    "sourceLogoId": "marketwatch",
+    "published": 1769729580,
+    "source": "MarketWatch",
+    "urgency": 2,
+    "permission": "provider",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      }
+    ],
+    "storyPath": "/news/DJN_SN20260129015247:0/"
+  },
+  {
+    "id": "sharecast:b4d932e8b094b:0",
+    "title": " US close: Stocks mixed amid Fed pause, tech volatility and shutdown fears ",
+    "provider": "sharecast",
+    "sourceLogoId": "sharecast",
+    "published": 1769729052,
+    "source": "ShareCast",
+    "urgency": 2,
+    "link": "https://www.sharecast.com/news/market-report-us-close/us-close-stocks-mixed-amid-fed-pause-tech-volatility-and-shutdown-fears--21578564.html",
+    "permission": "provider",
+    "relatedSymbols": [
+      {
+        "symbol": "NYSE:IBM",
+        "logoid": "international-bus-mach"
+      },
+      {
+        "symbol": "NYSE:CAT",
+        "logoid": "caterpillar"
+      },
+      {
+        "symbol": "NYSE:JPM",
+        "logoid": "jpmorgan-chase"
+      },
+      {
+        "symbol": "LSE:DIS",
+        "logoid": "distil-plc-ord-gbp0001"
+      },
+      {
+        "symbol": "NYSE:PG",
+        "logoid": "procter-and-gamble"
+      },
+      {
+        "symbol": "NYSE:V",
+        "logoid": "visa"
+      },
+      {
+        "symbol": "LSE:MRK",
+        "logoid": "marks-electrical-plc-ord-gbp001"
+      },
+      {
+        "symbol": "NYSE:VZ",
+        "logoid": "verizon"
+      },
+      {
+        "symbol": "NYSE:MCD",
+        "logoid": "mcdonalds"
+      },
+      {
+        "symbol": "NYSE:TRV",
+        "logoid": "travelers"
+      },
+      {
+        "symbol": "NASDAQ:MSFT",
+        "logoid": "microsoft"
+      },
+      {
+        "symbol": "NYSE:CRM",
+        "logoid": "salesforce"
+      },
+      {
+        "symbol": "NYSE:BA",
+        "logoid": "boeing"
+      },
+      {
+        "symbol": "NYSE:DOW",
+        "logoid": "dow"
+      },
+      {
+        "symbol": "NYSE:HD",
+        "logoid": "home-depot"
+      },
+      {
+        "symbol": "NASDAQ:CSCO",
+        "logoid": "cisco"
+      },
+      {
+        "symbol": "NYSE:UNH",
+        "logoid": "unitedhealth"
+      },
+      {
+        "symbol": "NASDAQ:INTC",
+        "logoid": "intel"
+      },
+      {
+        "symbol": "NYSE:JNJ",
+        "logoid": "johnson-and-johnson"
+      },
+      {
+        "symbol": "NYSE:LUV",
+        "logoid": "southwest"
+      },
+      {
+        "symbol": "NYSE:RCL",
+        "logoid": "royal-caribbean-cruises"
+      },
+      {
+        "symbol": "NASDAQ:META",
+        "logoid": "meta-platforms"
+      },
+      {
+        "symbol": "NYSE:NCLH",
+        "logoid": "norwegian-cruise-line"
+      },
+      {
+        "symbol": "LSE:CCL",
+        "logoid": "carnival"
+      },
+      {
+        "symbol": "NYSE:BFH",
+        "logoid": "alliance-data-system"
+      },
+      {
+        "symbol": "NYSE:AOS",
+        "logoid": "smith-a-o"
+      },
+      {
+        "symbol": "NYSE:VFC",
+        "logoid": "v-f"
+      },
+      {
+        "symbol": "NASDAQ:CHRW",
+        "logoid": "ch-robinson"
+      },
+      {
+        "symbol": "NYSE:URI",
+        "logoid": "united-rentals"
+      },
+      {
+        "symbol": "NASDAQ:TSCO",
+        "logoid": "tractor-supply"
+      },
+      {
+        "symbol": "NASDAQ:INTU",
+        "logoid": "intuit"
+      },
+      {
+        "symbol": "NASDAQ:SNPS",
+        "logoid": "synopsys"
+      },
+      {
+        "symbol": "NYSE:IP",
+        "logoid": "international-paper"
+      },
+      {
+        "symbol": "NYSE:IT",
+        "logoid": "gartner"
+      },
+      {
+        "symbol": "NASDAQ:CDNS",
+        "logoid": "cadence-design-systems"
+      },
+      {
+        "symbol": "NYSE:MO",
+        "logoid": "altria"
+      },
+      {
+        "symbol": "NASDAQ:QVCGA",
+        "logoid": "qurate-retail"
+      },
+      {
+        "symbol": "NASDAQ:CHTR",
+        "logoid": "charter"
+      },
+      {
+        "symbol": "NASDAQ:LBTYA",
+        "logoid": "liberty-global"
+      },
+      {
+        "symbol": "NASDAQ:LRCX",
+        "logoid": "lam-research"
+      },
+      {
+        "symbol": "NASDAQ:KLAC",
+        "logoid": "kla-tencor"
+      },
+      {
+        "symbol": "NASDAQ:LBTYK",
+        "logoid": "liberty-global"
+      },
+      {
+        "symbol": "NASDAQ:CMCSA",
+        "logoid": "comcast"
+      },
+      {
+        "symbol": "NASDAQ:EXPE",
+        "logoid": "expedia"
+      },
+      {
+        "symbol": "NASDAQ:MAR",
+        "logoid": "marriott"
+      },
+      {
+        "symbol": "NASDAQ:WDAY",
+        "logoid": "workday"
+      },
+      {
+        "symbol": "NASDAQ:ADSK",
+        "logoid": "autodesk"
+      },
+      {
+        "symbol": "NASDAQ:GEN",
+        "logoid": "nortonlifelock"
+      },
+      {
+        "symbol": "NASDAQ:WYNN",
+        "logoid": "wynn-resorts"
+      },
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      },
+      {
+        "symbol": "NASDAQ:ISRG",
+        "logoid": "intuitive-surgical"
+      },
+      {
+        "symbol": "NYSE:MA",
+        "logoid": "mastercard"
+      },
+      {
+        "symbol": "NYSE:LMT",
+        "logoid": "lockheed-martin"
+      },
+      {
+        "symbol": "TVC:IXIC",
+        "logoid": "indices/nasdaq-composite"
+      },
+      {
+        "symbol": "TVC:DJI",
+        "logoid": "indices/dow-30"
+      },
+      {
+        "symbol": "NASDAQ:AAPL",
+        "logoid": "apple"
+      }
+    ],
+    "storyPath": "/news/sharecast:b4d932e8b094b:0/"
+  },
+  {
+    "id": "DJN_DN20260129014331:0",
+    "title": "SpaceX Weighing Possible Mergers With Tesla and xAI, Bloomberg Reports, Citing Sources",
+    "provider": "dow-jones",
+    "sourceLogoId": "dow-jones-newswires",
+    "published": 1769727960,
+    "source": "Dow Jones Newswires",
+    "urgency": 2,
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      }
+    ],
+    "storyPath": "/news/DJN_DN20260129014331:0-spacex-weighing-possible-mergers-with-tesla-and-xai-bloomberg-reports-citing-sources/"
+  },
+  {
+    "id": "tag:reuters.com,2026:newsml_L4N3YU3D6:0",
+    "title": "Elon Musk's SpaceX said to consider merger with Tesla, Bloomberg News reports",
+    "provider": "reuters",
+    "sourceLogoId": "reuters",
+    "published": 1769727561,
+    "source": "Reuters",
+    "urgency": 2,
+    "permission": "headline",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      }
+    ],
+    "storyPath": "/news/reuters.com,2026:newsml_L4N3YU3D6:0-elon-musk-s-spacex-said-to-consider-merger-with-tesla-bloomberg-news-reports/"
+  },
+  {
+    "id": "stocktwits:57a78183e094b:0",
+    "title": "Tesla Shares Rise After Hours On Reports Of SpaceX Eyeing Merger With EV Giant",
+    "provider": "stocktwits",
+    "sourceLogoId": "stocktwits",
+    "published": 1769726791,
+    "source": "Stocktwits",
+    "urgency": 2,
+    "link": "https://stocktwits.com/news-articles/markets/equity/tesla-shares-rise-after-hours-on-reports-of-spacex-eyeing-merger-with-ev-giant/cmyipiQR41L",
+    "permission": "provider",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      }
+    ],
+    "storyPath": "/news/stocktwits:57a78183e094b:0/"
+  },
+  {
+    "id": "tag:reuters.com,2026:newsml_FWN3YU1FN:0",
+    "title": "SpaceX Has Considered A Potential Merger With Tesla- Bloomberg News Reporter ED Ludlow On X",
+    "provider": "reuters",
+    "sourceLogoId": "reuters",
+    "published": 1769725351,
+    "source": "Reuters",
+    "urgency": 2,
+    "permission": "headline",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      }
+    ],
+    "storyPath": "/news/reuters.com,2026:newsml_FWN3YU1FN:0-spacex-has-considered-a-potential-merger-with-tesla-bloomberg-news-reporter-ed-ludlow-on-x/"
+  },
+  {
+    "id": "DJN_DN20260129003719:0",
+    "title": "These Stocks Are Today's Movers: Microsoft, Meta, Tesla, Joby Aviation, SAP, Royal Caribbean, and More — Barrons.com",
+    "provider": "dow-jones",
+    "sourceLogoId": "dow-jones-newswires",
+    "published": 1769723400,
+    "source": "Dow Jones Newswires",
+    "urgency": 2,
+    "permission": "provider",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:MSFT",
+        "logoid": "microsoft"
+      },
+      {
+        "symbol": "NASDAQ:META",
+        "logoid": "meta-platforms"
+      },
+      {
+        "symbol": "NYSE:LUV",
+        "logoid": "southwest"
+      },
+      {
+        "symbol": "NASDAQ:HON",
+        "logoid": "honeywell"
+      },
+      {
+        "symbol": "NYSE:MO",
+        "logoid": "altria"
+      },
+      {
+        "symbol": "NYSE:IBM",
+        "logoid": "international-bus-mach"
+      },
+      {
+        "symbol": "NYSE:LHX",
+        "logoid": "l3-harris"
+      },
+      {
+        "symbol": "NYSE:JOBY",
+        "logoid": "joby-aviation"
+      },
+      {
+        "symbol": "NYSE:LVS",
+        "logoid": "las-vegas-sands"
+      },
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      },
+      {
+        "symbol": "NYSE:RCL",
+        "logoid": "royal-caribbean-cruises"
+      },
+      {
+        "symbol": "NASDAQ:AAPL",
+        "logoid": "apple"
+      },
+      {
+        "symbol": "NYSE:NOW",
+        "logoid": "servicenow"
+      },
+      {
+        "symbol": "NASDAQ:LRCX",
+        "logoid": "lam-research"
+      },
+      {
+        "symbol": "XETR:SAP",
+        "logoid": "sap"
+      }
+    ],
+    "storyPath": "/news/DJN_DN20260129003719:0/"
+  },
+  {
+    "id": "dpa_afx:38d0f00d58a13:0",
+    "title": "Tesla To End Model S And X Production, Shift Focus To Humanoid Robots",
+    "provider": "dpa_afx",
+    "sourceLogoId": "dpa_afx",
+    "published": 1769719517,
+    "source": "dpa-AFX",
+    "urgency": 2,
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      }
+    ],
+    "storyPath": "/news/dpa_afx:38d0f00d58a13:0-tesla-to-end-model-s-and-x-production-shift-focus-to-humanoid-robots/"
+  },
+  {
+    "id": "tradingview:1c03e13bdbb74:0",
+    "title": "Key facts: Tesla 2025: 1.66M Vehicles Produced; Stock Volatile After Spending",
+    "provider": "tradingview",
+    "sourceLogoId": "tradingview-snaps",
+    "published": 1769717048,
+    "source": "TradingView",
+    "urgency": 2,
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      }
+    ],
+    "storyPath": "/news/tradingview:1c03e13bdbb74:0-key-facts-tesla-2025-1-66m-vehicles-produced-stock-volatile-after-spending/"
+  },
+  {
+    "id": "DJN_SN20260129014364:0",
+    "title": "Tesla could slide back into cash-burn mode as Elon Musk pursues his costly AI vision",
+    "provider": "market-watch",
+    "sourceLogoId": "marketwatch",
+    "published": 1769713980,
+    "source": "MarketWatch",
+    "urgency": 2,
+    "permission": "provider",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      }
+    ],
+    "storyPath": "/news/DJN_SN20260129014364:0/"
+  },
+  {
+    "id": "DJN_DN20260129010071:0",
+    "title": "Tesla Is Maintained at Equal-Weight by Morgan Stanley",
+    "provider": "dow-jones",
+    "sourceLogoId": "dow-jones-newswires",
+    "published": 1769710380,
+    "source": "Dow Jones Newswires",
+    "urgency": 2,
+    "permission": "provider",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      }
+    ],
+    "storyPath": "/news/DJN_DN20260129010071:0/"
+  },
+  {
+    "id": "tag:reuters.com,2026:newsml_L6N3YU169:0",
+    "title": "Q4 US earnings growth now seen at 10.2% as top tech names begin to report",
+    "provider": "reuters",
+    "sourceLogoId": "reuters",
+    "published": 1769709813,
+    "source": "Reuters",
+    "urgency": 2,
+    "permission": "headline",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:AAPL",
+        "logoid": "apple"
+      },
+      {
+        "symbol": "NASDAQ:MSFT",
+        "logoid": "microsoft"
+      },
+      {
+        "symbol": "NASDAQ:META",
+        "logoid": "meta-platforms"
+      },
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      },
+      {
+        "symbol": "NYSE:XOM",
+        "logoid": "exxon"
+      },
+      {
+        "symbol": "NYSE:CVX",
+        "logoid": "chevron"
+      }
+    ],
+    "storyPath": "/news/reuters.com,2026:newsml_L6N3YU169:0-q4-us-earnings-growth-now-seen-at-10-2-as-top-tech-names-begin-to-report/"
+  },
+  {
+    "id": "gurufocus:cd1bbe6ca094b:0",
+    "title": "Why Tesla Stock Is Down Today",
+    "provider": "gurufocus",
+    "sourceLogoId": "gurufocus",
+    "published": 1769707066,
+    "source": "GuruFocus",
+    "urgency": 2,
+    "link": "https://www.gurufocus.com/news/8561515/why-tesla-stock-is-down-today",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      }
+    ],
+    "storyPath": "/news/gurufocus:cd1bbe6ca094b:0-why-tesla-stock-is-down-today/"
+  },
+  {
+    "id": "invezz:10d2049ab094b:0",
+    "title": "EV weakness isn’t hurting Tesla stock today — THIS is",
+    "provider": "invezz",
+    "sourceLogoId": "invezz",
+    "published": 1769706653,
+    "source": "Invezz",
+    "urgency": 2,
+    "link": "https://invezz.com/news/2026/01/29/ev-weakness-isnt-hurting-tesla-stock-today-this-is/",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      }
+    ],
+    "storyPath": "/news/invezz:10d2049ab094b:0-ev-weakness-isn-t-hurting-tesla-stock-today-this-is/"
+  },
+  {
+    "id": "stocktwits:52ed3398b094b:0",
+    "title": "Fund Manager Gary Black Flags Doubts With Tesla Cybercab Design, Highlights Contrasting Consumer Preferences",
+    "provider": "stocktwits",
+    "sourceLogoId": "stocktwits",
+    "published": 1769706259,
+    "source": "Stocktwits",
+    "urgency": 2,
+    "link": "https://stocktwits.com/news-articles/markets/equity/fund-manager-flags-doubts-with-tesla-cybercab-design/cmyi1fzR41c",
+    "permission": "provider",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      }
+    ],
+    "storyPath": "/news/stocktwits:52ed3398b094b:0/"
+  },
+  {
+    "id": "tag:reuters.com,2026:newsml_L1N3YU10X:0",
+    "title": "Star former Morgan Stanley dealmaker Grimes to leave Commerce Dept, Semafor reports",
+    "provider": "reuters",
+    "sourceLogoId": "reuters",
+    "published": 1769705356,
+    "source": "Reuters",
+    "urgency": 2,
+    "permission": "headline",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:META",
+        "logoid": "meta-platforms"
+      },
+      {
+        "symbol": "NYSE:UBER",
+        "logoid": "uber"
+      },
+      {
+        "symbol": "NASDAQ:INTC",
+        "logoid": "intel"
+      },
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      },
+      {
+        "symbol": "NYSE:MS",
+        "logoid": "morgan-stanley"
+      }
+    ],
+    "storyPath": "/news/reuters.com,2026:newsml_L1N3YU10X:0-star-former-morgan-stanley-dealmaker-grimes-to-leave-commerce-dept-semafor-reports/"
+  },
+  {
+    "id": "tag:reuters.com,2026:newsml_L4N3YU2AL:0",
+    "title": "Wall Street slides to over one-week low as Big Tech's soaring AI budgets trigger flight",
+    "provider": "reuters",
+    "sourceLogoId": "reuters",
+    "published": 1769705149,
+    "source": "Reuters",
+    "urgency": 2,
+    "permission": "headline",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:MSFT",
+        "logoid": "microsoft"
+      },
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      },
+      {
+        "symbol": "XETR:SAP",
+        "logoid": "sap"
+      },
+      {
+        "symbol": "NYSE:NOW",
+        "logoid": "servicenow"
+      },
+      {
+        "symbol": "NYSE:CRM",
+        "logoid": "salesforce"
+      },
+      {
+        "symbol": "NASDAQ:ADBE",
+        "logoid": "adobe"
+      },
+      {
+        "symbol": "NASDAQ:DDOG",
+        "logoid": "datadog"
+      },
+      {
+        "symbol": "DJ:DJI",
+        "logoid": "indices/dow-30"
+      },
+      {
+        "symbol": "SP:SPX",
+        "logoid": "indices/s-and-p-500"
+      },
+      {
+        "symbol": "TVC:IXIC",
+        "logoid": "indices/nasdaq-composite"
+      },
+      {
+        "symbol": "NASDAQ:META",
+        "logoid": "meta-platforms"
+      },
+      {
+        "symbol": "NASDAQ:AAPL",
+        "logoid": "apple"
+      },
+      {
+        "symbol": "SP:SPN",
+        "logoid": "sector/energy"
+      },
+      {
+        "symbol": "NYSE:CAT",
+        "logoid": "caterpillar"
+      },
+      {
+        "symbol": "NYSE:MA",
+        "logoid": "mastercard"
+      },
+      {
+        "symbol": "NYSE:LMT",
+        "logoid": "lockheed-martin"
+      },
+      {
+        "symbol": "NYSE:LUV",
+        "logoid": "southwest"
+      },
+      {
+        "symbol": "NYSE:IBM",
+        "logoid": "international-bus-mach"
+      },
+      {
+        "symbol": "NASDAQ:USAR",
+        "logoid": "usa-rare-earth"
+      },
+      {
+        "symbol": "NYSE:MP",
+        "logoid": "mp-materials"
+      },
+      {
+        "symbol": "NASDAQ:CRML",
+        "logoid": "critical-metals"
+      },
+      {
+        "symbol": "AMEX:UAMY",
+        "logoid": "united-states-antimony"
+      }
+    ],
+    "storyPath": "/news/reuters.com,2026:newsml_L4N3YU2AL:0-wall-street-slides-to-over-one-week-low-as-big-tech-s-soaring-ai-budgets-trigger-flight/"
+  },
+  {
+    "id": "tag:reuters.com,2026:newsml_FWN3YU1C5:0",
+    "title": "Tesla Says We Will Continue To Support Model S & X Programs For As Long As People Own The Vehicles",
+    "provider": "reuters",
+    "sourceLogoId": "reuters",
+    "published": 1769704671,
+    "source": "Reuters",
+    "urgency": 2,
+    "permission": "headline",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      }
+    ],
+    "storyPath": "/news/reuters.com,2026:newsml_FWN3YU1C5:0-tesla-says-we-will-continue-to-support-model-s-x-programs-for-as-long-as-people-own-the-vehicles/"
+  },
+  {
+    "id": "zacks:d0f302bac094b:0",
+    "title": "Could a Ballot Measure Open Direct EV Sales for Rivian in Washington?",
+    "provider": "zacks",
+    "sourceLogoId": "zacks",
+    "published": 1769704260,
+    "source": "Zacks",
+    "urgency": 2,
+    "link": "https://www.zacks.com/stock/news/2825476/could-a-ballot-measure-open-direct-ev-sales-for-rivian-in-washington?cid=CS-TRADINGVIEW-FT-analyst_blog|quick_take-2825476",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      },
+      {
+        "symbol": "NASDAQ:RIVN",
+        "logoid": "rivian"
+      }
+    ],
+    "storyPath": "/news/zacks:d0f302bac094b:0-could-a-ballot-measure-open-direct-ev-sales-for-rivian-in-washington/"
+  },
+  {
+    "id": "DJN_DN20260129009058:0",
+    "title": "Tesla Price Target Maintained With a $500.00/Share by RBC Capital",
+    "provider": "dow-jones",
+    "sourceLogoId": "dow-jones-newswires",
+    "published": 1769703900,
+    "source": "Dow Jones Newswires",
+    "urgency": 2,
+    "permission": "provider",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      }
+    ],
+    "storyPath": "/news/DJN_DN20260129009058:0/"
+  },
+  {
+    "id": "stocktwits:413165803094b:0",
+    "title": "FSLR Stock Slumps 13% On BMO Downgrade – What Is The Tesla Angle?",
+    "provider": "stocktwits",
+    "sourceLogoId": "stocktwits",
+    "published": 1769703310,
+    "source": "Stocktwits",
+    "urgency": 2,
+    "link": "https://stocktwits.com/news-articles/markets/equity/why-did-fslr-stock-decline-today/cmyi0bBR41G",
+    "permission": "provider",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      },
+      {
+        "symbol": "NASDAQ:FSLR",
+        "logoid": "first-solar"
+      }
+    ],
+    "storyPath": "/news/stocktwits:413165803094b:0/"
+  },
+  {
+    "id": "gurufocus:a25d1bec0094b:0",
+    "title": "Tesla Posts First Revenue Decline, Bets on xAI",
+    "provider": "gurufocus",
+    "sourceLogoId": "gurufocus",
+    "published": 1769703278,
+    "source": "GuruFocus",
+    "urgency": 2,
+    "link": "https://www.gurufocus.com/news/8561516/tesla-posts-first-revenue-decline-bets-on-xai",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      }
+    ],
+    "storyPath": "/news/gurufocus:a25d1bec0094b:0-tesla-posts-first-revenue-decline-bets-on-xai/"
+  },
+  {
+    "id": "gurufocus:c765aa6ed094b:0",
+    "title": "Tesla Stock Slides Despite Q4 Beat and Energy Growth Surge",
+    "provider": "gurufocus",
+    "sourceLogoId": "gurufocus",
+    "published": 1769703276,
+    "source": "GuruFocus",
+    "urgency": 2,
+    "link": "https://www.gurufocus.com/news/8561515/tesla-stock-slides-despite-q4-beat-and-energy-growth-surge",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      }
+    ],
+    "storyPath": "/news/gurufocus:c765aa6ed094b:0-tesla-stock-slides-despite-q4-beat-and-energy-growth-surge/"
+  },
+  {
+    "id": "gurufocus:3295f5945094b:0",
+    "title": "Tesla Ramps Spending, Winds Down Model S/X",
+    "provider": "gurufocus",
+    "sourceLogoId": "gurufocus",
+    "published": 1769703208,
+    "source": "GuruFocus",
+    "urgency": 2,
+    "link": "https://www.gurufocus.com/news/8562331/tesla-ramps-spending-winds-down-model-sx",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      }
+    ],
+    "storyPath": "/news/gurufocus:3295f5945094b:0-tesla-ramps-spending-winds-down-model-s-x/"
+  },
+  {
+    "id": "gurufocus:05aec6696094b:0",
+    "title": "Tesla doubles spending with $20B AI and robotics push",
+    "provider": "gurufocus",
+    "sourceLogoId": "gurufocus",
+    "published": 1769703174,
+    "source": "GuruFocus",
+    "urgency": 2,
+    "link": "https://www.gurufocus.com/news/8561451/tesla-doubles-spending-with-20b-ai-and-robotics-push",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      }
+    ],
+    "storyPath": "/news/gurufocus:05aec6696094b:0-tesla-doubles-spending-with-20b-ai-and-robotics-push/"
+  },
+  {
+    "id": "gurufocus:50f90664e094b:0",
+    "title": "Tesla Unveils $20 Billion Capex Pivot Toward AI, Robotaxis and Robots",
+    "provider": "gurufocus",
+    "sourceLogoId": "gurufocus",
+    "published": 1769703073,
+    "source": "GuruFocus",
+    "urgency": 2,
+    "link": "https://www.gurufocus.com/news/8560997/tesla-unveils-20-billion-capex-pivot-toward-ai-robotaxis-and-robots",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      }
+    ],
+    "storyPath": "/news/gurufocus:50f90664e094b:0-tesla-unveils-20-billion-capex-pivot-toward-ai-robotaxis-and-robots/"
+  },
+  {
+    "id": "DJN_DN20260129008943:0",
+    "title": "How a SpaceX IPO Could Hurt Tesla Stock — Barrons.com",
+    "provider": "dow-jones",
+    "sourceLogoId": "dow-jones-newswires",
+    "published": 1769703000,
+    "source": "Dow Jones Newswires",
+    "urgency": 2,
+    "permission": "provider",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      }
+    ],
+    "storyPath": "/news/DJN_DN20260129008943:0/"
+  },
+  {
+    "id": "DJN_DN20260129008580:0",
+    "title": "Tesla Price Target Maintained With a $600.00/Share by Wedbush",
+    "provider": "dow-jones",
+    "sourceLogoId": "dow-jones-newswires",
+    "published": 1769699880,
+    "source": "Dow Jones Newswires",
+    "urgency": 2,
+    "permission": "provider",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      }
+    ],
+    "storyPath": "/news/DJN_DN20260129008580:0/"
+  },
+  {
+    "id": "sharecast:820a03d1f094b:0",
+    "title": " US open: Stocks slip after Fed pause, mixed tech results ",
+    "provider": "sharecast",
+    "sourceLogoId": "sharecast",
+    "published": 1769699830,
+    "source": "ShareCast",
+    "urgency": 2,
+    "link": "https://www.sharecast.com/news/market-report-us/us-open-stocks-slip-after-fed-pause-mixed-tech-results--21574740.html",
+    "permission": "provider",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:AMGN",
+        "logoid": "amgen"
+      },
+      {
+        "symbol": "NASDAQ:AAPL",
+        "logoid": "apple"
+      },
+      {
+        "symbol": "NASDAQ:MSFT",
+        "logoid": "microsoft"
+      },
+      {
+        "symbol": "NASDAQ:INTC",
+        "logoid": "intel"
+      },
+      {
+        "symbol": "NASDAQ:CSCO",
+        "logoid": "cisco"
+      },
+      {
+        "symbol": "NASDAQ:META",
+        "logoid": "meta-platforms"
+      },
+      {
+        "symbol": "NASDAQ:CHRW",
+        "logoid": "ch-robinson"
+      },
+      {
+        "symbol": "NASDAQ:APA",
+        "logoid": "apa-corporation"
+      },
+      {
+        "symbol": "NASDAQ:LRCX",
+        "logoid": "lam-research"
+      },
+      {
+        "symbol": "NASDAQ:FANG",
+        "logoid": "diamondback"
+      },
+      {
+        "symbol": "NASDAQ:KLAC",
+        "logoid": "kla-tencor"
+      },
+      {
+        "symbol": "NASDAQ:EXPE",
+        "logoid": "expedia"
+      },
+      {
+        "symbol": "NASDAQ:CMCSA",
+        "logoid": "comcast"
+      },
+      {
+        "symbol": "NASDAQ:NDAQ",
+        "logoid": "nasdaq"
+      },
+      {
+        "symbol": "NASDAQ:AMD",
+        "logoid": "advanced-micro-devices"
+      },
+      {
+        "symbol": "NASDAQ:INTU",
+        "logoid": "intuit"
+      },
+      {
+        "symbol": "NASDAQ:ADSK",
+        "logoid": "autodesk"
+      },
+      {
+        "symbol": "NASDAQ:TSCO",
+        "logoid": "tractor-supply"
+      },
+      {
+        "symbol": "NASDAQ:CDNS",
+        "logoid": "cadence-design-systems"
+      },
+      {
+        "symbol": "NASDAQ:FFIV",
+        "logoid": "f5-network"
+      },
+      {
+        "symbol": "NASDAQ:SNPS",
+        "logoid": "synopsys"
+      },
+      {
+        "symbol": "NASDAQ:WYNN",
+        "logoid": "wynn-resorts"
+      },
+      {
+        "symbol": "NASDAQ:GEN",
+        "logoid": "nortonlifelock"
+      },
+      {
+        "symbol": "NASDAQ:AKAM",
+        "logoid": "akamai"
+      },
+      {
+        "symbol": "NASDAQ:QVCGA",
+        "logoid": "qurate-retail"
+      },
+      {
+        "symbol": "NASDAQ:LBTYA",
+        "logoid": "liberty-global"
+      },
+      {
+        "symbol": "NASDAQ:LBTYK",
+        "logoid": "liberty-global"
+      },
+      {
+        "symbol": "NASDAQ:ASML",
+        "logoid": "asml"
+      },
+      {
+        "symbol": "NASDAQ:VOD",
+        "logoid": "vodafone"
+      },
+      {
+        "symbol": "NASDAQ:WDAY",
+        "logoid": "workday"
+      },
+      {
+        "symbol": "NASDAQ:CHKP",
+        "logoid": "check-point-software-technologies"
+      },
+      {
+        "symbol": "NASDAQ:XRAY",
+        "logoid": "dentsply-sirona"
+      },
+      {
+        "symbol": "TVC:DJI",
+        "logoid": "indices/dow-30"
+      },
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      },
+      {
+        "symbol": "NYSE:LMT",
+        "logoid": "lockheed-martin"
+      },
+      {
+        "symbol": "NYSE:MA",
+        "logoid": "mastercard"
+      },
+      {
+        "symbol": "NYSE:V",
+        "logoid": "visa"
+      },
+      {
+        "symbol": "TVC:IXIC",
+        "logoid": "indices/nasdaq-composite"
+      },
+      {
+        "symbol": "NYSE:CAT",
+        "logoid": "caterpillar"
+      }
+    ],
+    "storyPath": "/news/sharecast:820a03d1f094b:0/"
+  },
+  {
+    "id": "stocktwits:ea5ea79f3094b:0",
+    "title": "Tesla Bets Big On Autonomy And Robots As Analysts Weigh Costs And Upside",
+    "provider": "stocktwits",
+    "sourceLogoId": "stocktwits",
+    "published": 1769699738,
+    "source": "Stocktwits",
+    "urgency": 2,
+    "link": "https://stocktwits.com/news-articles/markets/equity/tesla-bets-big-on-autonomy-and-robots-as-analysts-weigh-costs-and-upside/cmyihLLR4KD",
+    "permission": "provider",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      }
+    ],
+    "storyPath": "/news/stocktwits:ea5ea79f3094b:0/"
+  },
+  {
+    "id": "marketbeat:1c1efa36c094b:0",
+    "title": "Could Tesla’s Q4 Earnings Fuel the Next Rally?",
+    "provider": "marketbeat",
+    "sourceLogoId": "marketbeat",
+    "published": 1769699100,
+    "source": "MarketBeat",
+    "urgency": 2,
+    "link": "https://www.marketbeat.com/originals/could-teslas-q4-earnings-fuel-the-next-rally/",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      }
+    ],
+    "storyPath": "/news/marketbeat:1c1efa36c094b:0-could-tesla-s-q4-earnings-fuel-the-next-rally/"
+  },
+  {
+    "id": "invezz:1f2408842094b:0",
+    "title": "US stocks open flat after Big Tech earnings, Fed decision: S&P below 7,000",
+    "provider": "invezz",
+    "sourceLogoId": "invezz",
+    "published": 1769698230,
+    "source": "Invezz",
+    "urgency": 2,
+    "link": "https://invezz.com/news/2026/01/29/us-stocks-open-flat-after-big-tech-earnings-fed-decision-sp-below-7000/",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:MSFT",
+        "logoid": "microsoft"
+      },
+      {
+        "symbol": "NASDAQ:META",
+        "logoid": "meta-platforms"
+      },
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      }
+    ],
+    "storyPath": "/news/invezz:1f2408842094b:0-us-stocks-open-flat-after-big-tech-earnings-fed-decision-s-p-below-7-000/"
+  },
+  {
+    "id": "DJN_DN20260129008085:0",
+    "title": "Tesla Is Maintained at Underweight by Wells Fargo",
+    "provider": "dow-jones",
+    "sourceLogoId": "dow-jones-newswires",
+    "published": 1769696700,
+    "source": "Dow Jones Newswires",
+    "urgency": 2,
+    "permission": "provider",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      }
+    ],
+    "storyPath": "/news/DJN_DN20260129008085:0/"
+  },
+  {
+    "id": "tag:reuters.com,2026:newsml_FWN3YU10Z:0",
+    "title": "Musk Says Optimus 4 Will Be Built In Texas At Much Higher Volume - X Post",
+    "provider": "reuters",
+    "sourceLogoId": "reuters",
+    "published": 1769696672,
+    "source": "Reuters",
+    "urgency": 2,
+    "permission": "headline",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      }
+    ],
+    "storyPath": "/news/reuters.com,2026:newsml_FWN3YU10Z:0-musk-says-optimus-4-will-be-built-in-texas-at-much-higher-volume-x-post/"
+  },
+  {
+    "id": "DJN_DN20260129008062:0",
+    "title": "Tesla Price Target Maintained With a $510.00/Share by Cantor Fitzgerald",
+    "provider": "dow-jones",
+    "sourceLogoId": "dow-jones-newswires",
+    "published": 1769696640,
+    "source": "Dow Jones Newswires",
+    "urgency": 2,
+    "permission": "provider",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      }
+    ],
+    "storyPath": "/news/DJN_DN20260129008062:0/"
+  },
+  {
+    "id": "zacks:5e33f04bf094b:0",
+    "title": "Tesla Q4 Earnings Beat Estimates, Revenues Decline Y/Y",
+    "provider": "zacks",
+    "sourceLogoId": "zacks",
+    "published": 1769695020,
+    "source": "Zacks",
+    "urgency": 2,
+    "link": "https://www.zacks.com/stock/news/2825061/tesla-q4-earnings-beat-estimates-revenues-decline-y-y?cid=CS-TRADINGVIEW-FT-analyst_blog|earnings_article-2825061",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      }
+    ],
+    "storyPath": "/news/zacks:5e33f04bf094b:0-tesla-q4-earnings-beat-estimates-revenues-decline-y-y/"
+  },
+  {
+    "id": "tag:reuters.com,2026:newsml_L4N3YU1QD:0",
+    "title": "Wall Street eyes mixed open as markets digest Big-Tech AI splurge",
+    "provider": "reuters",
+    "sourceLogoId": "reuters",
+    "published": 1769694986,
+    "source": "Reuters",
+    "urgency": 2,
+    "permission": "headline",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:META",
+        "logoid": "meta-platforms"
+      },
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      },
+      {
+        "symbol": "NASDAQ:MSFT",
+        "logoid": "microsoft"
+      },
+      {
+        "symbol": "NASDAQ:AAPL",
+        "logoid": "apple"
+      },
+      {
+        "symbol": "CME_MINI:ES1!",
+        "logoid": "indices/s-and-p-500"
+      },
+      {
+        "symbol": "CME_MINI:NQ1!",
+        "logoid": "indices/nasdaq-100"
+      },
+      {
+        "symbol": "NYSE:CAT",
+        "logoid": "caterpillar"
+      },
+      {
+        "symbol": "NYSE:MA",
+        "logoid": "mastercard"
+      },
+      {
+        "symbol": "NYSE:LMT",
+        "logoid": "lockheed-martin"
+      },
+      {
+        "symbol": "NYSE:LUV",
+        "logoid": "southwest"
+      },
+      {
+        "symbol": "NYSE:IBM",
+        "logoid": "international-bus-mach"
+      },
+      {
+        "symbol": "NASDAQ:USAR",
+        "logoid": "usa-rare-earth"
+      },
+      {
+        "symbol": "NYSE:MP",
+        "logoid": "mp-materials"
+      },
+      {
+        "symbol": "NASDAQ:CRML",
+        "logoid": "critical-metals"
+      },
+      {
+        "symbol": "AMEX:UAMY",
+        "logoid": "united-states-antimony"
+      }
+    ],
+    "storyPath": "/news/reuters.com,2026:newsml_L4N3YU1QD:0-wall-street-eyes-mixed-open-as-markets-digest-big-tech-ai-splurge/"
+  },
+  {
+    "id": "DJN_DN20260129007260:0",
+    "title": "Tesla Price Target Maintained With a $25.28/Share by GLJ Research",
+    "provider": "dow-jones",
+    "sourceLogoId": "dow-jones-newswires",
+    "published": 1769693520,
+    "source": "Dow Jones Newswires",
+    "urgency": 2,
+    "permission": "provider",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      }
+    ],
+    "storyPath": "/news/DJN_DN20260129007260:0/"
+  },
+  {
+    "id": "DJN_DN20260129006475:0",
+    "title": "Tesla Is Maintained at Outperform by Mizuho",
+    "provider": "dow-jones",
+    "sourceLogoId": "dow-jones-newswires",
+    "published": 1769691360,
+    "source": "Dow Jones Newswires",
+    "urgency": 2,
+    "permission": "provider",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      }
+    ],
+    "storyPath": "/news/DJN_DN20260129006475:0/"
+  },
+  {
+    "id": "DJN_DN20260129006444:0",
+    "title": "Tesla Is Maintained at Hold by Truist Securities",
+    "provider": "dow-jones",
+    "sourceLogoId": "dow-jones-newswires",
+    "published": 1769691240,
+    "source": "Dow Jones Newswires",
+    "urgency": 2,
+    "permission": "provider",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      }
+    ],
+    "storyPath": "/news/DJN_DN20260129006444:0/"
+  },
+  {
+    "id": "sharecast:d2a8376a7094b:0",
+    "title": " US pre-open: Futures edge higher as Fed holds rates, tech earnings roll in ",
+    "provider": "sharecast",
+    "sourceLogoId": "sharecast",
+    "published": 1769689860,
+    "source": "ShareCast",
+    "urgency": 2,
+    "link": "https://www.sharecast.com/news/market-report-us-pre-open/us-pre-open-futures-edge-higher-as-fed-holds-rates-tech-earnings-roll-in--21572751.html",
+    "permission": "provider",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      },
+      {
+        "symbol": "NASDAQ:MSFT",
+        "logoid": "microsoft"
+      },
+      {
+        "symbol": "NASDAQ:META",
+        "logoid": "meta-platforms"
+      }
+    ],
+    "storyPath": "/news/sharecast:d2a8376a7094b:0/"
+  },
+  {
+    "id": "tag:reuters.com,2026:newsml_L4N3YU1AZ:0",
+    "title": "US stock index futures edge up as markets digest corporate earnings",
+    "provider": "reuters",
+    "sourceLogoId": "reuters",
+    "published": 1769689484,
+    "source": "Reuters",
+    "urgency": 2,
+    "permission": "headline",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:META",
+        "logoid": "meta-platforms"
+      },
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      },
+      {
+        "symbol": "NASDAQ:MSFT",
+        "logoid": "microsoft"
+      },
+      {
+        "symbol": "CME_MINI:ES1!",
+        "logoid": "indices/s-and-p-500"
+      },
+      {
+        "symbol": "CME_MINI:NQ1!",
+        "logoid": "indices/nasdaq-100"
+      },
+      {
+        "symbol": "NASDAQ:HON",
+        "logoid": "honeywell"
+      },
+      {
+        "symbol": "NYSE:CAT",
+        "logoid": "caterpillar"
+      },
+      {
+        "symbol": "NYSE:LUV",
+        "logoid": "southwest"
+      },
+      {
+        "symbol": "NYSE:DOW",
+        "logoid": "dow"
+      },
+      {
+        "symbol": "NASDAQ:AAPL",
+        "logoid": "apple"
+      },
+      {
+        "symbol": "NYSE:IBM",
+        "logoid": "international-bus-mach"
+      },
+      {
+        "symbol": "NASDAQ:USAR",
+        "logoid": "usa-rare-earth"
+      },
+      {
+        "symbol": "NYSE:MP",
+        "logoid": "mp-materials"
+      },
+      {
+        "symbol": "NASDAQ:CRML",
+        "logoid": "critical-metals"
+      },
+      {
+        "symbol": "AMEX:UAMY",
+        "logoid": "united-states-antimony"
+      }
+    ],
+    "storyPath": "/news/reuters.com,2026:newsml_L4N3YU1AZ:0-us-stock-index-futures-edge-up-as-markets-digest-corporate-earnings/"
+  },
+  {
+    "id": "gurufocus:88a6bb414094b:0",
+    "title": "Elon Musk Weighs SpaceX IPO at $1.5 Trillion Valuation",
+    "provider": "gurufocus",
+    "sourceLogoId": "gurufocus",
+    "published": 1769687410,
+    "source": "GuruFocus",
+    "urgency": 2,
+    "link": "https://www.gurufocus.com/news/8557806/elon-musk-weighs-spacex-ipo-at-15-trillion-valuation",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      }
+    ],
+    "storyPath": "/news/gurufocus:88a6bb414094b:0-elon-musk-weighs-spacex-ipo-at-1-5-trillion-valuation/"
+  },
+  {
+    "id": "DJN_DN20260129004964:0",
+    "title": "Markets Should Care About Gold's Surge, Even If Fed's Powell Doesn't. Here's Why. — Barrons.com",
+    "provider": "dow-jones",
+    "sourceLogoId": "dow-jones-newswires",
+    "published": 1769687400,
+    "source": "Dow Jones Newswires",
+    "urgency": 2,
+    "permission": "provider",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:META",
+        "logoid": "meta-platforms"
+      },
+      {
+        "symbol": "NASDAQ:MSFT",
+        "logoid": "microsoft"
+      },
+      {
+        "symbol": "NYSE:LUV",
+        "logoid": "southwest"
+      },
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      }
+    ],
+    "storyPath": "/news/DJN_DN20260129004964:0/"
+  },
+  {
+    "id": "tag:reuters.com,2026:newsml_L1N3YU0KU:0",
+    "title": "Tesla plans $20 billion capital spending spree in push beyond human-driven cars",
+    "provider": "reuters",
+    "sourceLogoId": "reuters",
+    "published": 1769686345,
+    "source": "Reuters",
+    "urgency": 2,
+    "permission": "headline",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      },
+      {
+        "symbol": "SZSE:002594",
+        "logoid": "byd-electronic"
+      },
+      {
+        "symbol": "NASDAQ:META",
+        "logoid": "meta-platforms"
+      },
+      {
+        "symbol": "NASDAQ:MSFT",
+        "logoid": "microsoft"
+      },
+      {
+        "symbol": "NASDAQ:GOOG",
+        "logoid": "alphabet"
+      }
+    ],
+    "storyPath": "/news/reuters.com,2026:newsml_L1N3YU0KU:0-tesla-plans-20-billion-capital-spending-spree-in-push-beyond-human-driven-cars/"
+  },
+  {
+    "id": "stocktwits:78adc778b094b:0",
+    "title": "Tesla’s Robotaxi Rival Waymo Faces Fresh NHTSA Probe Following Pedestrian Incident Near School",
+    "provider": "stocktwits",
+    "sourceLogoId": "stocktwits",
+    "published": 1769685601,
+    "source": "Stocktwits",
+    "urgency": 2,
+    "link": "https://stocktwits.com/news-articles/markets/equity/tesla-robotaxi-rival-waymo-nhtsa-investigation-vehicle-hits-child-near-school/cmyiJdqR4KL",
+    "permission": "provider",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      }
+    ],
+    "storyPath": "/news/stocktwits:78adc778b094b:0/"
+  },
+  {
+    "id": "tradingview:45ebb6fbaaf7c:0",
+    "title": "Tesla, Inc. SEC 10-K Report",
+    "provider": "tradingview",
+    "sourceLogoId": "tradingview",
+    "published": 1769684701,
+    "source": "TradingView",
+    "urgency": 2,
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      }
+    ],
+    "storyPath": "/news/tradingview:45ebb6fbaaf7c:0-tesla-inc-sec-10-k-report/"
+  },
+  {
+    "id": "tag:reuters.com,2026:newsml_L4N3YU125:0",
+    "title": "US stock index futures edge up as markets digest Big Tech earnings",
+    "provider": "reuters",
+    "sourceLogoId": "reuters",
+    "published": 1769683578,
+    "source": "Reuters",
+    "urgency": 2,
+    "permission": "headline",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:META",
+        "logoid": "meta-platforms"
+      },
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      },
+      {
+        "symbol": "NASDAQ:MSFT",
+        "logoid": "microsoft"
+      },
+      {
+        "symbol": "CME_MINI:ES1!",
+        "logoid": "indices/s-and-p-500"
+      },
+      {
+        "symbol": "CME_MINI:NQ1!",
+        "logoid": "indices/nasdaq-100"
+      },
+      {
+        "symbol": "NASDAQ:AAPL",
+        "logoid": "apple"
+      },
+      {
+        "symbol": "NYSE:IBM",
+        "logoid": "international-bus-mach"
+      },
+      {
+        "symbol": "NASDAQ:USAR",
+        "logoid": "usa-rare-earth"
+      },
+      {
+        "symbol": "NYSE:MP",
+        "logoid": "mp-materials"
+      },
+      {
+        "symbol": "NASDAQ:CRML",
+        "logoid": "critical-metals"
+      },
+      {
+        "symbol": "AMEX:UAMY",
+        "logoid": "united-states-antimony"
+      }
+    ],
+    "storyPath": "/news/reuters.com,2026:newsml_L4N3YU125:0-us-stock-index-futures-edge-up-as-markets-digest-big-tech-earnings/"
+  },
+  {
+    "id": "DJN_DN20260129003744:0",
+    "title": "Tesla Gains Premarket as Musk Announces Shift to Robotics — Market Talk",
+    "provider": "dow-jones",
+    "sourceLogoId": "dow-jones-newswires",
+    "published": 1769683380,
+    "source": "Dow Jones Newswires",
+    "urgency": 2,
+    "permission": "provider",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      }
+    ],
+    "storyPath": "/news/DJN_DN20260129003744:0/"
+  },
+  {
+    "id": "tag:reuters.com,2026:newsml_L6N3YU0MW:0",
+    "title": "Street View: Forget the Tesla you knew, as EV maker eyes new vistas",
+    "provider": "reuters",
+    "sourceLogoId": "reuters",
+    "published": 1769680420,
+    "source": "Reuters",
+    "urgency": 2,
+    "permission": "headline",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      }
+    ],
+    "storyPath": "/news/reuters.com,2026:newsml_L6N3YU0MW:0-street-view-forget-the-tesla-you-knew-as-ev-maker-eyes-new-vistas/"
+  },
+  {
+    "id": "tag:reuters.com,2026:newsml_L4N3YU0ZI:0",
+    "title": "Tesla rises on $2 bln xAI investment, Cybercab production plans",
+    "provider": "reuters",
+    "sourceLogoId": "reuters",
+    "published": 1769679781,
+    "source": "Reuters",
+    "urgency": 2,
+    "permission": "headline",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      }
+    ],
+    "storyPath": "/news/reuters.com,2026:newsml_L4N3YU0ZI:0-tesla-rises-on-2-bln-xai-investment-cybercab-production-plans/"
+  },
+  {
+    "id": "stocktwits:156ad391f094b:0",
+    "title": "Tesla CEO Elon Musk Putting ‘Cart Before Monkey’ With Optimus AI Hype, Says ‘Big Short’ Fame Michael Burry",
+    "provider": "stocktwits",
+    "sourceLogoId": "stocktwits",
+    "published": 1769677468,
+    "source": "Stocktwits",
+    "urgency": 2,
+    "link": "https://stocktwits.com/news-articles/markets/equity/tesla-ceo-elon-musk-putting-cart-before-monkey-with-optimus-ai-hype-says-michael-burry/cmyi3jsR4KB",
+    "permission": "provider",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      }
+    ],
+    "storyPath": "/news/stocktwits:156ad391f094b:0/"
+  },
+  {
+    "id": "stocktwits:f803a70dc094b:0",
+    "title": "Nasdaq, S&P 500 Futures Climb Ahead Of Apple Earnings: Why META, TSLA, MP, CRML, SER Are On Traders' Radar Today",
+    "provider": "stocktwits",
+    "sourceLogoId": "stocktwits",
+    "published": 1769676372,
+    "source": "Stocktwits",
+    "urgency": 2,
+    "link": "https://stocktwits.com/news-articles/markets/equity/nasdaq-sp500-futures-higher-meta-tsla-ser-mp-crml-stocks-to-watch/cmyidGCR4KJ",
+    "permission": "provider",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      },
+      {
+        "symbol": "NASDAQ:AAPL",
+        "logoid": "apple"
+      },
+      {
+        "symbol": "NASDAQ:META",
+        "logoid": "meta-platforms"
+      }
+    ],
+    "storyPath": "/news/stocktwits:f803a70dc094b:0/"
+  },
+  {
+    "id": "beincrypto:ef68a677c094b:0",
+    "title": "Elon Musk’s Companies Treat Bitcoin Like Digital Gold, Even as It Bites into Profits",
+    "provider": "beincrypto",
+    "sourceLogoId": "beincrypto",
+    "published": 1769676236,
+    "source": "Beincrypto",
+    "urgency": 2,
+    "link": "https://beincrypto.com/tesla-spacex-bitcoin-corporate-holdings/",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      },
+      {
+        "symbol": "BITSTAMP:BTCUSD",
+        "currency-logoid": "country/US",
+        "base-currency-logoid": "crypto/XTVCBTC"
+      }
+    ],
+    "storyPath": "/news/beincrypto:ef68a677c094b:0-elon-musk-s-companies-treat-bitcoin-like-digital-gold-even-as-it-bites-into-profits/"
+  },
+  {
+    "id": "zacks:637a2e3b8094b:0",
+    "title": "Zacks Earnings Trends Highlights: Meta, Microsoft and Tesla ",
+    "provider": "zacks",
+    "sourceLogoId": "zacks",
+    "published": 1769672760,
+    "source": "Zacks",
+    "urgency": 2,
+    "link": "https://www.zacks.com/stock/news/2824856/zacks-earnings-trends-highlights-meta-microsoft-and-tesla?cid=CS-TRADINGVIEW-FT-press_releases-2824856",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:MSFT",
+        "logoid": "microsoft"
+      },
+      {
+        "symbol": "NASDAQ:META",
+        "logoid": "meta-platforms"
+      },
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      }
+    ],
+    "storyPath": "/news/zacks:637a2e3b8094b:0-zacks-earnings-trends-highlights-meta-microsoft-and-tesla/"
+  },
+  {
+    "id": "tag:reuters.com,2026:newsml_L8N3YU0KZ:0",
+    "title": "Tesla shares up 1.8% in Frankfurt day after results",
+    "provider": "reuters",
+    "sourceLogoId": "reuters",
+    "published": 1769670269,
+    "source": "Reuters",
+    "urgency": 2,
+    "permission": "headline",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      }
+    ],
+    "storyPath": "/news/reuters.com,2026:newsml_L8N3YU0KZ:0-tesla-shares-up-1-8-in-frankfurt-day-after-results/"
+  },
+  {
+    "id": "stockstory:80e846c8e094b:0",
+    "title": "TSLA Q4 Deep Dive: Autonomy, Robotaxis, and Heavy CapEx Define Tesla’s Path Forward",
+    "provider": "stockstory",
+    "sourceLogoId": "stockstory",
+    "published": 1769664941,
+    "source": "Stock Story",
+    "urgency": 2,
+    "link": "https://stockstory.org/us/stocks/nasdaq/tsla/news/earnings-call/tsla-q4-deep-dive-autonomy-robotaxis-and-heavy-capex-define-teslas-path-forward",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      }
+    ],
+    "storyPath": "/news/stockstory:80e846c8e094b:0-tsla-q4-deep-dive-autonomy-robotaxis-and-heavy-capex-define-tesla-s-path-forward/"
+  },
+  {
+    "id": "zacks:c7034cfdf094b:0",
+    "title": "End of an Era: Tesla Ends Model S and X Production",
+    "provider": "zacks",
+    "sourceLogoId": "zacks",
+    "published": 1769652780,
+    "source": "Zacks",
+    "urgency": 2,
+    "link": "https://www.zacks.com/commentary/2824849/end-of-an-era-tesla-ends-model-s-and-x-production?cid=CS-TRADINGVIEW-FT-investment_ideas-2824849",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      }
+    ],
+    "storyPath": "/news/zacks:c7034cfdf094b:0-end-of-an-era-tesla-ends-model-s-and-x-production/"
+  },
+  {
+    "id": "zacks:1856114f3094b:0",
+    "title": "Taking Stock of the Q4 Earnings Season",
+    "provider": "zacks",
+    "sourceLogoId": "zacks",
+    "published": 1769646900,
+    "source": "Zacks",
+    "urgency": 2,
+    "link": "https://www.zacks.com/commentary/2824820/taking-stock-of-the-q4-earnings-season?cid=CS-TRADINGVIEW-FT-earnings_trends-2824820",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:MSFT",
+        "logoid": "microsoft"
+      },
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      },
+      {
+        "symbol": "NASDAQ:META",
+        "logoid": "meta-platforms"
+      }
+    ],
+    "storyPath": "/news/zacks:1856114f3094b:0-taking-stock-of-the-q4-earnings-season/"
+  },
+  {
+    "id": "stocktwits:a4b39d5c3094b:0",
+    "title": "Tesla’s Car Lineup Will Soon Be Less S3XY As Musk Pitches $20B Pivot Into Autonomy, Robotics",
+    "provider": "stocktwits",
+    "sourceLogoId": "stocktwits",
+    "published": 1769644972,
+    "source": "Stocktwits",
+    "urgency": 2,
+    "link": "https://stocktwits.com/news-articles/markets/equity/tesla-car-lineup-will-soon-be-less-s3xy-as-muck-pitches-20-billion-pivot-into-autonomy-robotics/cmyLscfR40H",
+    "permission": "provider",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      }
+    ],
+    "storyPath": "/news/stocktwits:a4b39d5c3094b:0/"
+  },
+  {
+    "id": "DJN_DN20260128012769:0",
+    "title": "Tesla Sees Optimus Robots Boosting U.S. GDP — Market Talk",
+    "provider": "dow-jones",
+    "sourceLogoId": "dow-jones-newswires",
+    "published": 1769644680,
+    "source": "Dow Jones Newswires",
+    "urgency": 2,
+    "permission": "provider",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      }
+    ],
+    "storyPath": "/news/DJN_DN20260128012769:0/"
+  },
+  {
+    "id": "DJN_DN20260128012639:0",
+    "title": "Tesla to Use Car Factory for Robot Aims — Market Talk",
+    "provider": "dow-jones",
+    "sourceLogoId": "dow-jones-newswires",
+    "published": 1769643000,
+    "source": "Dow Jones Newswires",
+    "urgency": 2,
+    "permission": "provider",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      }
+    ],
+    "storyPath": "/news/DJN_DN20260128012639:0/"
+  },
+  {
+    "id": "tag:reuters.com,2026:newsml_FWN3YT19U:0",
+    "title": "Tesla CFO Says Expecting That Capex Will Be In Excess Of $20 Billion In 2026",
+    "provider": "reuters",
+    "sourceLogoId": "reuters",
+    "published": 1769642523,
+    "source": "Reuters",
+    "urgency": 2,
+    "permission": "headline",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      }
+    ],
+    "storyPath": "/news/reuters.com,2026:newsml_FWN3YT19U:0-tesla-cfo-says-expecting-that-capex-will-be-in-excess-of-20-billion-in-2026/"
+  },
+  {
+    "id": "stockstory:9342d3977094b:0",
+    "title": "Tesla (NASDAQ:TSLA) Misses Q4 CY2025 Sales Expectations",
+    "provider": "stockstory",
+    "sourceLogoId": "stockstory",
+    "published": 1769642480,
+    "source": "Stock Story",
+    "urgency": 2,
+    "link": "https://stockstory.org/us/stocks/nasdaq/tsla/news/earnings/tesla-nasdaqtsla-misses-q4-cy2025-sales-expectations",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      }
+    ],
+    "storyPath": "/news/stockstory:9342d3977094b:0-tesla-nasdaq-tsla-misses-q4-cy2025-sales-expectations/"
+  },
+  {
+    "id": "zacks:e140b1791094b:0",
+    "title": "TSLA EPS Review: A Tsunami of New Product Launches Awaits",
+    "provider": "zacks",
+    "sourceLogoId": "zacks",
+    "published": 1769642280,
+    "source": "Zacks",
+    "urgency": 2,
+    "link": "https://www.zacks.com/commentary/2824793/tsla-eps-review-a-tsunami-of-new-product-launches-awaits?cid=CS-TRADINGVIEW-FT-investment_ideas-2824793",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      }
+    ],
+    "storyPath": "/news/zacks:e140b1791094b:0-tsla-eps-review-a-tsunami-of-new-product-launches-awaits/"
+  },
+  {
+    "id": "DJN_DN20260128010909:0",
+    "title": "Tesla to Invest $2 Billion in Elon Musk's xAI — WSJ",
+    "provider": "dow-jones",
+    "sourceLogoId": "dow-jones-newswires",
+    "published": 1769642280,
+    "source": "Dow Jones Newswires",
+    "urgency": 2,
+    "permission": "provider",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      }
+    ],
+    "storyPath": "/news/DJN_DN20260128010909:0/"
+  },
+  {
+    "id": "cnbctv:436f3532f094b:0",
+    "title": "Tesla reports first annual sales drop on record but Q4 turns out better-than-feared",
+    "provider": "cnbctv",
+    "sourceLogoId": "cnbctv",
+    "published": 1769641838,
+    "source": "CNBC TV18",
+    "urgency": 2,
+    "link": "https://www.cnbctv18.com/market/tesla-q4-results-first-ever-annual-sales-drop-robotaxi-robots-elon-musk-share-price-move-19835279.htm",
+    "permission": "provider",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      }
+    ],
+    "storyPath": "/news/cnbctv:436f3532f094b:0/"
+  },
+  {
+    "id": "zacks:ba3ed7402094b:0",
+    "title": "Fed Pauses, Mag 7 Brings Earnings Beats",
+    "provider": "zacks",
+    "sourceLogoId": "zacks",
+    "published": 1769641200,
+    "source": "Zacks",
+    "urgency": 2,
+    "link": "https://www.zacks.com/stock/news/2824792/fed-pauses-mag-7-brings-earnings-beats?cid=CS-TRADINGVIEW-FT-ahead_of_wall_street-2824792",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:META",
+        "logoid": "meta-platforms"
+      },
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      },
+      {
+        "symbol": "NASDAQ:MSFT",
+        "logoid": "microsoft"
+      }
+    ],
+    "storyPath": "/news/zacks:ba3ed7402094b:0-fed-pauses-mag-7-brings-earnings-beats/"
+  },
+  {
+    "id": "sharecast:33255a326094b:0",
+    "title": " Tesla beats Q4 estimates despite first-ever annual revenue decline ",
+    "provider": "sharecast",
+    "sourceLogoId": "sharecast",
+    "published": 1769640512,
+    "source": "ShareCast",
+    "urgency": 2,
+    "link": "https://www.sharecast.com/news/international-companies/tesla-beats-q4-estimates-despite-first-ever-annual-revenue-decline--21568948.html",
+    "permission": "provider",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      }
+    ],
+    "storyPath": "/news/sharecast:33255a326094b:0/"
+  },
+  {
+    "id": "tag:reuters.com,2026:newsml_TUA5HQRR1:0",
+    "title": "Tesla Releases Fourth Quarter And Full Year 2025 Financial Results",
+    "provider": "reuters",
+    "sourceLogoId": "reuters",
+    "published": 1769639222,
+    "source": "Reuters",
+    "urgency": 2,
+    "permission": "headline",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      }
+    ],
+    "storyPath": "/news/reuters.com,2026:newsml_TUA5HQRR1:0-tesla-releases-fourth-quarter-and-full-year-2025-financial-results/"
+  },
+  {
+    "id": "tag:reuters.com,2026:newsml_FWN3YT1GS:0",
+    "title": "Tesla To Invest About $2 Billion To Acquire Shares Of Series E Preferred Stock Of xAI",
+    "provider": "reuters",
+    "sourceLogoId": "reuters",
+    "published": 1769639212,
+    "source": "Reuters",
+    "urgency": 2,
+    "permission": "headline",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      }
+    ],
+    "storyPath": "/news/reuters.com,2026:newsml_FWN3YT1GS:0-tesla-to-invest-about-2-billion-to-acquire-shares-of-series-e-preferred-stock-of-xai/"
+  },
+  {
+    "id": "dpa_afx:a2cac9f63ceb1:0",
+    "title": "Tesla Inc. Q4 Profit Retreats",
+    "provider": "dpa_afx",
+    "sourceLogoId": "dpa_afx",
+    "published": 1769638448,
+    "source": "dpa-AFX",
+    "urgency": 2,
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      }
+    ],
+    "storyPath": "/news/dpa_afx:a2cac9f63ceb1:0-tesla-inc-q4-profit-retreats/"
+  },
+  {
+    "id": "invezz:f78456ce5094b:0",
+    "title": "Tesla revenue slips for first time as politics, backlash cloud EV outlook",
+    "provider": "invezz",
+    "sourceLogoId": "invezz",
+    "published": 1769635427,
+    "source": "Invezz",
+    "urgency": 2,
+    "link": "https://invezz.com/news/2026/01/28/tesla-revenue-slips-for-first-time-as-politics-backlash-cloud-ev-outlook/",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      }
+    ],
+    "storyPath": "/news/invezz:f78456ce5094b:0-tesla-revenue-slips-for-first-time-as-politics-backlash-cloud-ev-outlook/"
+  },
+  {
+    "id": "tag:reuters.com,2026:newsml_L4N3YT2HR:0",
+    "title": "Tesla invests $2 billion in Musk's xAI and reiterates Cybercab production starts this year",
+    "provider": "reuters",
+    "sourceLogoId": "reuters",
+    "published": 1769635054,
+    "source": "Reuters",
+    "urgency": 2,
+    "permission": "headline",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      }
+    ],
+    "storyPath": "/news/reuters.com,2026:newsml_L4N3YT2HR:0-tesla-invests-2-billion-in-musk-s-xai-and-reiterates-cybercab-production-starts-this-year/"
+  },
+  {
+    "id": "stocktwits:849c68d1c094b:0",
+    "title": "Tesla Shares Rise After Hours As EV Giant Commits To Vehicle Autonomy, AI With Cybercab And $2B xAI Investment",
+    "provider": "stocktwits",
+    "sourceLogoId": "stocktwits",
+    "published": 1769634918,
+    "source": "Stocktwits",
+    "urgency": 2,
+    "link": "https://stocktwits.com/news-articles/markets/equity/tesla-q4-2025-earnings/cmyg0wMR40q",
+    "permission": "provider",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      }
+    ],
+    "storyPath": "/news/stocktwits:849c68d1c094b:0/"
+  },
+  {
+    "id": "tag:reuters.com,2026:newsml_L4N3YT2G4:0",
+    "title": "Tesla rises after beating Q4 revenue estimates",
+    "provider": "reuters",
+    "sourceLogoId": "reuters",
+    "published": 1769634897,
+    "source": "Reuters",
+    "urgency": 2,
+    "permission": "headline",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      }
+    ],
+    "storyPath": "/news/reuters.com,2026:newsml_L4N3YT2G4:0-tesla-rises-after-beating-q4-revenue-estimates/"
+  },
+  {
+    "id": "DJN_DN20260128009186_20260128009954:0",
+    "title": "Tesla Quarter-End Cash, Cash Equivalents and Investments Was $44.06B",
+    "provider": "dow-jones",
+    "sourceLogoId": "dow-jones-newswires",
+    "published": 1769634840,
+    "source": "Dow Jones Newswires",
+    "urgency": 1,
+    "permission": "provider",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      }
+    ],
+    "storyPath": "/news/DJN_DN20260128009186_20260128009954:0/",
+    "is_flash": true
+  },
+  {
+    "id": "DJN_DN20260128009186_20260128009854:0",
+    "title": "Tesla 4Q Operating Income $4.36B",
+    "provider": "dow-jones",
+    "sourceLogoId": "dow-jones-newswires",
+    "published": 1769634660,
+    "source": "Dow Jones Newswires",
+    "urgency": 1,
+    "permission": "provider",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      }
+    ],
+    "storyPath": "/news/DJN_DN20260128009186_20260128009854:0/",
+    "is_flash": true
+  },
+  {
+    "id": "DJN_DN20260128009186_20260128009829:0",
+    "title": "Tesla: First Generation Production Lines for Optimus Being Installed in Anticipation of Volume Production",
+    "provider": "dow-jones",
+    "sourceLogoId": "dow-jones-newswires",
+    "published": 1769634660,
+    "source": "Dow Jones Newswires",
+    "urgency": 1,
+    "permission": "provider",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      }
+    ],
+    "storyPath": "/news/DJN_DN20260128009186_20260128009829:0/",
+    "is_flash": true
+  },
+  {
+    "id": "DJN_DN20260128009186_20260128009773:0",
+    "title": "Tesla: Cybercab, Tesla Semi and Megapack 3 on Schedule for Volume Production Starting in 2026",
+    "provider": "dow-jones",
+    "sourceLogoId": "dow-jones-newswires",
+    "published": 1769634600,
+    "source": "Dow Jones Newswires",
+    "urgency": 1,
+    "permission": "provider",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      }
+    ],
+    "storyPath": "/news/DJN_DN20260128009186_20260128009773:0/",
+    "is_flash": true
+  },
+  {
+    "id": "DJN_DN20260128009186_20260128009710:0",
+    "title": "Tesla Focused on Maximum Capacity Utilization at Factories",
+    "provider": "dow-jones",
+    "sourceLogoId": "dow-jones-newswires",
+    "published": 1769634540,
+    "source": "Dow Jones Newswires",
+    "urgency": 1,
+    "permission": "provider",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      }
+    ],
+    "storyPath": "/news/DJN_DN20260128009186_20260128009710:0/",
+    "is_flash": true
+  },
+  {
+    "id": "DJN_DN20260128009186_20260128009701:0",
+    "title": "Tesla Will Manage Business Such That It Maintains Strong Balance Sheet, Sufficient Liquidity",
+    "provider": "dow-jones",
+    "sourceLogoId": "dow-jones-newswires",
+    "published": 1769634540,
+    "source": "Dow Jones Newswires",
+    "urgency": 1,
+    "permission": "provider",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      }
+    ],
+    "storyPath": "/news/DJN_DN20260128009186_20260128009701:0/",
+    "is_flash": true
+  },
+  {
+    "id": "DJN_DN20260128009571:0",
+    "title": "Tesla Releases Fourth Quarter and Full Year 2025 Financial Results",
+    "provider": "dow-jones",
+    "sourceLogoId": "dow-jones-newswires",
+    "published": 1769634420,
+    "source": "Dow Jones Newswires",
+    "urgency": 2,
+    "permission": "provider",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      }
+    ],
+    "storyPath": "/news/DJN_DN20260128009571:0/"
+  },
+  {
+    "id": "tag:reuters.com,2026:newsml_L4N3YT2HA:0",
+    "title": "Tesla revenue beats estimates despite weaker vehicle deliveries",
+    "provider": "reuters",
+    "sourceLogoId": "reuters",
+    "published": 1769634407,
+    "source": "Reuters",
+    "urgency": 2,
+    "permission": "headline",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      }
+    ],
+    "storyPath": "/news/reuters.com,2026:newsml_L4N3YT2HA:0-tesla-revenue-beats-estimates-despite-weaker-vehicle-deliveries/"
+  },
+  {
+    "id": "urn:summary_document_slides:quartr.com:2683839:0",
+    "title": "TSLA: AI and energy drove growth in FY2025, offsetting declines in automotive revenue and deliveries",
+    "provider": "quartr",
+    "sourceLogoId": "quartr",
+    "published": 1769634312,
+    "source": "Quartr",
+    "urgency": 2,
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      }
+    ],
+    "storyPath": "/news/urn:summary_document_slides:quartr.com:2683839:0-tsla-ai-and-energy-drove-growth-in-fy2025-offsetting-declines-in-automotive-revenue-and-deliveries/"
+  },
+  {
+    "id": "DJN_DN20260128009186_20260128009402:0",
+    "title": "Tesla 4Q Energy Generation and Storage Revenue $3.84B",
+    "provider": "dow-jones",
+    "sourceLogoId": "dow-jones-newswires",
+    "published": 1769634300,
+    "source": "Dow Jones Newswires",
+    "urgency": 1,
+    "permission": "provider",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      }
+    ],
+    "storyPath": "/news/DJN_DN20260128009186_20260128009402:0/",
+    "is_flash": true
+  },
+  {
+    "id": "DJN_DN20260128009186_20260128009434:0",
+    "title": "Tesla 4Q Services and Other Revenue $3.37B",
+    "provider": "dow-jones",
+    "sourceLogoId": "dow-jones-newswires",
+    "published": 1769634300,
+    "source": "Dow Jones Newswires",
+    "urgency": 1,
+    "permission": "provider",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      }
+    ],
+    "storyPath": "/news/DJN_DN20260128009186_20260128009434:0/",
+    "is_flash": true
+  },
+  {
+    "id": "DJN_DN20260128009186_20260128009374:0",
+    "title": "Tesla 4Q Total Automotive Revenue $17.7B",
+    "provider": "dow-jones",
+    "sourceLogoId": "dow-jones-newswires",
+    "published": 1769634300,
+    "source": "Dow Jones Newswires",
+    "urgency": 1,
+    "permission": "provider",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      }
+    ],
+    "storyPath": "/news/DJN_DN20260128009186_20260128009374:0/",
+    "is_flash": true
+  },
+  {
+    "id": "DJN_DN20260128009186_20260128009205:0",
+    "title": "Tesla 4Q Non-GAAP EPS 50c >TSLA",
+    "provider": "dow-jones",
+    "sourceLogoId": "dow-jones-newswires",
+    "published": 1769634240,
+    "source": "Dow Jones Newswires",
+    "urgency": 1,
+    "permission": "provider",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      }
+    ],
+    "storyPath": "/news/DJN_DN20260128009186_20260128009205:0/",
+    "is_flash": true
+  },
+  {
+    "id": "DJN_DN20260128009186_20260128009201:0",
+    "title": "Tesla 4Q Rev $24.9B >TSLA",
+    "provider": "dow-jones",
+    "sourceLogoId": "dow-jones-newswires",
+    "published": 1769634240,
+    "source": "Dow Jones Newswires",
+    "urgency": 1,
+    "permission": "provider",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      }
+    ],
+    "storyPath": "/news/DJN_DN20260128009186_20260128009201:0/",
+    "is_flash": true
+  },
+  {
+    "id": "DJN_DN20260128009186_20260128009186:0",
+    "title": "Tesla 4Q EPS 24c >TSLA",
+    "provider": "dow-jones",
+    "sourceLogoId": "dow-jones-newswires",
+    "published": 1769634180,
+    "source": "Dow Jones Newswires",
+    "urgency": 1,
+    "permission": "provider",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      }
+    ],
+    "storyPath": "/news/DJN_DN20260128009186_20260128009186:0/",
+    "is_flash": true
+  },
+  {
+    "id": "DJN_SN20260127006513:0",
+    "title": "Investors are making a big bet on Big Tech's AI spending. They're about to learn if it paid off.",
+    "provider": "market-watch",
+    "sourceLogoId": "marketwatch",
+    "published": 1769631540,
+    "source": "MarketWatch",
+    "urgency": 2,
+    "permission": "provider",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:MSFT",
+        "logoid": "microsoft"
+      },
+      {
+        "symbol": "NASDAQ:META",
+        "logoid": "meta-platforms"
+      },
+      {
+        "symbol": "NASDAQ:AAPL",
+        "logoid": "apple"
+      },
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      },
+      {
+        "symbol": "NASDAQ:NVDA",
+        "logoid": "nvidia"
+      },
+      {
+        "symbol": "NASDAQ:GOOG",
+        "logoid": "alphabet"
+      },
+      {
+        "symbol": "NASDAQ:AMZN",
+        "logoid": "amazon"
+      }
+    ],
+    "storyPath": "/news/DJN_SN20260127006513:0/"
+  },
+  {
+    "id": "tag:reuters.com,2026:newsml_L4N3YT1QZ:0",
+    "title": "US robotaxi group Waymo aims to launch in London by fourth quarter of 2026",
+    "provider": "reuters",
+    "sourceLogoId": "reuters",
+    "published": 1769630956,
+    "source": "Reuters",
+    "urgency": 2,
+    "permission": "headline",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:GOOG",
+        "logoid": "alphabet"
+      },
+      {
+        "symbol": "NYSE:UBER",
+        "logoid": "uber"
+      },
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      }
+    ],
+    "storyPath": "/news/reuters.com,2026:newsml_L4N3YT1QZ:0-us-robotaxi-group-waymo-aims-to-launch-in-london-by-fourth-quarter-of-2026/"
+  },
+  {
+    "id": "tradingview:dd272706ada2e:0",
+    "title": "Key facts: Tesla earnings report today; lower capital spending than rivals; heavy-duty truck charging stations planned",
+    "provider": "tradingview",
+    "sourceLogoId": "tradingview-snaps",
+    "published": 1769630648,
+    "source": "TradingView",
+    "urgency": 2,
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      }
+    ],
+    "storyPath": "/news/tradingview:dd272706ada2e:0-key-facts-tesla-earnings-report-today-lower-capital-spending-than-rivals-heavy-duty-truck-charging-stations-planned/"
+  },
+  {
+    "id": "DJN_SN20260128011988:0",
+    "title": "Google is backing a Tesla founder's push to power AI data centers",
+    "provider": "market-watch",
+    "sourceLogoId": "marketwatch",
+    "published": 1769623500,
+    "source": "MarketWatch",
+    "urgency": 2,
+    "permission": "provider",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      }
+    ],
+    "storyPath": "/news/DJN_SN20260128011988:0/"
+  },
+  {
+    "id": "zacks:aee4f0d3a094b:0",
+    "title": "Want SpaceX Before the IPO? These Funds Are All In",
+    "provider": "zacks",
+    "sourceLogoId": "zacks",
+    "published": 1769621280,
+    "source": "Zacks",
+    "urgency": 2,
+    "link": "https://www.zacks.com/stock/news/2824629/want-spacex-before-the-ipo-these-funds-are-all-in?cid=CS-TRADINGVIEW-FT-etf_news_and_commentary-2824629",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:GOOG",
+        "logoid": "alphabet"
+      },
+      {
+        "symbol": "NASDAQ:NVDA",
+        "logoid": "nvidia"
+      },
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      },
+      {
+        "symbol": "NASDAQ:BPTRX",
+        "logoid": "baron-cap-enterprise"
+      },
+      {
+        "symbol": "NASDAQ:BFGFX",
+        "logoid": "baron-cap-enterprise"
+      },
+      {
+        "symbol": "NASDAQ:META",
+        "logoid": "meta-platforms"
+      },
+      {
+        "symbol": "NASDAQ:XOVR",
+        "logoid": "ershares-entrepreneurs"
+      },
+      {
+        "symbol": "NYSE:RONB",
+        "logoid": "baron-first-principles-etf"
+      }
+    ],
+    "storyPath": "/news/zacks:aee4f0d3a094b:0-want-spacex-before-the-ipo-these-funds-are-all-in/"
+  },
+  {
+    "id": "sharecast:174cb952c094b:0",
+    "title": " London close: FTSE falls ahead of US tech earnings, Fed ",
+    "provider": "sharecast",
+    "sourceLogoId": "sharecast",
+    "published": 1769620655,
+    "source": "ShareCast",
+    "urgency": 2,
+    "link": "https://www.sharecast.com/news/market-report-close/london-close-ftse-falls-ahead-of-us-tech-earnings-fed--21562576.html",
+    "permission": "provider",
+    "relatedSymbols": [
+      {
+        "symbol": "TVC:UKX",
+        "logoid": "indices/uk-100"
+      },
+      {
+        "symbol": "FTSE:MCX",
+        "logoid": "indices/ftse-250-esg-risk-adjusted"
+      },
+      {
+        "symbol": "FTSE:TASX",
+        "logoid": "indices/ftse-mib"
+      },
+      {
+        "symbol": "LSE:MTLN",
+        "logoid": "metlen-plc-cr"
+      },
+      {
+        "symbol": "LSE:SMT",
+        "logoid": "scottish-mortgage-investment-trust"
+      },
+      {
+        "symbol": "LSE:BLND",
+        "logoid": "british-land-company-the-plc"
+      },
+      {
+        "symbol": "LSE:PSN",
+        "logoid": "persimmon-plc-ord-10p"
+      },
+      {
+        "symbol": "LSE:CNA",
+        "logoid": "centrica"
+      },
+      {
+        "symbol": "LSE:DCC",
+        "logoid": "dcc-plc-ord-eur0-25-cdi"
+      },
+      {
+        "symbol": "NASDAQ:CCEP",
+        "logoid": "coca-cola"
+      },
+      {
+        "symbol": "LSE:BNZL",
+        "logoid": "bunzl"
+      },
+      {
+        "symbol": "LSE:LGEN",
+        "logoid": "legal-and-general"
+      },
+      {
+        "symbol": "NASDAQ:KGF",
+        "logoid": "kilcoy-global-foods-ltd"
+      },
+      {
+        "symbol": "LSE:BRBY",
+        "logoid": "burberry"
+      },
+      {
+        "symbol": "LSE:SMIN",
+        "logoid": "smiths-group-plc-ord-37-5p"
+      },
+      {
+        "symbol": "NASDAQ:AZN",
+        "logoid": "astrazeneca"
+      },
+      {
+        "symbol": "LSE:AAF",
+        "logoid": "airtel-africa-plc-ord-usd0-50"
+      },
+      {
+        "symbol": "LSE:RTO",
+        "logoid": "rentokil-initial"
+      },
+      {
+        "symbol": "LSE:GSK",
+        "logoid": "glaxosmithkline"
+      },
+      {
+        "symbol": "LSE:EXPN",
+        "logoid": "experian"
+      },
+      {
+        "symbol": "LSE:HLMA",
+        "logoid": "halma"
+      },
+      {
+        "symbol": "LSE:PAF",
+        "logoid": "pan-african-resource-plc"
+      },
+      {
+        "symbol": "NASDAQ:PETS",
+        "logoid": "petmed-express"
+      },
+      {
+        "symbol": "NASDAQ:HBR",
+        "logoid": "canary-hbar-etf"
+      },
+      {
+        "symbol": "LSE:EDV",
+        "logoid": "endeavour-mining"
+      },
+      {
+        "symbol": "LSE:DSCV",
+        "logoid": "discoverie-plc"
+      },
+      {
+        "symbol": "LSE:BME",
+        "logoid": "b-and-m-european-value-retail-s-a-ord-10p-di"
+      },
+      {
+        "symbol": "NASDAQ:SHC",
+        "logoid": "sotera-health"
+      },
+      {
+        "symbol": "LSE:PAGE",
+        "logoid": "michael-page-international"
+      },
+      {
+        "symbol": "LSE:GPE",
+        "logoid": "great-portland-estates-plc"
+      },
+      {
+        "symbol": "LSE:BSIF",
+        "logoid": "bluefield-solar-income"
+      },
+      {
+        "symbol": "LSE:ONT",
+        "logoid": "oxford-nanopore-technologies-plc-ord-gbp0-0001"
+      },
+      {
+        "symbol": "LSE:HGT",
+        "logoid": "hg-capital-trust"
+      },
+      {
+        "symbol": "LSE:EWG",
+        "logoid": "wag-payment-solutions"
+      },
+      {
+        "symbol": "LSE:ENOG",
+        "logoid": "energean"
+      },
+      {
+        "symbol": "LSE:AVON",
+        "logoid": "avon-protection-plc"
+      },
+      {
+        "symbol": "LSE:CWR",
+        "logoid": "ceres-power-plc"
+      },
+      {
+        "symbol": "LSE:RTW",
+        "logoid": "rtw-venture-fund-limited"
+      },
+      {
+        "symbol": "LSE:OSB",
+        "logoid": "osb-group-plc-ord-1p"
+      },
+      {
+        "symbol": "LSE:THG",
+        "logoid": "thg"
+      },
+      {
+        "symbol": "LSE:FOUR",
+        "logoid": "4imprint-plc"
+      },
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      },
+      {
+        "symbol": "NASDAQ:MSFT",
+        "logoid": "microsoft"
+      },
+      {
+        "symbol": "NASDAQ:META",
+        "logoid": "meta-platforms"
+      }
+    ],
+    "storyPath": "/news/sharecast:174cb952c094b:0/"
+  },
+  {
+    "id": "tag:reuters.com,2026:newsml_L6N3YT13X:0",
+    "title": "PREVIEW: Tesla shares edge up; Q4 EPS, rev expected to fall ",
+    "provider": "reuters",
+    "sourceLogoId": "reuters",
+    "published": 1769620615,
+    "source": "Reuters",
+    "urgency": 2,
+    "permission": "headline",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      },
+      {
+        "symbol": "SP:SPX",
+        "logoid": "indices/s-and-p-500"
+      },
+      {
+        "symbol": "SP:S5COND",
+        "logoid": "sector/consumer-discretionary"
+      }
+    ],
+    "storyPath": "/news/reuters.com,2026:newsml_L6N3YT13X:0-preview-tesla-shares-edge-up-q4-eps-rev-expected-to-fall/"
+  },
+  {
+    "id": "tag:reuters.com,2026:newsml_L1N3YT0QC:0",
+    "title": "Stocks hit record high, dollar stabilizes ahead of Fed rate call",
+    "provider": "reuters",
+    "sourceLogoId": "reuters",
+    "published": 1769616500,
+    "source": "Reuters",
+    "urgency": 2,
+    "permission": "headline",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:MSFT",
+        "logoid": "microsoft"
+      },
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      },
+      {
+        "symbol": "NASDAQ:META",
+        "logoid": "meta-platforms"
+      },
+      {
+        "symbol": "NASDAQ:AAPL",
+        "logoid": "apple"
+      },
+      {
+        "symbol": "DJ:DJI",
+        "logoid": "indices/dow-30"
+      },
+      {
+        "symbol": "SP:SPX",
+        "logoid": "indices/s-and-p-500"
+      },
+      {
+        "symbol": "TVC:IXIC",
+        "logoid": "indices/nasdaq-composite"
+      },
+      {
+        "symbol": "TVC:SXXP",
+        "logoid": "indices/stoxx-600"
+      },
+      {
+        "symbol": "EURONEXT:MC",
+        "logoid": "lvmh"
+      },
+      {
+        "symbol": "TVC:DXY",
+        "logoid": "indices/u-s-dollar-index"
+      },
+      {
+        "symbol": "FX:EURUSD",
+        "currency-logoid": "country/US",
+        "base-currency-logoid": "country/EU"
+      },
+      {
+        "symbol": "FX_IDC:USDJPY",
+        "currency-logoid": "country/JP",
+        "base-currency-logoid": "country/US"
+      },
+      {
+        "symbol": "FX:GBPUSD",
+        "currency-logoid": "country/US",
+        "base-currency-logoid": "country/GB"
+      },
+      {
+        "symbol": "TVC:GOLD",
+        "logoid": "metal/gold"
+      },
+      {
+        "symbol": "NYMEX:CL1!",
+        "logoid": "crude-oil"
+      },
+      {
+        "symbol": "ICEEUR:BRN1!",
+        "logoid": "crude-oil"
+      }
+    ],
+    "storyPath": "/news/reuters.com,2026:newsml_L1N3YT0QC:0-stocks-hit-record-high-dollar-stabilizes-ahead-of-fed-rate-call/"
+  },
+  {
+    "id": "gurufocus:755b89029094b:0",
+    "title": "Tesla to Install Semi Truck Chargers at Pilot Travel Centers",
+    "provider": "gurufocus",
+    "sourceLogoId": "gurufocus",
+    "published": 1769615754,
+    "source": "GuruFocus",
+    "urgency": 2,
+    "link": "https://www.gurufocus.com/news/8557269/tesla-to-install-semi-truck-chargers-at-pilot-travel-centers",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      }
+    ],
+    "storyPath": "/news/gurufocus:755b89029094b:0-tesla-to-install-semi-truck-chargers-at-pilot-travel-centers/"
+  },
+  {
+    "id": "invezz:bf3600479094b:0",
+    "title": "Tesla stock moves higher ahead of Q4 earnings: analysts weigh in",
+    "provider": "invezz",
+    "sourceLogoId": "invezz",
+    "published": 1769615571,
+    "source": "Invezz",
+    "urgency": 2,
+    "link": "https://invezz.com/news/2026/01/28/tesla-stock-moves-higher-ahead-of-q4-earnings-analysts-weigh-in/",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      }
+    ],
+    "storyPath": "/news/invezz:bf3600479094b:0-tesla-stock-moves-higher-ahead-of-q4-earnings-analysts-weigh-in/"
+  },
+  {
+    "id": "tag:reuters.com,2026:newsml_L4N3YT1KL:0",
+    "title": "S&P 500 crosses 7,000 mark ahead of Fed decision, Big Tech earnings",
+    "provider": "reuters",
+    "sourceLogoId": "reuters",
+    "published": 1769612475,
+    "source": "Reuters",
+    "urgency": 2,
+    "permission": "headline",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:NVDA",
+        "logoid": "nvidia"
+      },
+      {
+        "symbol": "NASDAQ:INTC",
+        "logoid": "intel"
+      },
+      {
+        "symbol": "NASDAQ:MU",
+        "logoid": "micron-technology"
+      },
+      {
+        "symbol": "NASDAQ:MCHP",
+        "logoid": "microchip-technology"
+      },
+      {
+        "symbol": "NASDAQ:SOX",
+        "logoid": "indices/philadelphia-semiconductor-index"
+      },
+      {
+        "symbol": "DJ:DJI",
+        "logoid": "indices/dow-30"
+      },
+      {
+        "symbol": "SP:SPX",
+        "logoid": "indices/s-and-p-500"
+      },
+      {
+        "symbol": "TVC:IXIC",
+        "logoid": "indices/nasdaq-composite"
+      },
+      {
+        "symbol": "NASDAQ:META",
+        "logoid": "meta-platforms"
+      },
+      {
+        "symbol": "NASDAQ:MSFT",
+        "logoid": "microsoft"
+      },
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      },
+      {
+        "symbol": "NASDAQ:TXN",
+        "logoid": "texas-instruments"
+      },
+      {
+        "symbol": "NASDAQ:SBUX",
+        "logoid": "starbucks"
+      },
+      {
+        "symbol": "NYSE:T",
+        "logoid": "at-and-t"
+      },
+      {
+        "symbol": "NYSE:GEV",
+        "logoid": "ge-verona"
+      },
+      {
+        "symbol": "NYSE:TXT",
+        "logoid": "textron"
+      },
+      {
+        "symbol": "NYSE:OTIS",
+        "logoid": "otis-worldwide"
+      },
+      {
+        "symbol": "NYSE:IBM",
+        "logoid": "international-bus-mach"
+      },
+      {
+        "symbol": "NASDAQ:STX",
+        "logoid": "seagate"
+      },
+      {
+        "symbol": "NASDAQ:WDC",
+        "logoid": "webster-financial"
+      }
+    ],
+    "storyPath": "/news/reuters.com,2026:newsml_L4N3YT1KL:0-s-p-500-crosses-7-000-mark-ahead-of-fed-decision-big-tech-earnings/"
+  },
+  {
+    "id": "zacks:e891325b4094b:0",
+    "title": " What Lies Ahead of Mag-7 Earnings? ETFs in Focus ",
+    "provider": "zacks",
+    "sourceLogoId": "zacks",
+    "published": 1769612400,
+    "source": "Zacks",
+    "urgency": 2,
+    "link": "https://www.zacks.com/stock/news/2824430/what-lies-ahead-of-mag-7-earnings-etfs-in-focus?cid=CS-TRADINGVIEW-FT-etf_news_and_commentary-2824430",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:MSFT",
+        "logoid": "microsoft"
+      },
+      {
+        "symbol": "NASDAQ:GOOG",
+        "logoid": "alphabet"
+      },
+      {
+        "symbol": "NASDAQ:META",
+        "logoid": "meta-platforms"
+      },
+      {
+        "symbol": "NASDAQ:AMZN",
+        "logoid": "amazon"
+      },
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      },
+      {
+        "symbol": "NASDAQ:AAPL",
+        "logoid": "apple"
+      }
+    ],
+    "storyPath": "/news/zacks:e891325b4094b:0-what-lies-ahead-of-mag-7-earnings-etfs-in-focus/"
+  },
+  {
+    "id": "tag:reuters.com,2026:newsml_L4N3YT1F2:0",
+    "title": "S&P 500 on track to open near 7,000 ahead of Fed decision, Big Tech earnings",
+    "provider": "reuters",
+    "sourceLogoId": "reuters",
+    "published": 1769607781,
+    "source": "Reuters",
+    "urgency": 2,
+    "permission": "headline",
+    "relatedSymbols": [
+      {
+        "symbol": "CME_MINI:ES1!",
+        "logoid": "indices/s-and-p-500"
+      },
+      {
+        "symbol": "NASDAQ:NVDA",
+        "logoid": "nvidia"
+      },
+      {
+        "symbol": "NASDAQ:INTC",
+        "logoid": "intel"
+      },
+      {
+        "symbol": "NASDAQ:MU",
+        "logoid": "micron-technology"
+      },
+      {
+        "symbol": "NASDAQ:MCHP",
+        "logoid": "microchip-technology"
+      },
+      {
+        "symbol": "CME_MINI:NQ1!",
+        "logoid": "indices/nasdaq-100"
+      },
+      {
+        "symbol": "NASDAQ:META",
+        "logoid": "meta-platforms"
+      },
+      {
+        "symbol": "NASDAQ:MSFT",
+        "logoid": "microsoft"
+      },
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      },
+      {
+        "symbol": "NASDAQ:TXN",
+        "logoid": "texas-instruments"
+      },
+      {
+        "symbol": "NASDAQ:SBUX",
+        "logoid": "starbucks"
+      },
+      {
+        "symbol": "NYSE:T",
+        "logoid": "at-and-t"
+      },
+      {
+        "symbol": "NYSE:GEV",
+        "logoid": "ge-verona"
+      },
+      {
+        "symbol": "NYSE:TXT",
+        "logoid": "textron"
+      },
+      {
+        "symbol": "NYSE:OTIS",
+        "logoid": "otis-worldwide"
+      },
+      {
+        "symbol": "NYSE:IBM",
+        "logoid": "international-bus-mach"
+      },
+      {
+        "symbol": "NASDAQ:STX",
+        "logoid": "seagate"
+      },
+      {
+        "symbol": "NASDAQ:WDC",
+        "logoid": "webster-financial"
+      }
+    ],
+    "storyPath": "/news/reuters.com,2026:newsml_L4N3YT1F2:0-s-p-500-on-track-to-open-near-7-000-ahead-of-fed-decision-big-tech-earnings/"
+  },
+  {
+    "id": "stocktwits:71d5d0014094b:0",
+    "title": "Trump Signals Military Escalation Toward Iran As Markets Brace For Big Tech Earnings, Fed Decision",
+    "provider": "stocktwits",
+    "sourceLogoId": "stocktwits",
+    "published": 1769604955,
+    "source": "Stocktwits",
+    "urgency": 2,
+    "link": "https://stocktwits.com/news-articles/markets/equity/trump-signals-military-escalation-toward-iran-as-markets-brace-for-big-tech-earnings-fed-decision/cmygPjOR40T",
+    "permission": "provider",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      },
+      {
+        "symbol": "NASDAQ:AAPL",
+        "logoid": "apple"
+      },
+      {
+        "symbol": "NASDAQ:MSFT",
+        "logoid": "microsoft"
+      },
+      {
+        "symbol": "NASDAQ:META",
+        "logoid": "meta-platforms"
+      }
+    ],
+    "storyPath": "/news/stocktwits:71d5d0014094b:0/"
+  },
+  {
+    "id": "investorplace:61fd29dc3094b:0",
+    "title": "Washington Brings Its Silicon Valley-Building Playbook to Robotics",
+    "provider": "investorplace",
+    "sourceLogoId": "investorplace",
+    "published": 1769604420,
+    "source": "InvestorPlace",
+    "urgency": 2,
+    "link": "https://investorplace.com/hypergrowthinvesting/2026/01/robotics-is-about-to-become-americas-most-important-industry/",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:INTC",
+        "logoid": "intel"
+      },
+      {
+        "symbol": "NYSE:MP",
+        "logoid": "mp-materials"
+      },
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      },
+      {
+        "symbol": "NYSE:LAC",
+        "logoid": "lithium-americas"
+      },
+      {
+        "symbol": "TSX:TMQ",
+        "logoid": "trilogy-metals"
+      }
+    ],
+    "storyPath": "/news/investorplace:61fd29dc3094b:0-washington-brings-its-silicon-valley-building-playbook-to-robotics/"
+  },
+  {
+    "id": "tag:reuters.com,2026:newsml_L4N3YT14C:0",
+    "title": "US stock index futures rise as Wall Street braces for Fed decision, Big-Tech earnings",
+    "provider": "reuters",
+    "sourceLogoId": "reuters",
+    "published": 1769604073,
+    "source": "Reuters",
+    "urgency": 2,
+    "permission": "headline",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:NVDA",
+        "logoid": "nvidia"
+      },
+      {
+        "symbol": "NASDAQ:INTC",
+        "logoid": "intel"
+      },
+      {
+        "symbol": "NASDAQ:MU",
+        "logoid": "micron-technology"
+      },
+      {
+        "symbol": "NASDAQ:MCHP",
+        "logoid": "microchip-technology"
+      },
+      {
+        "symbol": "CME_MINI:ES1!",
+        "logoid": "indices/s-and-p-500"
+      },
+      {
+        "symbol": "CME_MINI:NQ1!",
+        "logoid": "indices/nasdaq-100"
+      },
+      {
+        "symbol": "NASDAQ:META",
+        "logoid": "meta-platforms"
+      },
+      {
+        "symbol": "NASDAQ:MSFT",
+        "logoid": "microsoft"
+      },
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      },
+      {
+        "symbol": "NASDAQ:TXN",
+        "logoid": "texas-instruments"
+      },
+      {
+        "symbol": "NYSE:T",
+        "logoid": "at-and-t"
+      },
+      {
+        "symbol": "NYSE:GEV",
+        "logoid": "ge-verona"
+      },
+      {
+        "symbol": "NYSE:TXT",
+        "logoid": "textron"
+      },
+      {
+        "symbol": "NYSE:OTIS",
+        "logoid": "otis-worldwide"
+      },
+      {
+        "symbol": "NYSE:IBM",
+        "logoid": "international-bus-mach"
+      },
+      {
+        "symbol": "NASDAQ:STX",
+        "logoid": "seagate"
+      }
+    ],
+    "storyPath": "/news/reuters.com,2026:newsml_L4N3YT14C:0-us-stock-index-futures-rise-as-wall-street-braces-for-fed-decision-big-tech-earnings/"
+  },
+  {
+    "id": "invezz:32bb8a7a7094b:0",
+    "title": "US futures rise as Fed decision looms; Tesla and Meta to announce results",
+    "provider": "invezz",
+    "sourceLogoId": "invezz",
+    "published": 1769603224,
+    "source": "Invezz",
+    "urgency": 2,
+    "link": "https://invezz.com/news/2026/01/28/us-futures-rise-as-fed-decision-looms-tesla-and-meta-to-announce-results/",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:META",
+        "logoid": "meta-platforms"
+      },
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      },
+      {
+        "symbol": "NASDAQ:MSFT",
+        "logoid": "microsoft"
+      }
+    ],
+    "storyPath": "/news/invezz:32bb8a7a7094b:0-us-futures-rise-as-fed-decision-looms-tesla-and-meta-to-announce-results/"
+  },
+  {
+    "id": "sharecast:c722d1389094b:0",
+    "title": " London midday: FTSE falls ahead of tech earnings, Fed announcement ",
+    "provider": "sharecast",
+    "sourceLogoId": "sharecast",
+    "published": 1769602064,
+    "source": "ShareCast",
+    "urgency": 2,
+    "link": "https://www.sharecast.com/news/market-report-midday/london-midday-ftse-falls-ahead-of-tech-earnings-fed-announcement--21563737.html",
+    "permission": "provider",
+    "relatedSymbols": [
+      {
+        "symbol": "TVC:UKX",
+        "logoid": "indices/uk-100"
+      },
+      {
+        "symbol": "FTSE:MCX",
+        "logoid": "indices/ftse-250-esg-risk-adjusted"
+      },
+      {
+        "symbol": "FTSE:TASX",
+        "logoid": "indices/ftse-mib"
+      },
+      {
+        "symbol": "LSE:SGE",
+        "logoid": "sage-group"
+      },
+      {
+        "symbol": "LSE:BAB",
+        "logoid": "babcock-international"
+      },
+      {
+        "symbol": "LSE:MKS",
+        "logoid": "marks-and-spencer"
+      },
+      {
+        "symbol": "LSE:SMT",
+        "logoid": "scottish-mortgage-investment-trust"
+      },
+      {
+        "symbol": "LSE:DCC",
+        "logoid": "dcc-plc-ord-eur0-25-cdi"
+      },
+      {
+        "symbol": "LSE:ADM",
+        "logoid": "admiral-group"
+      },
+      {
+        "symbol": "LSE:LGEN",
+        "logoid": "legal-and-general"
+      },
+      {
+        "symbol": "LSE:AUTO",
+        "logoid": "auto-trader-group-plc-ord-1p"
+      },
+      {
+        "symbol": "LSE:DGE",
+        "logoid": "diageo"
+      },
+      {
+        "symbol": "LSE:GSK",
+        "logoid": "glaxosmithkline"
+      },
+      {
+        "symbol": "LSE:BRBY",
+        "logoid": "burberry"
+      },
+      {
+        "symbol": "LSE:AAF",
+        "logoid": "airtel-africa-plc-ord-usd0-50"
+      },
+      {
+        "symbol": "NASDAQ:AZN",
+        "logoid": "astrazeneca"
+      },
+      {
+        "symbol": "LSE:SMIN",
+        "logoid": "smiths-group-plc-ord-37-5p"
+      },
+      {
+        "symbol": "LSE:SWR",
+        "logoid": "smurfit-kappa"
+      },
+      {
+        "symbol": "LSE:CRDA",
+        "logoid": "croda"
+      },
+      {
+        "symbol": "LSE:EXPN",
+        "logoid": "experian"
+      },
+      {
+        "symbol": "LSE:INF",
+        "logoid": "informa"
+      },
+      {
+        "symbol": "LSE:HSBA",
+        "logoid": "hsbc"
+      },
+      {
+        "symbol": "LSE:PTEC",
+        "logoid": "playtech-plc"
+      },
+      {
+        "symbol": "NASDAQ:PETS",
+        "logoid": "petmed-express"
+      },
+      {
+        "symbol": "LSE:PAF",
+        "logoid": "pan-african-resource-plc"
+      },
+      {
+        "symbol": "LSE:BSIF",
+        "logoid": "bluefield-solar-income"
+      },
+      {
+        "symbol": "NASDAQ:HBR",
+        "logoid": "canary-hbar-etf"
+      },
+      {
+        "symbol": "LSE:EDV",
+        "logoid": "endeavour-mining"
+      },
+      {
+        "symbol": "LSE:TRIG",
+        "logoid": "the-renewables-infrastructure-group-limited-ord-npv"
+      },
+      {
+        "symbol": "LSE:UKW",
+        "logoid": "greencoat"
+      },
+      {
+        "symbol": "LSE:PAGE",
+        "logoid": "michael-page-international"
+      },
+      {
+        "symbol": "LSE:UEM",
+        "logoid": "utilico-emerging"
+      },
+      {
+        "symbol": "LSE:ENOG",
+        "logoid": "energean"
+      },
+      {
+        "symbol": "LSE:OSB",
+        "logoid": "osb-group-plc-ord-1p"
+      },
+      {
+        "symbol": "LSE:SSPG",
+        "logoid": "ssp-group-plc-ord-1-17-200p"
+      },
+      {
+        "symbol": "LSE:CLDN",
+        "logoid": "caledonia-investments-plc"
+      },
+      {
+        "symbol": "LSE:PINT",
+        "logoid": "pantheon-infrastructure-plc"
+      },
+      {
+        "symbol": "LSE:ONT",
+        "logoid": "oxford-nanopore-technologies-plc-ord-gbp0-0001"
+      },
+      {
+        "symbol": "LSE:PAG",
+        "logoid": "paragon-banking-plc"
+      },
+      {
+        "symbol": "LSE:WOSG",
+        "logoid": "watches-of-switzerland-group-plc-ord-gbp0-0125"
+      },
+      {
+        "symbol": "LSE:OCDO",
+        "logoid": "ocado-group"
+      },
+      {
+        "symbol": "LSE:RHIM",
+        "logoid": "rhi-magnesita-nv"
+      },
+      {
+        "symbol": "NASDAQ:META",
+        "logoid": "meta-platforms"
+      },
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      },
+      {
+        "symbol": "NASDAQ:AAPL",
+        "logoid": "apple"
+      },
+      {
+        "symbol": "NASDAQ:MSFT",
+        "logoid": "microsoft"
+      }
+    ],
+    "storyPath": "/news/sharecast:c722d1389094b:0/"
+  },
+  {
+    "id": "moneycontrol:4621a56bf094b:0",
+    "title": "Wall Street futures rise up to 1% ahead of Big Tech earnings, S&P crosses 7,000 for first time",
+    "provider": "moneycontrol",
+    "sourceLogoId": "moneycontrol",
+    "published": 1769601353,
+    "source": "Moneycontrol",
+    "urgency": 2,
+    "link": "https://www.moneycontrol.com/news/business/markets/wall-street-futures-rise-up-to-1-ahead-of-big-tech-earnings-s-p-up-over-7-000-for-first-time-13795294.html",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:MSFT",
+        "logoid": "microsoft"
+      },
+      {
+        "symbol": "NASDAQ:META",
+        "logoid": "meta-platforms"
+      },
+      {
+        "symbol": "NASDAQ:NVDA",
+        "logoid": "nvidia"
+      },
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      }
+    ],
+    "storyPath": "/news/moneycontrol:4621a56bf094b:0-wall-street-futures-rise-up-to-1-ahead-of-big-tech-earnings-s-p-crosses-7-000-for-first-time/"
+  },
+  {
+    "id": "tag:reuters.com,2026:newsml_L4N3YT0T3:0",
+    "title": "US stock index futures rise as Wall Street braces for big-tech earnings",
+    "provider": "reuters",
+    "sourceLogoId": "reuters",
+    "published": 1769598385,
+    "source": "Reuters",
+    "urgency": 2,
+    "permission": "headline",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:NVDA",
+        "logoid": "nvidia"
+      },
+      {
+        "symbol": "NASDAQ:INTC",
+        "logoid": "intel"
+      },
+      {
+        "symbol": "NASDAQ:MU",
+        "logoid": "micron-technology"
+      },
+      {
+        "symbol": "NASDAQ:MCHP",
+        "logoid": "microchip-technology"
+      },
+      {
+        "symbol": "NASDAQ:TXN",
+        "logoid": "texas-instruments"
+      },
+      {
+        "symbol": "NASDAQ:META",
+        "logoid": "meta-platforms"
+      },
+      {
+        "symbol": "NASDAQ:MSFT",
+        "logoid": "microsoft"
+      },
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      },
+      {
+        "symbol": "NYSE:IBM",
+        "logoid": "international-bus-mach"
+      },
+      {
+        "symbol": "NYSE:VFC",
+        "logoid": "v-f"
+      },
+      {
+        "symbol": "CME_MINI:ES1!",
+        "logoid": "indices/s-and-p-500"
+      },
+      {
+        "symbol": "CME_MINI:NQ1!",
+        "logoid": "indices/nasdaq-100"
+      },
+      {
+        "symbol": "NASDAQ:STX",
+        "logoid": "seagate"
+      }
+    ],
+    "storyPath": "/news/reuters.com,2026:newsml_L4N3YT0T3:0-us-stock-index-futures-rise-as-wall-street-braces-for-big-tech-earnings/"
+  },
+  {
+    "id": "urn:summary_document_report:quartr.com:2688550:0",
+    "title": "TSLA: 2025 revenue fell 3% to $94.83B, net income dropped to $3.79B, and energy storage grew 27%",
+    "provider": "quartr",
+    "sourceLogoId": "quartr",
+    "published": 1769598274,
+    "source": "Quartr",
+    "urgency": 2,
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      }
+    ],
+    "storyPath": "/news/urn:summary_document_report:quartr.com:2688550:0-tsla-2025-revenue-fell-3-to-94-83b-net-income-dropped-to-3-79b-and-energy-storage-grew-27/"
+  },
+  {
+    "id": "tag:reuters.com,2026:newsml_L6N3YR0Z3:0",
+    "title": "US megacap results to test market's tech trade, profit optimism",
+    "provider": "reuters",
+    "sourceLogoId": "reuters",
+    "published": 1769598000,
+    "source": "Reuters",
+    "urgency": 2,
+    "permission": "headline",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:MSFT",
+        "logoid": "microsoft"
+      },
+      {
+        "symbol": "NASDAQ:AAPL",
+        "logoid": "apple"
+      },
+      {
+        "symbol": "NASDAQ:META",
+        "logoid": "meta-platforms"
+      },
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      },
+      {
+        "symbol": "SP:S5INFT",
+        "logoid": "sector/information-technology"
+      },
+      {
+        "symbol": "SP:SPX",
+        "logoid": "indices/s-and-p-500"
+      },
+      {
+        "symbol": "NASDAQ:NVDA",
+        "logoid": "nvidia"
+      },
+      {
+        "symbol": "NASDAQ:GOOG",
+        "logoid": "alphabet"
+      },
+      {
+        "symbol": "NASDAQ:AMZN",
+        "logoid": "amazon"
+      },
+      {
+        "symbol": "NASDAQ:SNDK",
+        "logoid": "sandisk"
+      },
+      {
+        "symbol": "NASDAQ:WDC",
+        "logoid": "webster-financial"
+      }
+    ],
+    "storyPath": "/news/reuters.com,2026:newsml_L6N3YR0Z3:0-us-megacap-results-to-test-market-s-tech-trade-profit-optimism/"
+  },
+  {
+    "id": "urn:summary_document_transcript:quartr.com:2735098:0",
+    "title": "TSLA: Record energy growth, rising margins, and a bold shift to autonomy and robotics define Q4 2025",
+    "provider": "quartr",
+    "sourceLogoId": "quartr",
+    "published": 1769593666,
+    "source": "Quartr",
+    "urgency": 2,
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      }
+    ],
+    "storyPath": "/news/urn:summary_document_transcript:quartr.com:2735098:0-tsla-record-energy-growth-rising-margins-and-a-bold-shift-to-autonomy-and-robotics-define-q4-2025/"
+  },
+  {
+    "id": "sharecast:4f814aeb5094b:0",
+    "title": " London open: FTSE nudges down ahead of Fed, US tech earnings ",
+    "provider": "sharecast",
+    "sourceLogoId": "sharecast",
+    "published": 1769590667,
+    "source": "ShareCast",
+    "urgency": 2,
+    "link": "https://www.sharecast.com/news/market-report-opening/london-open-ftse-nudges-down-ahead-of-fed-us-tech-earnings--21562938.html",
+    "permission": "provider",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:MSFT",
+        "logoid": "microsoft"
+      },
+      {
+        "symbol": "NASDAQ:META",
+        "logoid": "meta-platforms"
+      },
+      {
+        "symbol": "TVC:UKX",
+        "logoid": "indices/uk-100"
+      },
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      }
+    ],
+    "storyPath": "/news/sharecast:4f814aeb5094b:0/"
+  },
+  {
+    "id": "stocktwits:2803dc28e094b:0",
+    "title": "Will Tesla Stock Get A Q4 Earnings Boost? What Wall Street And Retail Investors Expect",
+    "provider": "stocktwits",
+    "sourceLogoId": "stocktwits",
+    "published": 1769589728,
+    "source": "Stocktwits",
+    "urgency": 2,
+    "link": "https://stocktwits.com/news-articles/markets/equity/will-tesla-stock-get-a-q4-earnings-boost-what-wall-street-retail-investors-expect/cmyXUrLR4i8",
+    "permission": "provider",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      }
+    ],
+    "storyPath": "/news/stocktwits:2803dc28e094b:0/"
+  },
+  {
+    "id": "sharecast:6adc37576094b:0",
+    "title": " London pre-open: Stocks to edge up ahead of Fed, US tech earnings ",
+    "provider": "sharecast",
+    "sourceLogoId": "sharecast",
+    "published": 1769585287,
+    "source": "ShareCast",
+    "urgency": 2,
+    "link": "https://www.sharecast.com/news/market-report-pre-open/london-pre-open-stocks-to-edge-up-ahead-of-fed-us-tech-earnings--21562659.html",
+    "permission": "provider",
+    "relatedSymbols": [
+      {
+        "symbol": "NASDAQ:TSLA",
+        "logoid": "tesla"
+      },
+      {
+        "symbol": "NASDAQ:MSFT",
+        "logoid": "microsoft"
+      },
+      {
+        "symbol": "NASDAQ:META",
+        "logoid": "meta-platforms"
+      }
+    ],
+    "storyPath": "/news/sharecast:6adc37576094b:0/"
+  }
+]

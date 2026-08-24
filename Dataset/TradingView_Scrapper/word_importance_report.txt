@@ -1,0 +1,75 @@
+=================================================================
+WORD IMPORTANCE REPORT
+=================================================================
+
+─────────────────────────────────────────────────────────────────
+A1: FOMC Vocabulary
+─────────────────────────────────────────────────────────────────
+  5-fold CV: rho=+0.1687  p=0.2140
+
+  → POSITIVE (hawkish):
+    'elevated'  +1.2496  [hawkish]
+    'remained'  +1.2206  [hawkish]
+    'path'  +0.8896  [other]
+    'indicators'  +0.8803  [other]
+    'overall'  +0.6662  [other]
+    'run'  +0.5686  [other]
+    'continue'  +0.5305  [other]
+    'plans'  +0.5301  [other]
+    'additional'  +0.5256  [hawkish]
+    'future'  +0.5105  [other]
+
+  → NEGATIVE (dovish):
+    'holdings treasury'  -1.1360  [dovish]
+    'low'  -1.0539  [dovish]
+    'price'  -0.9532  [other]
+    'growth'  -0.9176  [other]
+    'measures'  -0.7046  [dovish]
+    'support economy'  -0.6274  [dovish]
+    'holdings'  -0.5773  [dovish]
+    'timing'  -0.5645  [other]
+    'outlook committee'  -0.5589  [other]
+    'committee assess'  -0.5034  [other]
+
+─────────────────────────────────────────────────────────────────
+A2: M7 Explanation — Stable Era
+─────────────────────────────────────────────────────────────────
+  NEGATIVE: 'rose percent'  -0.5308  [strong_data]
+  NEGATIVE: 'gas'  -0.4734  [other]
+  NEGATIVE: '27'  -0.4117  [other]
+  NEGATIVE: 'respectively'  -0.3027  [routine]
+  NEGATIVE: '000 jobs'  -0.2929  [other]
+  NEGATIVE: 'note'  -0.2878  [other]
+  NEGATIVE: 'including'  -0.2851  [routine]
+  NEGATIVE: 'showed'  -0.2595  [routine]
+  NEGATIVE: 'transportation'  -0.2563  [other]
+  NEGATIVE: 'risen'  -0.2531  [other]
+  POSITIVE: 'percent number'  +0.3674  [other]
+  POSITIVE: 'groups'  +0.2867  [other]
+  POSITIVE: '59'  +0.2842  [other]
+  POSITIVE: '28'  +0.2668  [other]
+  POSITIVE: 'industry'  +0.2585  [other]
+  POSITIVE: 'force participation'  +0.2542  [strong_data]
+  POSITIVE: 'today job'  +0.2200  [other]
+  POSITIVE: 'percent'  +0.2154  [other]
+  POSITIVE: 'increase'  +0.2074  [strong_data]
+  POSITIVE: 'energy index'  +0.2008  [other]
+
+─────────────────────────────────────────────────────────────────
+KEY FINDINGS FOR PAPER 2
+─────────────────────────────────────────────────────────────────
+
+  1. FOMC encodes policy stance:
+     Hawkish words (elevated, additional) → bank rally
+     Dovish words (support economy, treasury) → bank decline
+
+  2. Stable era dominated by ROUTINE language:
+     'showed', 'unchanged', 'respectively' → negative/zero return
+     Routine language = no surprise = regime bias dominates
+     This is why text rho=-0.249 in M7 (accommodative regime)
+
+  3. Post-2020 new vocabulary:
+     'shelter', 'wages', 'restrictive', 'supply chain' emerge
+     New language = new policy regime = embedding space shifts
+
+=================================================================

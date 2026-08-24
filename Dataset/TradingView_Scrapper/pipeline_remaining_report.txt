@@ -1,0 +1,107 @@
+===========================================================================
+REMAINING ANALYSES — INTRADAY RE-RUN REPORT
+===========================================================================
+  Data: documents_with_intraday.csv
+
+───────────────────────────────────────────────────────────────────────────
+1. PLACEBO / PERMUTATION TEST (CPI Active 2021+)
+───────────────────────────────────────────────────────────────────────────
+
+  Daily:
+    True ρ = -0.3724  (p = 0.0047)
+    Permutation p = 0.0062  (99.4th percentile)
+    Within-year p = 0.0054
+    n = 56
+    Lag-order test:
+      lag-1: ρ=-0.3724  p=0.0047  n=56  ✓
+      lag-2: ρ=-0.2875  p=0.0316  n=56  ✓
+      lag-3: ρ=-0.0033  p=0.9806  n=56  
+      future: ρ=-0.2697  p=0.0638  n=48  ~
+
+  Intraday (raw):
+    True ρ = -0.3268  (p = 0.0139)
+    Permutation p = 0.0126  (98.7th percentile)
+    Within-year p = 0.0166
+    n = 56
+
+  Intraday (abnormal):
+    True ρ = -0.2146  (p = 0.1122)
+    Permutation p = 0.1190  (88.1th percentile)
+    Within-year p = 0.2964
+    n = 56
+
+  Intraday (cap-wt):
+    True ρ = -0.3218  (p = 0.0156)
+    Permutation p = 0.0132  (98.7th percentile)
+    Within-year p = 0.0200
+    n = 56
+
+───────────────────────────────────────────────────────────────────────────
+2. VIX CONTROLS (CPI Active 2021+)
+───────────────────────────────────────────────────────────────────────────
+
+  Daily:
+    unconditional            : ρ=-0.3724  p=0.0047  shrink=+0.0%  ✓
+    CPI-day VIX              : ρ=-0.3684  p=0.0052  shrink=+1.1%  ✓
+    FOMC-day VIX             : ρ=-0.3673  p=0.0054  shrink=+1.4%  ✓
+    ΔVIX                     : ρ=-0.2762  p=0.0394  shrink=+25.8%  ✓
+    VIX + ΔVIX               : ρ=-0.2805  p=0.0363  shrink=+24.7%  ✓
+    High VIX (≥18)           : ρ=-0.5378  p=0.0032  n=28  ✓
+    Low VIX (<18)            : ρ=-0.1826  p=0.3522  n=28  
+
+  Intraday (raw):
+    unconditional            : ρ=-0.3268  p=0.0139  shrink=+0.0%  ✓
+    CPI-day VIX              : ρ=-0.3304  p=0.0129  shrink=-1.1%  ✓
+    FOMC-day VIX             : ρ=-0.3260  p=0.0142  shrink=+0.3%  ✓
+    ΔVIX                     : ρ=-0.1818  p=0.1799  shrink=+44.4%  
+    VIX + ΔVIX               : ρ=-0.1966  p=0.1464  shrink=+39.8%  
+    High VIX (≥18)           : ρ=-0.4243  p=0.0244  n=28  ✓
+    Low VIX (<18)            : ρ=-0.2639  p=0.1747  n=28  
+
+  Intraday (abnormal):
+    unconditional            : ρ=-0.2146  p=0.1122  shrink=+0.0%  
+    CPI-day VIX              : ρ=-0.1688  p=0.2136  shrink=+21.3%  
+    FOMC-day VIX             : ρ=-0.2307  p=0.0872  shrink=-7.5%  ~
+    ΔVIX                     : ρ=-0.2462  p=0.0674  shrink=-14.7%  ~
+    VIX + ΔVIX               : ρ=-0.2172  p=0.1079  shrink=-1.2%  
+    High VIX (≥18)           : ρ=-0.1628  p=0.4078  n=28  
+    Low VIX (<18)            : ρ=-0.1947  p=0.3207  n=28  
+
+  Intraday (cap-wt):
+    unconditional            : ρ=-0.3218  p=0.0156  shrink=+0.0%  ✓
+    CPI-day VIX              : ρ=-0.3253  p=0.0144  shrink=-1.1%  ✓
+    FOMC-day VIX             : ρ=-0.3198  p=0.0163  shrink=+0.6%  ✓
+    ΔVIX                     : ρ=-0.1816  p=0.1805  shrink=+43.6%  
+    VIX + ΔVIX               : ρ=-0.1956  p=0.1484  shrink=+39.2%  
+    High VIX (≥18)           : ρ=-0.4281  p=0.0230  n=28  ✓
+    Low VIX (<18)            : ρ=-0.2497  p=0.2001  n=28  
+
+───────────────────────────────────────────────────────────────────────────
+3. SENTIMENT VELOCITY (CPI Active 2021+)
+───────────────────────────────────────────────────────────────────────────
+
+  Daily:
+    Plain:        ρ=-0.3911  p=0.0079  n=45  ✓
+    Reinforcing:  ρ=-0.5063  p=0.0116  n=24  ✓
+    Softening:    ρ=-0.3448  p=0.1258  n=21  
+    Reinforcing windows: 53%
+
+  Intraday (raw):
+    Plain:        ρ=-0.3695  p=0.0125  n=45  ✓
+    Reinforcing:  ρ=-0.5146  p=0.0101  n=24  ✓
+    Softening:    ρ=-0.2414  p=0.2918  n=21  
+    Reinforcing windows: 53%
+
+  Intraday (abnormal):
+    Plain:        ρ=-0.3002  p=0.0451  n=45  ✓
+    Reinforcing:  ρ=-0.4594  p=0.0122  n=29  ✓
+    Softening:    ρ=-0.2062  p=0.4436  n=16  
+    Reinforcing windows: 64%
+
+  Intraday (cap-wt):
+    Plain:        ρ=-0.3596  p=0.0152  n=45  ✓
+    Reinforcing:  ρ=-0.5428  p=0.0090  n=22  ✓
+    Softening:    ρ=-0.2108  p=0.3342  n=23  
+    Reinforcing windows: 49%
+
+===========================================================================
